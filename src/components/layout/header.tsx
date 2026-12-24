@@ -29,8 +29,8 @@ export function Header({ locale }: { locale: Locale }) {
     href === '/' ? pathname === '/' : pathname === href || pathname.startsWith(`${href}/`);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-slate-200/80 bg-white/95 backdrop-blur">
-      <div className="container flex h-[4.5rem] items-center justify-between gap-4">
+    <header className="sticky top-0 z-50 h-header border-b border-line bg-paper/94 backdrop-blur">
+      <div className="mx-auto flex h-header max-w-container items-center justify-between gap-4 px-6 lg:px-8">
         <Logo locale={locale} />
 
         <nav className="hidden items-center gap-1 lg:flex" aria-label="Main">
@@ -39,8 +39,8 @@ export function Header({ locale }: { locale: Locale }) {
               key={link.key}
               href={link.href}
               className={cn(
-                'rounded-full px-3 py-2 text-sm font-medium transition',
-                isActive(link.href) ? 'bg-brand-50 text-brand-700' : 'text-slate-600 hover:text-brand-700'
+                'rounded-control px-3 py-2 text-small font-medium transition',
+                isActive(link.href) ? 'bg-brand-50 text-brand-700' : 'text-ink hover:text-brand-700'
               )}
             >
               {t(link.key)}
@@ -59,14 +59,14 @@ export function Header({ locale }: { locale: Locale }) {
           <LanguageSwitcher locale={locale} label={t('language')} />
           <Link
             href="/trips"
-            className="hidden rounded-full bg-brand-600 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-brand-700 sm:inline-flex"
+            className="hidden h-12 items-center rounded-control bg-sunset-700 px-6 text-label font-medium tracking-[0.02em] text-cream transition hover:bg-sunset-500 sm:inline-flex"
           >
             {t('bookNow')}
           </Link>
           <button
             type="button"
             onClick={() => setOpen((value) => !value)}
-            className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-slate-200 text-brand-800 lg:hidden"
+            className="inline-flex h-10 w-10 items-center justify-center rounded-pill border border-line text-brand-800 lg:hidden"
             aria-label={open ? t('close') : t('menu')}
             aria-expanded={open}
           >
@@ -76,16 +76,16 @@ export function Header({ locale }: { locale: Locale }) {
       </div>
 
       {open && (
-        <div className="border-t border-slate-200 bg-white lg:hidden">
-          <nav className="container flex flex-col py-2" aria-label="Mobile">
+        <div className="border-t border-line bg-paper lg:hidden">
+          <nav className="mx-auto flex max-w-container flex-col px-6 py-2" aria-label="Mobile">
             {links.map((link) => (
               <Link
                 key={link.key}
                 href={link.href}
                 onClick={() => setOpen(false)}
                 className={cn(
-                  'rounded-lg px-3 py-3 text-sm font-medium',
-                  isActive(link.href) ? 'bg-brand-50 text-brand-700' : 'text-slate-700'
+                  'rounded-control border-b border-line px-3 py-3 text-lead font-medium',
+                  isActive(link.href) ? 'bg-brand-50 text-brand-700' : 'text-ink'
                 )}
               >
                 {t(link.key)}

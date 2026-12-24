@@ -9,6 +9,7 @@ import { Stars } from '@/components/cards';
 import { getDestinations, getHotel, getRelatedHotels } from '@/lib/data';
 import { isLocale, type Locale } from '@/i18n/routing';
 import { list, money, text } from '@/lib/utils';
+import { localizedAlternates } from '@/lib/seo';
 
 export const dynamic = 'force-dynamic';
 
@@ -21,7 +22,11 @@ export async function generateMetadata({
   const hotel = await getHotel(slug);
   if (!hotel) return {};
   const active = isLocale(locale) ? locale : 'en';
-  return { title: text(hotel.name_i18n, active), description: text(hotel.description_i18n, active).slice(0, 160) };
+  return {
+    title: text(hotel.name_i18n, active),
+    description: text(hotel.description_i18n, active).slice(0, 160),
+    alternates: localizedAlternates(active, `/hotels/${slug}`),
+  };
 }
 
 export default async function HotelPage({ params }: { params: Promise<{ locale: string; slug: string }> }) {

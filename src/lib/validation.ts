@@ -15,6 +15,36 @@ export const bookingSchema = z.object({
   specialRequests: z.string().max(2000).optional().or(z.literal('')),
 });
 
+export function validateBookingDates(
+  data: { checkIn: string; checkOut?: string },
+  ctx: z.RefinementCtx
+) {
+  const today = new Date();
+  const todayIso = [
+    today.getFullYear(),
+    String(today.getMonth() + 1).padStart(2, '0'),
+    String(today.getDate()).padStart(2, '0'),
+  ].join('-');
+
+  if (data.checkIn && data.checkIn < todayIso) {
+    ctx.addIssue({
+      code: z.ZodIssueCode.custom,
+      path: ['checkIn'],
+      message: 'past_date',
+    });
+  }
+
+  if (data.checkOut && data.checkOut <= data.checkIn) {
+    ctx.addIssue({
+      code: z.ZodIssueCode.custom,
+      path: ['checkOut'],
+      message: 'checkout_after_checkin',
+    });
+  }
+}
+
+export const validatedBookingSchema = bookingSchema.superRefine(validateBookingDates);
+
 export type BookingInput = z.infer<typeof bookingSchema>;
 
 export const contactSchema = z.object({

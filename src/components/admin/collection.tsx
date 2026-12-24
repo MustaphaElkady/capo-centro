@@ -123,7 +123,7 @@ export function Collection({
       </div>
 
       {disabled && (
-        <p className="mb-4 rounded-xl bg-amber-50 p-3 text-xs text-amber-800">{t('storageHint')}</p>
+        <p className="mb-4 rounded-control border border-line bg-sand-100 p-3 text-small text-stone">{t('storageHint')}</p>
       )}
 
       <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white">

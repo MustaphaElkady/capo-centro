@@ -4,10 +4,11 @@ import { getTranslations, setRequestLocale } from 'next-intl/server';
 import type { Metadata } from 'next';
 import { Breadcrumbs } from '@/components/layout/breadcrumbs';
 import { Section, SectionHeading } from '@/components/section';
-import { getFeaturedPost, getPosts } from '@/lib/data';
+import { getPostsResult } from '@/lib/data';
 import { isLocale, type Locale } from '@/i18n/routing';
 import { readingTime, shortDate, text } from '@/lib/utils';
 import { cn } from '@/lib/utils';
+import { localizedAlternates } from '@/lib/seo';
 
 export const dynamic = 'force-dynamic';
 
@@ -16,7 +17,8 @@ const CATEGORIES = ['all', 'destinations', 'travel-tips', 'history', 'accommodat
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale: isLocale(locale) ? locale : 'en', namespace: 'blog' });
-  return { title: t('metaTitle'), description: t('metaDescription') };
+  const active: Locale = isLocale(locale) ? locale : 'en';
+  return { title: t('metaTitle'), description: t('metaDescription'), alternates: localizedAlternates(active, '/blog') };
 }
 
 export default async function BlogPage({
@@ -32,12 +34,25 @@ export default async function BlogPage({
   setRequestLocale(locale);
 
   const active = category && category !== 'all' ? category : undefined;
-  const [t, common, featured, posts] = await Promise.all([
+  const [t, common, postsResult] = await Promise.all([
     getTranslations('blog'),
     getTranslations('common'),
-    getFeaturedPost(),
-    getPosts(active),
+    getPostsResult(active),
   ]);
+
+  if (!postsResult.ok) {
+    return (
+      <div className="mx-auto flex min-h-[50vh] max-w-container flex-col items-center justify-center px-6 text-center">
+        <p className="text-body text-stone">{common('error')}</p>
+        <a href={`/${locale}/blog`} className="mt-6 inline-flex h-12 items-center rounded-control bg-sunset-700 px-6 text-label font-medium text-cream">
+          {common('reset')}
+        </a>
+      </div>
+    );
+  }
+
+  const posts = postsResult.data;
+  const featured = posts.find((post) => post.is_featured) ?? posts[0] ?? null;
 
   const latest = posts.filter((post) => post.id !== featured?.id);
   const categoryLabel = (value: string) => (value === 'all' ? t('allArticles') : t(`categories.${value}` as 'categories.destinations'));

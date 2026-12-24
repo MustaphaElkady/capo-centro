@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { NextIntlClientProvider } from 'next-intl';
 import { getMessages, getTranslations, setRequestLocale } from 'next-intl/server';
-import { Crimson_Text, Inter } from 'next/font/google';
-import { routing, isLocale, locales, type Locale } from '@/i18n/routing';
+import { Fraunces, Inter } from 'next/font/google';
+import { routing, isLocale, type Locale } from '@/i18n/routing';
 import { Header } from '@/components/layout/header';
 import { Footer } from '@/components/layout/footer';
 import { WhatsAppButton } from '@/components/layout/whatsapp-button';
@@ -11,10 +11,15 @@ import { ToastProvider } from '@/components/ui/toast';
 import { siteUrl } from '@/lib/site';
 import '../globals.css';
 
-const inter = Inter({ subsets: ['latin', 'latin-ext'], variable: '--font-sans', display: 'swap' });
-const crimson = Crimson_Text({
+const inter = Inter({
   subsets: ['latin', 'latin-ext'],
-  weight: ['400', '600', '700'],
+  variable: '--font-sans',
+  display: 'swap',
+});
+const fraunces = Fraunces({
+  subsets: ['latin', 'latin-ext'],
+  weight: ['400', '500', '600'],
+  style: ['normal', 'italic'],
   variable: '--font-serif',
   display: 'swap',
 });
@@ -28,13 +33,6 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     metadataBase: new URL(siteUrl),
     title: { default: t('title'), template: `%s · ${t('siteName')}` },
     description: t('description'),
-    alternates: {
-      canonical: `${siteUrl}/${active}`,
-      languages: {
-        ...Object.fromEntries(locales.map((l) => [l, `${siteUrl}/${l}`])),
-        'x-default': `${siteUrl}/${routing.defaultLocale}`,
-      },
-    },
     openGraph: {
       title: t('title'),
       description: t('description'),
@@ -61,13 +59,19 @@ export default async function LocaleLayout({
   const messages = await getMessages();
 
   return (
-    <html lang={active} dir="ltr" className={`${inter.variable} ${crimson.variable}`}>
+    <html lang={active} dir="ltr" className={`${inter.variable} ${fraunces.variable}`}>
       <body className="font-sans">
         <NextIntlClientProvider messages={messages} locale={active}>
           <ToastProvider>
             <div className="flex min-h-screen flex-col">
+              <a
+                href="#main-content"
+                className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[100] focus:rounded-control focus:bg-paper focus:px-4 focus:py-3 focus:text-brand-700"
+              >
+                Skip to content
+              </a>
               <Header locale={active} />
-              <main className="flex-1">{children}</main>
+              <main id="main-content" className="flex-1" tabIndex={-1}>{children}</main>
               <Footer locale={active} />
             </div>
             <WhatsAppButton locale={active} />

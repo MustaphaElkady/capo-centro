@@ -1,0 +1,156 @@
+/* ==========================================================================
+   Capo Centro — design tokens v1.0
+   Single source of truth for colour, type, space, radius and elevation.
+   Paste into src/app/globals.css under the @tailwind directives, or import
+   once from the root layout. Nothing in the interface may use a raw hex.
+   ========================================================================== */
+
+:root {
+  /* ---------- Colour: Pine (structure) ---------------------------------- */
+  --color-pine-950: #04211F;
+  --color-pine-900: #06302D;
+  --color-pine-800: #0B3B37;
+  --color-pine-700: #0F4C46;   /* primary surface: header, footer, dark sections */
+  --color-pine-600: #1A6A61;
+  --color-pine-500: #2C8478;
+  --color-pine-400: #4E9C90;
+  --color-pine-200: #B9DAD5;
+  --color-pine-100: #DCEDE9;
+
+  /* ---------- Colour: Sunset (the one action) --------------------------- */
+  --color-sunset-700: #B14A28; /* primary button, price, link, error text */
+  --color-sunset-500: #D2603A; /* the mark, badges, one accent per screen */
+  --color-sunset-300: #E8946F;
+  --color-sunset-100: #F7E1D5;
+
+  /* ---------- Colour: Paper / Sand / Ink -------------------------------- */
+  --color-paper:     #FBF8F3;  /* page background, cards, forms */
+  --color-cream:     #F7F3EA;  /* text on Pine */
+  --color-sand-100:  #F4EDE0;  /* alternating sections, card headers */
+  --color-sand-200:  #E9DCC6;
+  --color-sand-300:  #D6C4A5;
+  --color-ink:       #12201F;  /* headings and body, never pure black */
+  --color-stone:     #6F6759;  /* secondary text, labels, captions */
+  --color-line:      #E2D8C7;  /* 1 px hairlines, card borders, table rules */
+
+  /* ---------- Colour: semantic aliases (use these in components) -------- */
+  --surface:            var(--color-paper);
+  --surface-alt:        var(--color-sand-100);
+  --surface-inverse:    var(--color-pine-700);
+  --text:               var(--color-ink);
+  --text-muted:         var(--color-stone);
+  --text-inverse:       var(--color-cream);
+  --border:             var(--color-line);
+  --action:             var(--color-sunset-700);
+  --action-hover:       var(--color-sunset-500);
+  --action-ink:         var(--color-cream);
+  --accent:             var(--color-sunset-500);
+  --scrim:              rgba(4, 33, 31, 0.62); /* over photography, min 55% */
+  --focus-ring:         var(--color-pine-600);
+
+  /* ---------- Type ------------------------------------------------------- */
+  /* The two variables are supplied by next/font in the root layout. */
+  --font-display: var(--font-serif), Georgia, 'Times New Roman', serif; /* Fraunces */
+  --font-text:    var(--font-sans), system-ui, -apple-system, sans-serif; /* Inter */
+
+  --text-display-xl: 56px;  --leading-display-xl: 58px;  --tracking-display-xl: -0.022em;
+  --text-display-l:  44px;  --leading-display-l:  48px;  --tracking-display-l:  -0.020em;
+  --text-heading:    34px;  --leading-heading:    40px;  --tracking-heading:    -0.015em;
+  --text-subheading: 24px;  --leading-subheading: 30px;  --tracking-subheading: -0.010em;
+  --text-lead:       19px;  --leading-lead:       30px;  --tracking-lead:        0;
+  --text-body:       16px;  --leading-body:       26px;  --tracking-body:        0;
+  --text-small:      14px;  --leading-small:      22px;  --tracking-small:       0;
+  --text-label:      13px;  --leading-label:      18px;  --tracking-label:       0.04em;
+  --text-overline: 11.5px;  --leading-overline:   16px;  --tracking-overline:    0.18em;
+
+  --weight-regular: 400;
+  --weight-medium:  500;   /* display headings */
+  --weight-strong:  600;   /* labels, overlines, buttons */
+
+  /* ---------- Space: a 4 px base unit, these values only ---------------- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-24: 96px;
+  --space-32: 128px;
+
+  /* ---------- Radius: one logic, four stops ----------------------------- */
+  --radius-chip:    6px;    /* badges, chips, tags */
+  --radius-control: 10px;   /* buttons, inputs, selects, textareas */
+  --radius-card:    18px;   /* cards, panels, media, modals */
+  --radius-pill:    999px;  /* language switcher, counters */
+
+  /* ---------- Elevation: two levels, no more ---------------------------- */
+  --shadow-card:   0 1px 2px rgba(18, 32, 31, 0.06);
+  --shadow-sticky: 0 18px 40px -28px rgba(18, 32, 31, 0.45);
+
+  /* ---------- Layout ---------------------------------------------------- */
+  --container:  1200px;
+  --gutter:     24px;       /* 32px from 1024px up */
+  --header-h:   76px;
+  --section-y:  96px;       /* 64px tablet, 48px mobile */
+
+  /* ---------- Motion ---------------------------------------------------- */
+  --ease: cubic-bezier(0.2, 0, 0.2, 1);
+  --dur:  180ms;
+}
+
+@media (min-width: 1024px) {
+  :root { --gutter: 32px; }
+}
+
+/* Base typography: apply the scale, never a size outside it. */
+html { color: var(--text); background: var(--surface); }
+body {
+  font-family: var(--font-text);
+  font-size: var(--text-body);
+  line-height: var(--leading-body);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  font-weight: var(--weight-medium);
+  color: var(--text);
+  letter-spacing: -0.015em;
+}
+h1 { font-size: var(--text-display-l); line-height: var(--leading-display-l); letter-spacing: var(--tracking-display-l); }
+h2 { font-size: var(--text-heading);    line-height: var(--leading-heading);    letter-spacing: var(--tracking-heading); }
+h3 { font-size: var(--text-subheading); line-height: var(--leading-subheading); letter-spacing: var(--tracking-subheading); }
+h4 { font-size: var(--text-lead);       line-height: var(--leading-lead); }
+p  { font-size: var(--text-body); line-height: var(--leading-body); }
+
+/* Prices, dates, counters: always tabular so columns line up. */
+.tnum, [data-price] { font-variant-numeric: tabular-nums; }
+
+/* Overline: section eyebrows. Uppercase is the only place tracking is used. */
+.overline {
+  font-family: var(--font-text);
+  font-size: var(--text-overline);
+  line-height: var(--leading-overline);
+  letter-spacing: var(--tracking-overline);
+  text-transform: uppercase;
+  font-weight: var(--weight-strong);
+  color: var(--text-muted);
+}
+
+/* Focus: visible, Pine, never removed. */
+:where(a, button, input, select, textarea, [tabindex]):focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+  border-radius: var(--radius-control);
+}
+
+/* Photography: one scrim recipe, so the headline always clears AA. */
+.media-scrim::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, var(--scrim) 0%, rgba(4, 33, 31, 0.35) 45%, rgba(4, 33, 31, 0.72) 100%);
+  pointer-events: none;
+}

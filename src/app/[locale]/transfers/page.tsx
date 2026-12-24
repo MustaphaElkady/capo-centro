@@ -8,13 +8,15 @@ import { Section, SectionHeading } from '@/components/section';
 import { getVehicles } from '@/lib/data';
 import { isLocale, type Locale } from '@/i18n/routing';
 import { text } from '@/lib/utils';
+import { localizedAlternates } from '@/lib/seo';
 
 export const dynamic = 'force-dynamic';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale: isLocale(locale) ? locale : 'en', namespace: 'transfers' });
-  return { title: t('metaTitle'), description: t('metaDescription') };
+  const active: Locale = isLocale(locale) ? locale : 'en';
+  return { title: t('metaTitle'), description: t('metaDescription'), alternates: localizedAlternates(active, '/transfers') };
 }
 
 export default async function TransfersPage({ params }: { params: Promise<{ locale: string }> }) {

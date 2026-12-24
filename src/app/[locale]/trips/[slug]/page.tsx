@@ -7,10 +7,11 @@ import { Breadcrumbs } from '@/components/layout/breadcrumbs';
 import { FaqAccordion } from '@/components/faq-accordion';
 import { BookingForm } from '@/components/forms/booking-form';
 import { Stars } from '@/components/cards';
-import { getDestination, getRelatedTrips, getReviews, getTrip } from '@/lib/data';
+import { getDestinationById, getRelatedTrips, getReviews, getTrip } from '@/lib/data';
 import { isLocale, type Locale } from '@/i18n/routing';
 import { list, money, shortDate, text, whatsappLink } from '@/lib/utils';
 import { whatsappNumber } from '@/lib/site';
+import { localizedAlternates } from '@/lib/seo';
 
 export const dynamic = 'force-dynamic';
 
@@ -26,6 +27,7 @@ export async function generateMetadata({
   return {
     title: text(trip.title_i18n, active),
     description: text(trip.overview_i18n, active).slice(0, 160),
+    alternates: localizedAlternates(active, `/trips/${slug}`),
   };
 }
 
@@ -206,12 +208,6 @@ export default async function TripPage({
       </div>
     </div>
   );
-}
-
-async function getDestinationById(id: string) {
-  const { getDestinations } = await import('@/lib/data');
-  const all = await getDestinations();
-  return all.find((item) => item.id === id) ?? null;
 }
 
 function TripCardLite({

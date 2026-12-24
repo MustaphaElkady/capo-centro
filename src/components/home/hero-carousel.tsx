@@ -45,6 +45,10 @@ export function HeroCarousel({
       className="relative h-[520px] w-full overflow-hidden bg-brand-900 md:h-[600px]"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
+      onFocusCapture={() => setPaused(true)}
+      onBlurCapture={(event) => {
+        if (!event.currentTarget.contains(event.relatedTarget as Node | null)) setPaused(false);
+      }}
       aria-roledescription="carousel"
     >
       {slides.map((slide, slideIndex) => (
@@ -67,12 +71,12 @@ export function HeroCarousel({
           <div className="absolute inset-0 bg-brand-900/30 bg-gradient-to-r from-brand-900/85 via-brand-900/55 to-brand-900/15 rtl:bg-gradient-to-l" />
           <div className="container relative flex h-full flex-col justify-center">
             <div className="max-w-xl text-white">
-              <h1 className="font-serif text-4xl font-semibold leading-tight text-white drop-shadow-sm md:text-5xl">{slide.title}</h1>
-              <p className="mt-4 max-w-lg text-base leading-7 text-white/90 md:text-lg">{slide.text}</p>
+              <h1 className="font-serif text-[44px] font-medium leading-[48px] tracking-[-0.020em] text-cream md:text-display-xl md:leading-[58px]">{slide.title}</h1>
+              <p className="mt-4 max-w-lg text-lead text-cream/90">{slide.text}</p>
               <div className="mt-8 flex flex-wrap items-center gap-3">
                 <Link
                   href={slide.href}
-                  className="inline-flex h-12 items-center rounded-full bg-white px-7 text-sm font-semibold text-brand-800 transition hover:bg-brand-50"
+                  className="inline-flex h-12 items-center rounded-control bg-sunset-700 px-6 text-label font-medium tracking-[0.02em] text-cream transition hover:bg-sunset-500"
                 >
                   {slide.cta}
                 </Link>
@@ -80,7 +84,7 @@ export function HeroCarousel({
                   href={whatsappLink(whatsappNumber, slide.title)}
                   target="_blank"
                   rel="noreferrer noopener"
-                  className="inline-flex h-12 items-center gap-2 rounded-full bg-whatsapp px-6 text-sm font-semibold text-white transition hover:brightness-95"
+                  className="inline-flex h-12 items-center gap-2 rounded-control px-6 text-label font-medium tracking-[0.02em] text-cream underline-offset-4 hover:underline"
                 >
                   <MessageCircle className="h-4 w-4" aria-hidden />
                   {labels.whatsapp}

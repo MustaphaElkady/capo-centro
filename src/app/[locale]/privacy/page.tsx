@@ -2,11 +2,13 @@ import { getTranslations, setRequestLocale } from 'next-intl/server';
 import type { Metadata } from 'next';
 import { Breadcrumbs } from '@/components/layout/breadcrumbs';
 import { isLocale, type Locale } from '@/i18n/routing';
+import { localizedAlternates } from '@/lib/seo';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale: isLocale(locale) ? locale : 'en', namespace: 'privacy' });
-  return { title: t('metaTitle') };
+  const active: Locale = isLocale(locale) ? locale : 'en';
+  return { title: t('metaTitle'), alternates: localizedAlternates(active, '/privacy') };
 }
 
 export default async function PrivacyPage({ params }: { params: Promise<{ locale: string }> }) {

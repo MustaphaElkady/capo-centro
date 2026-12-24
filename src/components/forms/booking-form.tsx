@@ -5,24 +5,29 @@ import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { useTranslations } from 'next-intl';
 import { z } from 'zod';
+import { bookingSchema, validateBookingDates } from '@/lib/validation';
 import { Button } from '@/components/ui/button';
 import { Input, Label, Select, Textarea, FieldError } from '@/components/ui/field';
 import { useToast } from '@/components/ui/toast';
 import { createBooking } from '@/actions/public';
 import type { BookingType } from '@/lib/types';
 
-const schema = z.object({
-  firstName: z.string().min(2),
-  lastName: z.string().min(2),
-  email: z.string().email(),
-  phone: z.string().min(6),
-  guests: z.coerce.number().int().min(1).max(50),
-  checkIn: z.string().min(1),
-  checkOut: z.string().optional(),
-  airport: z.string().optional(),
-  vehicleType: z.string().optional(),
-  specialRequests: z.string().optional(),
-});
+const schema = bookingSchema
+  .pick({
+    firstName: true,
+    lastName: true,
+    email: true,
+    phone: true,
+    guests: true,
+    checkIn: true,
+    checkOut: true,
+    airport: true,
+    specialRequests: true,
+  })
+  .extend({
+    vehicleType: z.string().optional(),
+  })
+  .superRefine(validateBookingDates);
 
 type FormValues = z.infer<typeof schema>;
 
@@ -46,6 +51,12 @@ export function BookingForm({
   const t = useTranslations('forms');
   const { push } = useToast();
   const [done, setDone] = useState(false);
+  const today = new Date();
+  const todayIso = [
+    today.getFullYear(),
+    String(today.getMonth() + 1).padStart(2, '0'),
+    String(today.getDate()).padStart(2, '0'),
+  ].join('-');
 
   const {
     register,
@@ -99,30 +110,30 @@ export function BookingForm({
   }
 
   return (
-    <form onSubmit={handleSubmit(onSubmit)} className="space-y-4" noValidate>
+    <form onSubmit={handleSubmit(onSubmit)} className="space-y-4 pb-16 pe-16 sm:pb-0 sm:pe-0" noValidate>
       <div className="grid gap-4 sm:grid-cols-2">
         <div>
           <Label htmlFor="firstName">{t('firstName')}</Label>
-          <Input id="firstName" autoComplete="given-name" {...register('firstName')} />
-          <FieldError>{errors.firstName && t('required')}</FieldError>
+          <Input id="firstName" autoComplete="given-name" aria-invalid={!!errors.firstName} aria-describedby={errors.firstName ? 'firstName-error' : undefined} {...register('firstName')} />
+          {errors.firstName && <p id="firstName-error"><FieldError>{t('required')}</FieldError></p>}
         </div>
         <div>
           <Label htmlFor="lastName">{t('lastName')}</Label>
-          <Input id="lastName" autoComplete="family-name" {...register('lastName')} />
-          <FieldError>{errors.lastName && t('required')}</FieldError>
+          <Input id="lastName" autoComplete="family-name" aria-invalid={!!errors.lastName} aria-describedby={errors.lastName ? 'lastName-error' : undefined} {...register('lastName')} />
+          {errors.lastName && <p id="lastName-error"><FieldError>{t('required')}</FieldError></p>}
         </div>
       </div>
 
       <div className="grid gap-4 sm:grid-cols-2">
         <div>
           <Label htmlFor="email">{t('email')}</Label>
-          <Input id="email" type="email" autoComplete="email" {...register('email')} />
-          <FieldError>{errors.email && t('invalidEmail')}</FieldError>
+          <Input id="email" type="email" autoComplete="email" aria-invalid={!!errors.email} aria-describedby={errors.email ? 'email-error' : undefined} {...register('email')} />
+          {errors.email && <p id="email-error"><FieldError>{t('invalidEmail')}</FieldError></p>}
         </div>
         <div>
           <Label htmlFor="phone">{t('phone')}</Label>
-          <Input id="phone" type="tel" autoComplete="tel" dir="ltr" {...register('phone')} />
-          <FieldError>{errors.phone && t('invalidPhone')}</FieldError>
+          <Input id="phone" type="tel" autoComplete="tel" dir="ltr" aria-invalid={!!errors.phone} aria-describedby={errors.phone ? 'phone-error' : undefined} {...register('phone')} />
+          {errors.phone && <p id="phone-error"><FieldError>{t('invalidPhone')}</FieldError></p>}
         </div>
       </div>
 
@@ -155,19 +166,20 @@ export function BookingForm({
               <option key={index + 1} value={index + 1}>{index + 1}</option>
             ))}
           </Select>
-          <FieldError>{errors.guests && t('guestsRange')}</FieldError>
+          {errors.guests && <p id="guests-error"><FieldError>{t('guestsRange')}</FieldError></p>}
         </div>
         <div>
           <Label htmlFor="checkIn">{mode === 'hotel' ? t('checkIn') : t('preferredDate')}</Label>
-          <Input id="checkIn" type="date" {...register('checkIn')} />
-          <FieldError>{errors.checkIn && t('required')}</FieldError>
+          <Input id="checkIn" type="date" min={todayIso} aria-invalid={!!errors.checkIn} aria-describedby={errors.checkIn ? 'checkIn-error' : undefined} {...register('checkIn')} />
+          {errors.checkIn && <p id="checkIn-error"><FieldError>{`${mode === 'hotel' ? t('checkIn') : t('preferredDate')}: ${t('required')}`}</FieldError></p>}
         </div>
       </div>
 
       {mode === 'hotel' && (
         <div>
           <Label htmlFor="checkOut">{t('checkOut')}</Label>
-          <Input id="checkOut" type="date" {...register('checkOut')} />
+          <Input id="checkOut" type="date" min={todayIso} aria-invalid={!!errors.checkOut} aria-describedby={errors.checkOut ? 'checkOut-error' : undefined} {...register('checkOut')} />
+          {errors.checkOut && <p id="checkOut-error"><FieldError>{`${t('checkOut')}: ${t('required')}`}</FieldError></p>}
         </div>
       )}
 

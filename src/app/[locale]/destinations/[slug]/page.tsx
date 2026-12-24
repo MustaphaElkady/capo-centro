@@ -6,9 +6,10 @@ import { CalendarDays, Coins, Languages, Plane } from 'lucide-react';
 import { Breadcrumbs } from '@/components/layout/breadcrumbs';
 import { DestinationCard, HotelCard, TripCard } from '@/components/cards';
 import { Section, SectionHeading } from '@/components/section';
-import { getDestination, getDestinations, getHotels, getTrips } from '@/lib/data';
+import { getDestination, getDestinationResult, getDestinationsResult, getHotels, getTrips } from '@/lib/data';
 import { isLocale, type Locale } from '@/i18n/routing';
 import { facts, list, text } from '@/lib/utils';
+import { localizedAlternates } from '@/lib/seo';
 
 export const dynamic = 'force-dynamic';
 
@@ -24,6 +25,7 @@ export async function generateMetadata({
   return {
     title: text(destination.name_i18n, active),
     description: text(destination.description_i18n, active).slice(0, 160),
+    alternates: localizedAlternates(active, `/destinations/${slug}`),
   };
 }
 
@@ -32,18 +34,42 @@ export default async function DestinationPage({ params }: { params: Promise<{ lo
   const locale: Locale = isLocale(raw) ? raw : 'en';
   setRequestLocale(locale);
 
-  const destination = await getDestination(slug);
-  if (!destination) notFound();
+  const destinationResult = await getDestinationResult(slug);
+  if (!destinationResult.ok) {
+    const t = await getTranslations('common');
+    return (
+      <div className="mx-auto flex min-h-[50vh] max-w-container flex-col items-center justify-center px-6 text-center">
+        <p className="text-body text-stone">{t('error')}</p>
+        <a href={`/${locale}/destinations/${slug}`} className="mt-6 inline-flex h-12 items-center rounded-control bg-sunset-700 px-6 text-label font-medium text-cream">
+          {t('reset')}
+        </a>
+      </div>
+    );
+  }
+  if (!destinationResult.data) notFound();
+  const destination = destinationResult.data;
 
-  const [t, common, tripsT, hotelsT, all, trips, hotels] = await Promise.all([
+  const [t, common, tripsT, hotelsT, allResult, trips, hotels] = await Promise.all([
     getTranslations('destinations'),
     getTranslations('common'),
     getTranslations('trips'),
     getTranslations('hotels'),
-    getDestinations(),
+    getDestinationsResult(),
     getTrips({ destination: slug }),
     getHotels({ city: slug }),
   ]);
+
+  if (!allResult.ok) {
+    return (
+      <div className="mx-auto flex min-h-[50vh] max-w-container flex-col items-center justify-center px-6 text-center">
+        <p className="text-body text-stone">{common('error')}</p>
+        <a href={`/${locale}/destinations/${slug}`} className="mt-6 inline-flex h-12 items-center rounded-control bg-sunset-700 px-6 text-label font-medium text-cream">
+          {common('reset')}
+        </a>
+      </div>
+    );
+  }
+  const all = allResult.data;
 
   const name = text(destination.name_i18n, locale);
   const quickFacts = facts(destination.quick_facts_i18n, locale);

@@ -7,6 +7,7 @@ import { Breadcrumbs } from '@/components/layout/breadcrumbs';
 import { getPost, getPosts } from '@/lib/data';
 import { isLocale, type Locale } from '@/i18n/routing';
 import { readingTime, shortDate, text } from '@/lib/utils';
+import { localizedAlternates } from '@/lib/seo';
 
 export const dynamic = 'force-dynamic';
 
@@ -19,7 +20,11 @@ export async function generateMetadata({
   const post = await getPost(slug);
   if (!post) return {};
   const active = isLocale(locale) ? locale : 'en';
-  return { title: text(post.title_i18n, active), description: text(post.excerpt_i18n, active) };
+  return {
+    title: text(post.title_i18n, active),
+    description: text(post.excerpt_i18n, active),
+    alternates: localizedAlternates(active, `/blog/${slug}`),
+  };
 }
 
 export default async function BlogPostPage({ params }: { params: Promise<{ locale: string; slug: string }> }) {

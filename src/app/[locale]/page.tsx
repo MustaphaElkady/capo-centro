@@ -1,4 +1,5 @@
 import { getTranslations, setRequestLocale } from 'next-intl/server';
+import type { Metadata } from 'next';
 import { ShieldCheck, BadgeCheck, CreditCard, Headphones } from 'lucide-react';
 import { HeroCarousel } from '@/components/home/hero-carousel';
 import { ReviewsCarousel } from '@/components/home/reviews-carousel';
@@ -10,6 +11,18 @@ import { getBestsellerTrips, getDestinations, getReviews, getTripCounts } from '
 import { images } from '@/lib/images';
 import { whatsappNumber } from '@/lib/site';
 import { isLocale, type Locale } from '@/i18n/routing';
+import { localizedAlternates } from '@/lib/seo';
+
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+  const { locale } = await params;
+  const active: Locale = isLocale(locale) ? locale : 'en';
+  const t = await getTranslations({ locale: active, namespace: 'meta' });
+  return {
+    title: t('title'),
+    description: t('description'),
+    alternates: localizedAlternates(active, '/'),
+  };
+}
 
 export const dynamic = 'force-dynamic';
 
@@ -149,7 +162,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
         <FaqAccordion items={faqs} />
       </Section>
 
-      <section className="bg-gradient-to-r from-amber-400 via-amber-500 to-amber-600 py-14">
+      <section className="bg-brand-700 py-16">
         <div className="container flex flex-col items-center gap-6 text-center">
           <div className="max-w-2xl">
             <h2 className="font-serif text-3xl font-semibold text-white md:text-4xl">{newsletter('title')}</h2>

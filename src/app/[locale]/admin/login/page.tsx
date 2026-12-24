@@ -15,7 +15,7 @@ export default async function AdminLoginPage({ params }: { params: Promise<{ loc
         <h1 className="font-serif text-2xl font-semibold text-brand-900">{t('title')}</h1>
         <p className="mt-2 text-sm text-slate-600">{t('subtitle')}</p>
         {!isSupabaseConfigured && (
-          <p className="mt-4 rounded-xl bg-amber-50 p-3 text-xs text-amber-800">{t('notConfigured')}</p>
+          <p className="mt-4 rounded-control border border-line bg-sand-100 p-3 text-small text-stone">{t('notConfigured')}</p>
         )}
         <div className="mt-6">
           <LoginForm locale={locale} />

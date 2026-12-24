@@ -3,13 +3,15 @@ import type { Metadata } from 'next';
 import { Breadcrumbs } from '@/components/layout/breadcrumbs';
 import { FaqAccordion } from '@/components/faq-accordion';
 import { isLocale, type Locale } from '@/i18n/routing';
+import { localizedAlternates } from '@/lib/seo';
 
 export const dynamic = 'force-dynamic';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale: isLocale(locale) ? locale : 'en', namespace: 'faqPage' });
-  return { title: t('metaTitle') };
+  const active: Locale = isLocale(locale) ? locale : 'en';
+  return { title: t('metaTitle'), alternates: localizedAlternates(active, '/faq') };
 }
 
 export default async function FaqPage({ params }: { params: Promise<{ locale: string }> }) {

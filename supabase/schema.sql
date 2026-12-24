@@ -138,6 +138,10 @@ create index if not exists trips_category_idx on public.trips (category);
 create index if not exists trips_bestseller_idx on public.trips (is_bestseller) where is_bestseller;
 create index if not exists hotels_destination_idx on public.hotels (destination_id);
 create index if not exists hotels_price_idx on public.hotels (price_per_night);
+create index if not exists hotels_destination_price_stars_idx
+  on public.hotels (destination_id, price_per_night, stars);
+create index if not exists hotels_room_types_idx
+  on public.hotels using gin (room_types);
 create index if not exists reviews_trip_idx on public.reviews (trip_id);
 create index if not exists blog_posts_category_idx on public.blog_posts (category);
 create index if not exists blog_posts_published_idx on public.blog_posts (published_at desc);

@@ -20,6 +20,10 @@ import type {
   Trip,
 } from '@/lib/types';
 
+export type DataResult<T> =
+  | { ok: true; data: T }
+  | { ok: false; error: 'query_failed'; message: string };
+
 /**
  * Every read goes through here. When Supabase is configured the database is the
  * only source; when it is not (fresh clone, local preview) the bundled seed is
@@ -43,21 +47,76 @@ async function db() {
   return createClient();
 }
 
-export async function getDestinations(): Promise<Destination[]> {
-  if (!isSupabaseConfigured) return seedDestinations;
+export async function getDestinationsResult(): Promise<DataResult<Destination[]>> {
+  if (!isSupabaseConfigured) return { ok: true, data: seedDestinations };
   const supabase = await db();
-  if (!supabase) return seedDestinations;
+  if (!supabase) return { ok: true, data: seedDestinations };
   const { data, error } = await supabase.from('destinations').select('*').order('created_at');
-  if (error) {
-    console.error('[data] destinations:', error.message);
+  if (error) return { ok: false, error: 'query_failed', message: error.message };
+  return { ok: true, data: (data ?? []) as Destination[] };
+}
+
+export async function getTripsResult(filters: TripFilters = {}): Promise<DataResult<Trip[]>> {
+  if (!isSupabaseConfigured) return { ok: true, data: filterTrips(seedTrips, seedDestinations, filters) };
+  const supabase = await db();
+  if (!supabase) return { ok: true, data: filterTrips(seedTrips, seedDestinations, filters) };
+
+  let query = supabase.from('trips').select('*').order('created_at');
+  if (filters.category) query = query.eq('category', filters.category);
+  if (filters.destination) {
+    const destination = await getDestinationBySlug(filters.destination);
+    if (!destination) return { ok: true, data: [] };
+    query = query.eq('destination_id', destination.id);
+  }
+  const { data, error } = await query;
+  if (error) return { ok: false, error: 'query_failed', message: error.message };
+  return { ok: true, data: (data ?? []) as Trip[] };
+}
+
+export async function getDestinations(): Promise<Destination[]> {
+  const result = await getDestinationsResult();
+  if (!result.ok) {
+    console.error('[data] destinations:', result.message);
     return [];
   }
-  return (data ?? []) as Destination[];
+  return result.data;
 }
 
 export async function getDestination(slug: string): Promise<Destination | null> {
-  const all = await getDestinations();
-  return all.find((item) => item.slug === slug) ?? null;
+  if (!isSupabaseConfigured) return seedDestinations.find((item) => item.slug === slug) ?? null;
+  const supabase = await db();
+  if (!supabase) return seedDestinations.find((item) => item.slug === slug) ?? null;
+  const { data, error } = await supabase.from('destinations').select('*').eq('slug', slug).maybeSingle();
+  if (error) {
+    console.error('[data] destination:', error.message);
+    return null;
+  }
+  return (data as Destination | null) ?? null;
+}
+
+export async function getDestinationResult(slug: string): Promise<DataResult<Destination | null>> {
+  if (!isSupabaseConfigured) return { ok: true, data: seedDestinations.find((item) => item.slug === slug) ?? null };
+  const supabase = await db();
+  if (!supabase) return { ok: true, data: seedDestinations.find((item) => item.slug === slug) ?? null };
+  const { data, error } = await supabase.from('destinations').select('*').eq('slug', slug).maybeSingle();
+  if (error) return { ok: false, error: 'query_failed', message: error.message };
+  return { ok: true, data: (data as Destination | null) ?? null };
+}
+
+export async function getDestinationById(id: string): Promise<Destination | null> {
+  if (!isSupabaseConfigured) return seedDestinations.find((item) => item.id === id) ?? null;
+  const supabase = await db();
+  if (!supabase) return seedDestinations.find((item) => item.id === id) ?? null;
+  const { data, error } = await supabase.from('destinations').select('*').eq('id', id).maybeSingle();
+  if (error) {
+    console.error('[data] destination by id:', error.message);
+    return null;
+  }
+  return (data as Destination | null) ?? null;
+}
+
+async function getDestinationBySlug(slug: string): Promise<Destination | null> {
+  return getDestination(slug);
 }
 
 export async function getTrips(filters: TripFilters = {}): Promise<Trip[]> {
@@ -122,8 +181,12 @@ export async function getRelatedTrips(destinationId: string | null, excludeSlug:
 
 export async function getTripCounts(): Promise<Record<string, number>> {
   const [destinations, trips] = await Promise.all([getDestinations(), getTrips()]);
+  const countsByDestination = new Map<string, number>();
+  for (const trip of trips) {
+    countsByDestination.set(trip.destination_id ?? '', (countsByDestination.get(trip.destination_id ?? '') ?? 0) + 1);
+  }
   return destinations.reduce<Record<string, number>>((acc, destination) => {
-    acc[destination.slug] = trips.filter((trip) => trip.destination_id === destination.id).length;
+    acc[destination.slug] = countsByDestination.get(destination.id) ?? 0;
     return acc;
   }, {});
 }
@@ -131,6 +194,37 @@ export async function getTripCounts(): Promise<Record<string, number>> {
 export async function getHotels(filters: HotelFilters = {}): Promise<Hotel[]> {
   const all = isSupabaseConfigured ? await fetchHotels() : seedHotels;
   return filterHotels(all, seedDestinations, filters);
+}
+
+export async function getHotelsResult(filters: HotelFilters = {}): Promise<DataResult<Hotel[]>> {
+  if (!isSupabaseConfigured) return { ok: true, data: filterHotels(seedHotels, seedDestinations, filters) };
+  const supabase = await db();
+  if (!supabase) return { ok: true, data: filterHotels(seedHotels, seedDestinations, filters) };
+
+  let query = supabase.from('hotels').select('*').order('price_per_night');
+  if (filters.city) {
+    const destination = await getDestination(filters.city);
+    if (!destination) return { ok: true, data: [] };
+    query = query.eq('destination_id', destination.id);
+  }
+  if (filters.price) {
+    if (filters.price === '300+') query = query.gte('price_per_night', 300);
+    else if (filters.price === '0-50') query = query.lt('price_per_night', 50);
+    else {
+      const [min, max] = filters.price.split('-').map(Number);
+      if (Number.isFinite(min)) query = query.gte('price_per_night', min);
+      if (Number.isFinite(max)) query = query.lt('price_per_night', max);
+    }
+  }
+  if (filters.rating) {
+    const minStars = Number(filters.rating.replace('+', ''));
+    if (!Number.isNaN(minStars)) query = query.gte('stars', minStars);
+  }
+  if (filters.room) query = query.contains('room_types', [filters.room]);
+  const { data, error } = await query;
+  if (error) return { ok: false, error: 'query_failed', message: error.message };
+  const hotels = (data ?? []) as Hotel[];
+  return { ok: true, data: hotels };
 }
 
 async function fetchHotels(): Promise<Hotel[]> {
@@ -171,8 +265,15 @@ function filterHotels(all: Hotel[], destinations: Destination[], filters: HotelF
 }
 
 export async function getHotel(slug: string): Promise<Hotel | null> {
-  const all = isSupabaseConfigured ? await fetchHotels() : seedHotels;
-  return all.find((hotel) => hotel.slug === slug) ?? null;
+  if (!isSupabaseConfigured) return seedHotels.find((hotel) => hotel.slug === slug) ?? null;
+  const supabase = await db();
+  if (!supabase) return seedHotels.find((hotel) => hotel.slug === slug) ?? null;
+  const { data, error } = await supabase.from('hotels').select('*').eq('slug', slug).maybeSingle();
+  if (error) {
+    console.error('[data] hotel:', error.message);
+    return null;
+  }
+  return (data as Hotel | null) ?? null;
 }
 
 export async function getRelatedHotels(destinationId: string | null, excludeSlug: string, limit = 3): Promise<Hotel[]> {
@@ -201,6 +302,22 @@ export async function getPosts(category?: string): Promise<BlogPost[]> {
   return [...rows].sort((a, b) => Date.parse(b.published_at) - Date.parse(a.published_at));
 }
 
+export async function getPostsResult(category?: string): Promise<DataResult<BlogPost[]>> {
+  if (!isSupabaseConfigured) {
+    const all = category && category !== 'all'
+      ? seedPosts.filter((post) => post.category === category)
+      : seedPosts;
+    return { ok: true, data: [...all].sort((a, b) => Date.parse(b.published_at) - Date.parse(a.published_at)) };
+  }
+  const supabase = await db();
+  if (!supabase) return { ok: true, data: seedPosts };
+  let query = supabase.from('blog_posts').select('*').order('published_at', { ascending: false });
+  if (category && category !== 'all') query = query.eq('category', category);
+  const { data, error } = await query;
+  if (error) return { ok: false, error: 'query_failed', message: error.message };
+  return { ok: true, data: (data ?? []) as BlogPost[] };
+}
+
 async function fetchPosts(): Promise<BlogPost[]> {
   const supabase = await db();
   if (!supabase) return seedPosts;
@@ -218,8 +335,15 @@ export async function getFeaturedPost(): Promise<BlogPost | null> {
 }
 
 export async function getPost(slug: string): Promise<BlogPost | null> {
-  const posts = await getPosts();
-  return posts.find((post) => post.slug === slug) ?? null;
+  if (!isSupabaseConfigured) return seedPosts.find((post) => post.slug === slug) ?? null;
+  const supabase = await db();
+  if (!supabase) return seedPosts.find((post) => post.slug === slug) ?? null;
+  const { data, error } = await supabase.from('blog_posts').select('*').eq('slug', slug).maybeSingle();
+  if (error) {
+    console.error('[data] post:', error.message);
+    return null;
+  }
+  return (data as BlogPost | null) ?? null;
 }
 
 export async function getReviews(tripId?: string): Promise<Review[]> {

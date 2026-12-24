@@ -3,14 +3,14 @@
 import { createClient } from '@/lib/supabase/server';
 import { isSupabaseConfigured } from '@/lib/supabase/config';
 import { notify } from '@/lib/email';
-import { bookingSchema, contactSchema, newsletterSchema } from '@/lib/validation';
+import { validatedBookingSchema, contactSchema, newsletterSchema } from '@/lib/validation';
 
 export type ActionResult =
   | { ok: true }
   | { ok: false; error: 'validation' | 'unconfigured' | 'duplicate' | 'server' };
 
 export async function createBooking(input: unknown): Promise<ActionResult> {
-  const parsed = bookingSchema.safeParse(input);
+  const parsed = validatedBookingSchema.safeParse(input);
   if (!parsed.success) return { ok: false, error: 'validation' };
   if (!isSupabaseConfigured) return { ok: false, error: 'unconfigured' };
 

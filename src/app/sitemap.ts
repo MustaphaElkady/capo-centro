@@ -35,7 +35,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       changeFrequency: 'weekly' as const,
       priority: path === '' ? 1 : 0.7,
       alternates: {
-        languages: Object.fromEntries(locales.map((item) => [item, `${siteUrl}/${item}${path}`])),
+        languages: {
+          ...Object.fromEntries(locales.map((item) => [item, `${siteUrl}/${item}${path}`])),
+          'x-default': `${siteUrl}/en${path}`,
+        },
       },
     }))
   );

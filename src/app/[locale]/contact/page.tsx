@@ -6,13 +6,15 @@ import { ContactForm } from '@/components/forms/contact-form';
 import { contact as details, whatsappNumber } from '@/lib/site';
 import { whatsappLink } from '@/lib/utils';
 import { isLocale, type Locale } from '@/i18n/routing';
+import { localizedAlternates } from '@/lib/seo';
 
 export const dynamic = 'force-dynamic';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale: isLocale(locale) ? locale : 'en', namespace: 'contact' });
-  return { title: t('metaTitle'), description: t('metaDescription') };
+  const active: Locale = isLocale(locale) ? locale : 'en';
+  return { title: t('metaTitle'), description: t('metaDescription'), alternates: localizedAlternates(active, '/contact') };
 }
 
 export default async function ContactPage({ params }: { params: Promise<{ locale: string }> }) {

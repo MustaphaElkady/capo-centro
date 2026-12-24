@@ -1,18 +1,24 @@
 import Link from 'next/link';
+import Image from 'next/image';
 import { cn } from '@/lib/utils';
 
 export function Logo({ locale, className, compact }: { locale: string; className?: string; compact?: boolean }) {
   return (
-    <Link href={`/${locale}`} className={cn('group flex items-center gap-3', className)} aria-label="Capo Centro">
-      <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-brand-600 font-serif text-xl font-bold text-white shadow-sm ring-2 ring-brand-100 transition group-hover:bg-brand-700">
-        E
+    <Link href={`/${locale}`} className={cn('group flex min-h-11 items-center', className)} aria-label="Capo Centro">
+      <span className="hidden sm:inline-flex">
+        <Image
+          src="/brand/capo-centro-logo-primary.svg"
+          alt=""
+          width={168}
+          height={50}
+          priority
+          className="h-[50px] w-auto max-w-none"
+        />
       </span>
-      {!compact && (
-        <span className="flex flex-col leading-tight">
-          <span className="font-serif text-lg font-semibold text-brand-800">Capo Centro</span>
-          <span className="text-[11px] uppercase tracking-[0.16em] text-brand-500">Egypt Travel</span>
-        </span>
-      )}
+      <span className="sm:hidden">
+        <Image src="/brand/capo-centro-mark.svg" alt="" width={44} height={44} priority />
+      </span>
+      {compact && <span className="sr-only">Capo Centro</span>}
     </Link>
   );
 }
