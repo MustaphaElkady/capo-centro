@@ -5,6 +5,11 @@ const config: Config = {
   content: ['./src/**/*.{ts,tsx,mdx}'],
   theme: {
     extend: {
+      container: {
+        center: true,
+        padding: { DEFAULT: '1.5rem', lg: '2rem' },
+        screens: { sm: '1200px', md: '1200px', lg: '1200px', xl: '1200px', '2xl': '1200px' },
+      },
       colors: {
         brand: {
           50: '#F2F8F6',

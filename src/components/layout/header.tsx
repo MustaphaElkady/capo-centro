@@ -51,7 +51,7 @@ export function Header({ locale }: { locale: Locale }) {
         <div className="flex items-center gap-2">
           <a
             href={`tel:${contact.phone.replace(/\s/g, '')}`}
-            className="hidden items-center gap-2 rounded-full px-3 py-2 text-sm font-medium text-brand-700 hover:bg-brand-50 xl:flex"
+            className="hidden shrink-0 items-center gap-2 whitespace-nowrap rounded-full px-3 py-2 text-sm font-medium text-brand-700 hover:bg-brand-50 xl:flex"
           >
             <Phone className="h-4 w-4" aria-hidden />
             <span dir="ltr">{contact.phone}</span>
