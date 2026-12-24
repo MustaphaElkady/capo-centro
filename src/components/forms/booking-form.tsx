@@ -1,0 +1,186 @@
+'use client';
+
+import { useState } from 'react';
+import { useForm } from 'react-hook-form';
+import { zodResolver } from '@hookform/resolvers/zod';
+import { useTranslations } from 'next-intl';
+import { z } from 'zod';
+import { Button } from '@/components/ui/button';
+import { Input, Label, Select, Textarea, FieldError } from '@/components/ui/field';
+import { useToast } from '@/components/ui/toast';
+import { createBooking } from '@/actions/public';
+import type { BookingType } from '@/lib/types';
+
+const schema = z.object({
+  firstName: z.string().min(2),
+  lastName: z.string().min(2),
+  email: z.string().email(),
+  phone: z.string().min(6),
+  guests: z.coerce.number().int().min(1).max(50),
+  checkIn: z.string().min(1),
+  checkOut: z.string().optional(),
+  airport: z.string().optional(),
+  vehicleType: z.string().optional(),
+  specialRequests: z.string().optional(),
+});
+
+type FormValues = z.infer<typeof schema>;
+
+export function BookingForm({
+  bookingType,
+  itemId,
+  itemTitle,
+  airports = [],
+  vehicles = [],
+  defaultVehicle,
+  mode = 'trip',
+}: {
+  bookingType: BookingType;
+  itemId?: string | null;
+  itemTitle: string;
+  airports?: { value: string; label: string }[];
+  vehicles?: { value: string; label: string; price: number }[];
+  defaultVehicle?: string;
+  mode?: 'trip' | 'hotel' | 'transfer';
+}) {
+  const t = useTranslations('forms');
+  const { push } = useToast();
+  const [done, setDone] = useState(false);
+
+  const {
+    register,
+    handleSubmit,
+    reset,
+    formState: { errors, isSubmitting },
+  } = useForm<FormValues>({
+    resolver: zodResolver(schema),
+    defaultValues: {
+      guests: 2,
+      airport: airports[0]?.value ?? '',
+      vehicleType: defaultVehicle ?? vehicles[0]?.value ?? '',
+    },
+  });
+
+  async function onSubmit(values: FormValues) {
+    const vehicle = vehicles.find((item) => item.value === values.vehicleType);
+    const result = await createBooking({
+      bookingType,
+      itemId: itemId ?? null,
+      itemTitle: vehicle ? `${itemTitle} · ${vehicle.label}` : itemTitle,
+      firstName: values.firstName,
+      lastName: values.lastName,
+      email: values.email,
+      phone: values.phone,
+      guests: values.guests,
+      checkIn: values.checkIn,
+      checkOut: values.checkOut ?? '',
+      airport: mode === 'transfer' ? values.airport ?? '' : '',
+      specialRequests: values.specialRequests ?? '',
+    });
+
+    if (result.ok) {
+      setDone(true);
+      reset();
+      push(t('successTitle'), 'success');
+    } else if (result.error === 'unconfigured') {
+      push(t('errorTitle') + ' — Supabase is not configured (demo mode).', 'error');
+    } else {
+      push(t('errorText'), 'error');
+    }
+  }
+
+  if (done) {
+    return (
+      <div className="rounded-xl bg-brand-50 p-6 text-center">
+        <p className="font-serif text-lg font-semibold text-brand-800">{t('successTitle')}</p>
+        <p className="mt-2 text-sm text-brand-700">{t('bookingSuccess')}</p>
+      </div>
+    );
+  }
+
+  return (
+    <form onSubmit={handleSubmit(onSubmit)} className="space-y-4" noValidate>
+      <div className="grid gap-4 sm:grid-cols-2">
+        <div>
+          <Label htmlFor="firstName">{t('firstName')}</Label>
+          <Input id="firstName" autoComplete="given-name" {...register('firstName')} />
+          <FieldError>{errors.firstName && t('required')}</FieldError>
+        </div>
+        <div>
+          <Label htmlFor="lastName">{t('lastName')}</Label>
+          <Input id="lastName" autoComplete="family-name" {...register('lastName')} />
+          <FieldError>{errors.lastName && t('required')}</FieldError>
+        </div>
+      </div>
+
+      <div className="grid gap-4 sm:grid-cols-2">
+        <div>
+          <Label htmlFor="email">{t('email')}</Label>
+          <Input id="email" type="email" autoComplete="email" {...register('email')} />
+          <FieldError>{errors.email && t('invalidEmail')}</FieldError>
+        </div>
+        <div>
+          <Label htmlFor="phone">{t('phone')}</Label>
+          <Input id="phone" type="tel" autoComplete="tel" dir="ltr" {...register('phone')} />
+          <FieldError>{errors.phone && t('invalidPhone')}</FieldError>
+        </div>
+      </div>
+
+      {mode === 'transfer' && (
+        <div className="grid gap-4 sm:grid-cols-2">
+          <div>
+            <Label htmlFor="airport">{t('airport')}</Label>
+            <Select id="airport" {...register('airport')}>
+              {airports.map((airport) => (
+                <option key={airport.value} value={airport.value}>{airport.label}</option>
+              ))}
+            </Select>
+          </div>
+          <div>
+            <Label htmlFor="vehicleType">{t('vehicleType')}</Label>
+            <Select id="vehicleType" {...register('vehicleType')}>
+              {vehicles.map((vehicle) => (
+                <option key={vehicle.value} value={vehicle.value}>{vehicle.label}</option>
+              ))}
+            </Select>
+          </div>
+        </div>
+      )}
+
+      <div className="grid gap-4 sm:grid-cols-2">
+        <div>
+          <Label htmlFor="guests">{mode === 'transfer' ? t('passengers') : t('guests')}</Label>
+          <Select id="guests" {...register('guests')}>
+            {Array.from({ length: 10 }).map((_, index) => (
+              <option key={index + 1} value={index + 1}>{index + 1}</option>
+            ))}
+          </Select>
+          <FieldError>{errors.guests && t('guestsRange')}</FieldError>
+        </div>
+        <div>
+          <Label htmlFor="checkIn">{mode === 'hotel' ? t('checkIn') : t('preferredDate')}</Label>
+          <Input id="checkIn" type="date" {...register('checkIn')} />
+          <FieldError>{errors.checkIn && t('required')}</FieldError>
+        </div>
+      </div>
+
+      {mode === 'hotel' && (
+        <div>
+          <Label htmlFor="checkOut">{t('checkOut')}</Label>
+          <Input id="checkOut" type="date" {...register('checkOut')} />
+        </div>
+      )}
+
+      <div>
+        <Label htmlFor="specialRequests">
+          {t('specialRequests')} <span className="font-normal text-slate-400">({t('optional')})</span>
+        </Label>
+        <Textarea id="specialRequests" rows={3} {...register('specialRequests')} />
+      </div>
+
+      <Button type="submit" className="w-full" disabled={isSubmitting}>
+        {isSubmitting ? t('booking') : t('bookNow')}
+      </Button>
+    </form>
+  );
+}
