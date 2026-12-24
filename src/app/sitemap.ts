@@ -1,11 +1,12 @@
 import type { MetadataRoute } from 'next';
 import { locales } from '@/i18n/routing';
-import { siteUrl } from '@/lib/site';
+import { getSiteUrl } from '@/lib/site';
 import { getDestinations, getHotels, getPosts, getTrips } from '@/lib/data';
 
 export const dynamic = 'force-dynamic';
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+  const siteUrl = getSiteUrl();
   const [destinations, trips, hotels, posts] = await Promise.all([
     getDestinations(),
     getTrips(),

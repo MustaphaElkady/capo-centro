@@ -3,19 +3,21 @@ function normalizeSiteUrl(value: string): string {
   return withProtocol.replace(/\/+$/, '');
 }
 
-const explicitSiteUrl = process.env.NEXT_PUBLIC_SITE_URL?.trim();
-const vercelProductionUrl = process.env.VERCEL_PROJECT_PRODUCTION_URL?.trim();
+export function getSiteUrl(): string {
+  const explicitSiteUrl = process.env.NEXT_PUBLIC_SITE_URL?.trim();
+  if (explicitSiteUrl) return normalizeSiteUrl(explicitSiteUrl);
 
-export const siteUrl =
-  (explicitSiteUrl && normalizeSiteUrl(explicitSiteUrl)) ||
-  (vercelProductionUrl && normalizeSiteUrl(vercelProductionUrl)) ||
-  (process.env.NODE_ENV !== 'production'
-    ? 'http://localhost:3000'
-    : (() => {
-        throw new Error(
-          'NEXT_PUBLIC_SITE_URL or VERCEL_PROJECT_PRODUCTION_URL must be set in production.'
-        );
-      })());
+  if (typeof window === 'undefined') {
+    const vercelProductionUrl = process.env.VERCEL_PROJECT_PRODUCTION_URL?.trim();
+    if (vercelProductionUrl) return normalizeSiteUrl(vercelProductionUrl);
+  }
+
+  if (typeof window !== 'undefined' && window.location.origin) {
+    return normalizeSiteUrl(window.location.origin);
+  }
+
+  return 'http://localhost:3000';
+}
 
 export const whatsappNumber = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? '+201234567890';
 

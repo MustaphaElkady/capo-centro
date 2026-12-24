@@ -8,7 +8,7 @@ import { Header } from '@/components/layout/header';
 import { Footer } from '@/components/layout/footer';
 import { WhatsAppButton } from '@/components/layout/whatsapp-button';
 import { ToastProvider } from '@/components/ui/toast';
-import { siteUrl } from '@/lib/site';
+import { getSiteUrl } from '@/lib/site';
 import '../globals.css';
 
 const inter = Inter({
@@ -26,6 +26,7 @@ const fraunces = Fraunces({
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
+  const siteUrl = getSiteUrl();
   const active = isLocale(locale) ? locale : routing.defaultLocale;
   const t = await getTranslations({ locale: active, namespace: 'meta' });
 
