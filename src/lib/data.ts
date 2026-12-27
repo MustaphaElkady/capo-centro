@@ -10,8 +10,10 @@ import {
 } from '@/lib/seed-data';
 import type {
   BlogPost,
+  Destination,
   FaqEntry,
   Guide,
+  Review,
   Booking,
   ContactMessage,
   Destination,
@@ -497,3 +499,22 @@ export async function getAdminFaqs(): Promise<FaqEntry[]> {
   return data as FaqEntry[];
 }
 
+/** Every destination, for the admin list. */
+export async function getAdminDestinations(): Promise<Destination[]> {
+  if (!isSupabaseConfigured) return [];
+  const supabase = await createClient();
+  if (!supabase) return [];
+  const { data, error } = await supabase.from('destinations').select('*').order('slug');
+  if (error || !data) return [];
+  return data as Destination[];
+}
+
+/** Every review, for the admin list. */
+export async function getAdminReviews(): Promise<Review[]> {
+  if (!isSupabaseConfigured) return [];
+  const supabase = await createClient();
+  if (!supabase) return [];
+  const { data, error } = await supabase.from('reviews').select('*').order('created_at', { ascending: false });
+  if (error || !data) return [];
+  return data as Review[];
+}

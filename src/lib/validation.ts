@@ -254,3 +254,31 @@ export const settingsSchema = z.object({
 });
 
 export type SettingsInput = z.infer<typeof settingsSchema>;
+
+/** Brief item 13: a guide or driver, published only with the owner's permission. */
+export const guideSchema = z.object({
+  id: z.string().uuid().optional(),
+  name: z.string().min(2).max(120),
+  photo_url: optionalLink(),
+  languages: z.array(z.string().max(40)).optional(),
+  permission_granted: z.coerce.boolean().optional(),
+});
+
+/** Destinations are what trips and hotels hang off. */
+export const destinationSchema = z.object({
+  id: z.string().uuid().optional(),
+  slug: z.string().regex(/^[a-z0-9-]+$/).min(2).max(80),
+  name_i18n: z.record(z.string()),
+  description_i18n: z.record(z.string()),
+  highlights_i18n: z.record(z.array(z.string())),
+  image_url: z.string().max(500),
+});
+
+/** Guest reviews. Only published rows are shown on a trip page. */
+export const reviewSchema = z.object({
+  id: z.string().uuid().optional(),
+  author_name: z.string().min(2).max(120),
+  rating: z.coerce.number().int().min(1).max(5),
+  comment: z.string().min(2).max(2000),
+  locale: z.string().min(2).max(5),
+});
