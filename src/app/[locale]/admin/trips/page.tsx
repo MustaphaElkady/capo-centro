@@ -1,7 +1,7 @@
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { requireAdmin } from '@/lib/admin-guard';
 import { Collection, type FieldDef } from '@/components/admin/collection';
-import { getAdminTrips, getDestinations } from '@/lib/data';
+import { getAdminGuides, getAdminTrips, getDestinations } from '@/lib/data';
 import { isLocale, locales, type Locale } from '@/i18n/routing';
 import { text } from '@/lib/utils';
 
@@ -13,12 +13,13 @@ export default async function AdminTripsPage({ params }: { params: Promise<{ loc
   setRequestLocale(locale);
   await requireAdmin(locale);
 
-  const [t, entity, tripsT, trips, destinations] = await Promise.all([
+  const [t, entity, tripsT, trips, destinations, guides] = await Promise.all([
     getTranslations('admin'),
     getTranslations('admin.entity'),
     getTranslations('trips.categories'),
     getAdminTrips(),
     getDestinations(),
+    getAdminGuides(),
   ]);
 
   const empty = (value: string | string[] | Record<string, unknown>) =>
@@ -75,6 +76,19 @@ export default async function AdminTripsPage({ params }: { params: Promise<{ loc
     { name: 'pickup_time', label: entity('pickupTime'), type: 'text' },
     { name: 'return_time', label: entity('returnTime'), type: 'text' },
     { name: 'total_duration_minutes', label: entity('totalDuration'), type: 'number' },
+    { name: 'people-heading', label: entity('people'), type: 'heading', hint: entity('peopleHint') },
+    {
+      name: 'guide_id',
+      label: entity('linkedGuide'),
+      type: 'select',
+      options: [{ value: '', label: entity('none') }, ...guides.map((item) => ({ value: item.id, label: item.name }))],
+    },
+    {
+      name: 'driver_id',
+      label: entity('linkedDriver'),
+      type: 'select',
+      options: [{ value: '', label: entity('none') }, ...guides.map((item) => ({ value: item.id, label: item.name }))],
+    },
     { name: 'policies-heading', label: entity('policies'), type: 'heading', hint: entity('policiesHint') },
     { name: 'cancellation_policy_i18n', label: entity('cancellationPolicy'), type: 'i18n-textarea' },
     { name: 'weather_policy_i18n', label: entity('weatherPolicy'), type: 'i18n-textarea' },
@@ -129,6 +143,8 @@ export default async function AdminTripsPage({ params }: { params: Promise<{ loc
         pickup_time: '',
         return_time: '',
         total_duration_minutes: 0,
+        guide_id: '',
+        driver_id: '',
         cancellation_policy_i18n: empty(''),
         weather_policy_i18n: empty(''),
       }}

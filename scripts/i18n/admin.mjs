@@ -130,6 +130,16 @@ export const admin = {
         "Co najmniej 10 różnych zdjęć zatwierdzonych przez właściciela. Zdjęcia stockowe i demo się nie liczą.",
         "Mindestens 10 verschiedene, vom Inhaber freigegebene Fotos. Stock- und Demobilder zählen nicht."
       ),
+      people: t("People on this trip", "Persone di questo tour", "Osoby na tej wycieczce", "Personen auf dieser Tour"),
+      peopleHint: t(
+        "Link a guide and a driver from the guides list. A name and portrait are published only when that guide's permission box is ticked.",
+        "Collega una guida e un autista dall'elenco guide. Nome e foto sono pubblicati solo se la casella del permesso è spuntata.",
+        "Powiąż przewodnika i kierowcę z listy przewodników. Imię i zdjęcie są publikowane tylko po zaznaczeniu zgody.",
+        "Verknüpfen Sie einen Guide und einen Fahrer aus der Guide-Liste. Name und Foto werden nur veröffentlicht, wenn das Einverständnis gesetzt ist."
+      ),
+      linkedGuide: t("Guide", "Guida", "Przewodnik", "Guide"),
+      linkedDriver: t("Driver", "Autista", "Kierowca", "Fahrer"),
+      none: t("Not set", "Non impostato", "Nie ustawiono", "Nicht festgelegt"),
       bookingRules: t("Booking rules", "Regole di prenotazione", "Zasady rezerwacji", "Buchungsregeln"),
       bookingRulesHint: t(
         "Capacity, child pricing and payment terms. Anything left empty is not quoted on the site; the visitor is offered an inquiry instead.",

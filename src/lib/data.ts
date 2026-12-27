@@ -10,6 +10,7 @@ import {
 } from '@/lib/seed-data';
 import type {
   BlogPost,
+  Guide,
   Booking,
   ContactMessage,
   Destination,
@@ -437,4 +438,32 @@ export async function getTripBlockedDates(tripId: string): Promise<string[]> {
     .eq('trip_id', tripId);
   if (error || !data) return [];
   return data.map((row: { date: string }) => row.date).sort();
+}
+
+/**
+ * Brief item 13: guides are published only when the owner has confirmed
+ * permission. The RLS policy already hides the others; this filter keeps the
+ * same rule when the app runs on seed data.
+ */
+export async function getPublishedGuides(): Promise<Guide[]> {
+  if (!isSupabaseConfigured) return [];
+  const supabase = await createClient();
+  if (!supabase) return [];
+  const { data, error } = await supabase
+    .from('guides')
+    .select('*')
+    .eq('permission_granted', true)
+    .order('name');
+  if (error || !data) return [];
+  return data as Guide[];
+}
+
+/** Every guide, for the admin selects. Requires an admin session. */
+export async function getAdminGuides(): Promise<Guide[]> {
+  if (!isSupabaseConfigured) return [];
+  const supabase = await createClient();
+  if (!supabase) return [];
+  const { data, error } = await supabase.from('guides').select('*').order('name');
+  if (error || !data) return [];
+  return data as Guide[];
 }

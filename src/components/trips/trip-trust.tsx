@@ -1,7 +1,7 @@
 import { getTranslations } from 'next-intl/server';
 import { MapPin, Plane, ShieldCheck } from 'lucide-react';
 import { GuideMedia } from '@/components/trips/guide-media';
-import type { Trip } from '@/lib/types';
+import type { Guide, Trip } from '@/lib/types';
 
 const clean = (value?: string | null) => value?.trim() ?? '';
 
@@ -14,13 +14,16 @@ const clean = (value?: string | null) => value?.trim() ?? '';
  * filled and returns nothing at all when none of them are, so an untouched trip
  * page is exactly the page it was before.
  */
-export async function TripTrust({ trip }: { trip: Trip }) {
+export async function TripTrust({ trip, guide }: { trip: Trip; guide?: Guide | null }) {
   const t = await getTranslations('trips');
 
-  const guideName = clean(trip.guide_name);
-  const guidePhoto = clean(trip.guide_photo_url);
+  // A linked guide wins over the free-text fields, but only when the owner has
+  // confirmed permission to publish the name and portrait.
+  const linkedGuide = guide && guide.permission_granted ? guide : null;
+  const guideName = clean(linkedGuide?.name) || clean(trip.guide_name);
+  const guidePhoto = clean(linkedGuide?.photo_url) || clean(trip.guide_photo_url);
   const guideVideo = clean(trip.guide_video_url);
-  const guideLanguages = clean(trip.guide_languages);
+  const guideLanguages = (linkedGuide?.languages?.length ? linkedGuide.languages.join(', ') : '') || clean(trip.guide_languages);
   const guideNote = clean(trip.guide_note);
 
   const meetingName = clean(trip.meeting_point_name);

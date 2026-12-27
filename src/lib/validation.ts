@@ -160,6 +160,8 @@ export const tripSchema = z.object({
   pickup_time: optionalText(10),
   return_time: optionalText(10),
   total_duration_minutes: optionalInt(0, 20160),
+  guide_id: z.preprocess(blankToNull, z.string().uuid().nullable().optional()),
+  driver_id: z.preprocess(blankToNull, z.string().uuid().nullable().optional()),
 }).superRefine((value, ctx) => {
   if (
     typeof value.min_guests === 'number' &&

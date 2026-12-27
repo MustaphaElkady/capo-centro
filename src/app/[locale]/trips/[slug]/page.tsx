@@ -9,7 +9,7 @@ import { BookingForm } from '@/components/forms/booking-form';
 import { Stars } from '@/components/cards';
 import { TripTrust } from '@/components/trips/trip-trust';
 import { TripTerms } from '@/components/trips/trip-terms';
-import { getDestinationById, getRelatedTrips, getReviews, getTrip, getTripBlockedDates } from '@/lib/data';
+import { getDestinationById, getPublishedGuides, getRelatedTrips, getReviews, getTrip, getTripBlockedDates } from '@/lib/data';
 import { isLocale, type Locale } from '@/i18n/routing';
 import { list, money, shortDate, text, whatsappLink } from '@/lib/utils';
 import { whatsappNumber } from '@/lib/site';
@@ -54,7 +54,11 @@ export default async function TripPage({
     getRelatedTrips(trip.destination_id, trip.slug, 3),
   ]);
 
-  const blockedDates = await getTripBlockedDates(trip.id);
+  const [blockedDates, publishedGuides] = await Promise.all([
+    getTripBlockedDates(trip.id),
+    getPublishedGuides(),
+  ]);
+  const tripGuide = trip.guide_id ? publishedGuides.find((item) => item.id === trip.guide_id) ?? null : null;
   const title = text(trip.title_i18n, locale);
   const itinerary = (trip.itinerary_i18n[locale] ?? trip.itinerary_i18n.en) ?? [];
   const included = list(trip.included_i18n, locale);
@@ -105,7 +109,7 @@ export default async function TripPage({
               ))}
             </div>
 
-            <TripTrust trip={trip} />
+            <TripTrust trip={trip} guide={tripGuide} />
             <TripTerms trip={trip} locale={locale} />
 
             <section>

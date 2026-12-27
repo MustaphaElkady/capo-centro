@@ -89,6 +89,9 @@ export interface Trip {
   pickup_time?: string | null;
   return_time?: string | null;
   total_duration_minutes?: number | null;
+  /** Brief item 13: the guide and driver linked to this trip. */
+  guide_id?: string | null;
+  driver_id?: string | null;
 
   created_at: string;
 }
