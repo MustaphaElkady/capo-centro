@@ -14,11 +14,45 @@ export const admin = {
       newsletter: t("Subscribers", "Iscritti", "Subskrybenci", "Abonnenten"),
       faq: t("FAQ", "FAQ", "FAQ", "FAQ"),
       settings: t("Settings", "Impostazioni", "Ustawienia", "Einstellungen"),
+      security: t("Security", "Sicurezza", "Bezpieczeństwo", "Sicherheit"),
       guides: t("Guides", "Guide", "Przewodnicy", "Guides"),
       destinations: t("Destinations", "Destinazioni", "Kierunki", "Reiseziele"),
       reviews: t("Reviews", "Recensioni", "Opinie", "Bewertungen"),
       backToSite: t("Back to site", "Torna al sito", "Powrót na stronę", "Zur Website"),
       signOut: t("Sign out", "Esci", "Wyloguj", "Abmelden"),
+    },
+    security: {
+      pageTitle: t("Sign-in security", "Sicurezza dell'accesso", "Bezpieczeństwo logowania", "Sicherheit der Anmeldung"),
+      pageSubtitle: t(
+        "Add a second step to your own sign-in. Nothing is enforced yet: you can enrol now and switch enforcement on when you are ready.",
+        "Aggiungi un secondo passaggio al tuo accesso. Nulla è obbligatorio: puoi registrarti ora e attivare l'obbligo quando vuoi.",
+        "Dodaj drugi krok do swojego logowania. Nic nie jest wymuszane: możesz zarejestrować się teraz i włączyć wymóg później.",
+        "Füge einen zweiten Schritt für deine Anmeldung hinzu. Noch wird nichts erzwungen: du kannst dich jetzt registrieren und die Pflicht später aktivieren."
+      ),
+      title: t("Authenticator app", "App di autenticazione", "Aplikacja uwierzytelniająca", "Authenticator-App"),
+      subtitle: t(
+        "Scan the code with an authenticator app, then enter the six digits it shows. Keep the recovery codes your app offers somewhere safe.",
+        "Inquadra il codice con un'app di autenticazione, poi inserisci le sei cifre che mostra. Conserva i codici di recupero in un posto sicuro.",
+        "Zeskanuj kod w aplikacji uwierzytelniającej i wpisz sześć cyfr, które pokaże. Zachowaj kody zapasowe w bezpiecznym miejscu.",
+        "Scanne den Code mit einer Authenticator-App und gib dann die sechs Ziffern ein. Bewahre die Wiederherstellungscodes sicher auf."
+      ),
+      factor: t("Factor", "Fattore", "Składnik", "Faktor"),
+      enrol: t("Set up two-factor", "Attiva la verifica in due passaggi", "Włącz weryfikację dwuetapową", "Zwei-Faktor einrichten"),
+      working: t("Working…", "Attendere…", "Chwilę…", "Einen Moment…"),
+      scan: t("Scan this with your authenticator app", "Inquadra con la tua app di autenticazione", "Zeskanuj w aplikacji uwierzytelniającej", "Mit der Authenticator-App scannen"),
+      secret: t("Or type this key", "Oppure digita questa chiave", "Albo wpisz ten klucz", "Oder diesen Schlüssel eingeben"),
+      code: t("Six-digit code", "Codice a sei cifre", "Kod sześciocyfrowy", "Sechsstelliger Code"),
+      verify: t("Confirm", "Conferma", "Potwierdź", "Bestätigen"),
+      enrolled: t("Two-factor is set up on this account.", "La verifica in due passaggi è attiva su questo account.", "Weryfikacja dwuetapowa jest włączona na tym koncie.", "Zwei-Faktor ist für dieses Konto eingerichtet."),
+      removed: t("The factor was removed.", "Il fattore è stato rimosso.", "Składnik został usunięty.", "Der Faktor wurde entfernt."),
+      remove: t("Remove", "Rimuovi", "Usuń", "Entfernen"),
+      error: t("That did not work. Try again.", "Non ha funzionato. Riprova.", "Nie udało się. Spróbuj ponownie.", "Das hat nicht funktioniert. Bitte erneut versuchen."),
+      notEnforced: t(
+        "Not enforced yet: signing in still accepts your password alone. Enforcement is switched on separately, once you have enrolled and stored your recovery codes.",
+        "Non ancora obbligatorio: l'accesso accetta ancora la sola password. L'obbligo si attiva a parte, dopo la registrazione e il salvataggio dei codici di recupero.",
+        "Jeszcze nie jest wymagane: logowanie nadal przyjmuje samo hasło. Wymóg włącza się osobno, po rejestracji i zapisaniu kodów zapasowych.",
+        "Noch nicht erzwungen: die Anmeldung akzeptiert weiterhin nur das Passwort. Die Pflicht wird getrennt aktiviert, nachdem du dich registriert und die Wiederherstellungscodes gespeichert hast."
+      ),
     },
     settings: {
       title: t("Company details", "Dati aziendali", "Dane firmy", "Firmendaten"),
