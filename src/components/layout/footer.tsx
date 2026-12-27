@@ -1,8 +1,9 @@
 import { useTranslations } from 'next-intl';
 import Link from 'next/link';
 import Image from 'next/image';
-import { Facebook, Instagram, Mail, MapPin, Phone } from 'lucide-react';
-import { contact } from '@/lib/site';
+import { Facebook, Instagram, Mail, MapPin, MessageCircle, Phone } from 'lucide-react';
+import { contact, inquiryMessage, whatsappNumber } from '@/lib/site';
+import { whatsappLink } from '@/lib/utils';
 import type { Locale } from '@/i18n/routing';
 import type { ResolvedSettings } from '@/lib/settings';
 
@@ -52,6 +53,10 @@ export function Footer({ locale, settings }: { locale: Locale; settings?: Resolv
             <li className="flex items-start gap-2">
               <Phone className="mt-0.5 h-4 w-4 shrink-0 text-brand-500" aria-hidden />
               <a href={`tel:${contact.phone.replace(/\s/g, '')}`} dir="ltr" className="hover:text-brand-700">{contact.phone}</a>
+            </li>
+            <li className="flex items-start gap-2">
+              <MessageCircle className="mt-0.5 h-4 w-4 shrink-0 text-brand-500" aria-hidden />
+              <a href={whatsappLink(whatsappNumber, inquiryMessage())} target="_blank" rel="noreferrer noopener" dir="ltr" className="hover:text-brand-700">{whatsappNumber}</a>
             </li>
             <li className="flex items-start gap-2">
               <Mail className="mt-0.5 h-4 w-4 shrink-0 text-brand-500" aria-hidden />

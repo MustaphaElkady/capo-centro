@@ -27,12 +27,13 @@ export function getSiteUrl(): string {
  * number, no emergency number, no extra phone lines. The UI offers an inquiry
  * call to action instead until the field is filled in the admin area.
  */
-export const whatsappNumber = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? '+20 100 009 8140';
+export const whatsappNumber = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? '+20 105 505 6483';
 
 export const contact = {
-  /** Owner-confirmed, monitored line. */
-  phone: '+20 100 009 8140',
+  /** Owner-confirmed line for calls. WhatsApp runs on its own number below. */
+  phone: '+20 112 406 1637',
   email: 'info@capocentro.com',
+  /** Owner-confirmed WhatsApp line, the primary number for messages. */
   whatsapp: whatsappNumber,
   facebook: 'https://www.facebook.com/',
   instagram: 'https://www.instagram.com/',
