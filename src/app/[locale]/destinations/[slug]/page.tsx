@@ -87,7 +87,7 @@ export default async function DestinationPage({ params }: { params: Promise<{ lo
   return (
     <div className="bg-canvas pb-16">
       <section className="relative h-[380px] w-full overflow-hidden bg-brand-900 md:h-[440px]">
-        <Image src={destination.image_url} alt={name} fill priority sizes="100vw" className="object-cover" />
+        <Image src={destination.image_url} alt={text(destination.image_alt_i18n ?? null, locale) || name} fill priority sizes="100vw" className="object-cover" />
         <div className="absolute inset-0 bg-brand-900/40 bg-gradient-to-t from-brand-900/95 via-brand-900/60 to-brand-900/30" />
         <div className="container relative flex h-full flex-col justify-end pb-10 text-white">
           <Breadcrumbs

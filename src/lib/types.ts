@@ -31,6 +31,7 @@ export interface Destination {
   highlights_i18n: I18nList;
   quick_facts_i18n: I18nFacts;
   image_url: string;
+  image_alt_i18n?: I18nText | null;
   created_at: string;
 }
 

@@ -1,7 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { Clock, MapPin, Star, Users } from 'lucide-react';
-import { cn, money } from '@/lib/utils';
+import { cn, money, text } from '@/lib/utils';
 import type { Locale } from '@/i18n/routing';
 import type { Destination, Hotel, Trip } from '@/lib/types';
 
@@ -87,7 +87,7 @@ export function DestinationCard({
       href={`/${locale}/destinations/${destination.slug}`}
       className="group relative flex aspect-[3/4] overflow-hidden rounded-card shadow-card"
     >
-      <Image src={destination.image_url} alt={name} fill sizes="(max-width: 768px) 100vw, 33vw" className="object-cover" />
+      <Image src={destination.image_url} alt={text(destination.image_alt_i18n ?? null, locale) || name} fill sizes="(max-width: 768px) 100vw, 33vw" className="object-cover" />
       <div className="absolute inset-0 bg-gradient-to-t from-brand-900/85 via-brand-900/20 to-transparent" />
       <div className="relative mt-auto w-full p-5 text-white">
         <h3 className="font-serif text-subheading font-medium">{name}</h3>

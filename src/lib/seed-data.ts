@@ -71,7 +71,8 @@ export const seedDestinations: Destination[] = [
         "currency": "Ägyptisches Pfund (EGP)"
       }
     },
-    "image_url": "/photos/trip-snorkel.svg",
+    "image_url": "/photos/trips/turtle-jellyfish-03.webp",
+    "image_alt_i18n": {"en": "A sea turtle swimming over a reef", "it": "Una tartaruga marina sul reef", "pl": "Żółw morski nad rafą", "de": "Eine Meeresschildkröte über dem Riff"},
     "created_at": "2026-01-01T00:00:00Z"
   },
   {
@@ -141,7 +142,8 @@ export const seedDestinations: Destination[] = [
         "currency": "Ägyptisches Pfund (EGP)"
       }
     },
-    "image_url": "/photos/trip-beach.svg",
+    "image_url": "/photos/trips/beach-umbrellas-07.webp",
+    "image_alt_i18n": {"en": "Umbrellas and loungers on a wide sand beach", "it": "Ombrelloni e lettini su una spiaggia di sabbia", "pl": "Parasole i leżaki na szerokiej piaszczystej plaży", "de": "Sonnenschirme und Liegen an einem weiten Sandstrand"},
     "created_at": "2026-01-01T00:00:00Z"
   },
   {
@@ -211,7 +213,8 @@ export const seedDestinations: Destination[] = [
         "currency": "Ägyptisches Pfund (EGP)"
       }
     },
-    "image_url": "/photos/trip-felucca.svg",
+    "image_url": "/photos/trips/luxor-colonnade-17.webp",
+    "image_alt_i18n": {"en": "Carved columns of an ancient Egyptian temple", "it": "Colonne scolpite di un tempio egizio", "pl": "Rzeźbione kolumny starożytnej egipskiej świątyni", "de": "Gemeißelte Säulen eines altägyptischen Tempels"},
     "created_at": "2026-01-01T00:00:00Z"
   }
 ];
