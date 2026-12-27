@@ -449,6 +449,8 @@
       "emergency247": "Questa linea è attiva 24/7",
       "emergencyHint": "Mostrato come chiamata rapida nella pagina contatti. L'etichetta 24/7 appare solo se la casella è spuntata.",
       "contactEmail": "Email di contatto",
+      "phone": "Numero per le chiamate",
+      "phoneHint": "Compare nell'intestazione, nel footer e nella pagina contatti. Lascia vuoto per usare il valore predefinito.",
       "whatsapp": "Numero WhatsApp",
       "save": "Salva",
       "saving": "Salvataggio...",

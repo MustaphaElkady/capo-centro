@@ -86,6 +86,13 @@ export const admin = {
         "Erscheint als Direktwahl auf der Kontaktseite. Das 24/7-Label nur mit gesetztem Haken."
       ),
       contactEmail: t("Contact email", "Email di contatto", "E-mail kontaktowy", "Kontakt-E-Mail"),
+      phone: t("Number for phone calls", "Numero per le chiamate", "Numer do połączeń", "Nummer für Anrufe"),
+      phoneHint: t(
+        "Shown in the header, the footer and on the contact page. Leave empty to use the default.",
+        "Compare nell'intestazione, nel footer e nella pagina contatti. Lascia vuoto per usare il valore predefinito.",
+        "Pojawia się w nagłówku, stopce i na stronie kontaktu. Puste pole oznacza wartość domyślną.",
+        "Erscheint in der Kopfzeile, im Footer und auf der Kontaktseite. Leer lassen für den Standardwert."
+      ),
       whatsapp: t("WhatsApp number", "Numero WhatsApp", "Numer WhatsApp", "WhatsApp-Nummer"),
       save: t("Save", "Salva", "Zapisz", "Speichern"),
       saving: t("Saving...", "Salvataggio...", "Zapisywanie...", "Wird gespeichert..."),

@@ -20,6 +20,7 @@ export interface ResolvedSettings {
   emergency247: boolean;
   contactEmail: string;
   whatsapp: string;
+  phone: string;
 }
 
 export const getSiteSettings = cache(async (): Promise<ResolvedSettings> => {
@@ -31,6 +32,7 @@ export const getSiteSettings = cache(async (): Promise<ResolvedSettings> => {
     emergency247: contact.emergencyIs24_7,
     contactEmail: contact.email,
     whatsapp: contact.whatsapp,
+    phone: contact.phone,
   };
 
   if (!isSupabaseConfigured) return fallback;
@@ -49,5 +51,6 @@ export const getSiteSettings = cache(async (): Promise<ResolvedSettings> => {
     emergency247: row.emergency_24_7 ?? fallback.emergency247,
     contactEmail: row.contact_email?.trim() || fallback.contactEmail,
     whatsapp: row.whatsapp?.trim() || fallback.whatsapp,
+    phone: row.phone?.trim() || fallback.phone,
   };
 });

@@ -253,6 +253,7 @@ export const settingsSchema = z.object({
     z.string().email().max(160).nullable().optional()
   ),
   whatsapp: optionalText(40),
+  phone: optionalText(40),
 });
 
 export type SettingsInput = z.infer<typeof settingsSchema>;

@@ -449,6 +449,8 @@
       "emergency247": "Diese Nummer ist rund um die Uhr besetzt",
       "emergencyHint": "Erscheint als Direktwahl auf der Kontaktseite. Das 24/7-Label nur mit gesetztem Haken.",
       "contactEmail": "Kontakt-E-Mail",
+      "phone": "Nummer für Anrufe",
+      "phoneHint": "Erscheint in der Kopfzeile, im Footer und auf der Kontaktseite. Leer lassen für den Standardwert.",
       "whatsapp": "WhatsApp-Nummer",
       "save": "Speichern",
       "saving": "Wird gespeichert...",

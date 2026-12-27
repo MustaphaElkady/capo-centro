@@ -20,7 +20,8 @@ const links = [
   { href: '/contact', key: 'contact' },
 ] as const;
 
-export function Header({ locale }: { locale: Locale }) {
+export function Header({ locale, phone }: { locale: Locale; phone?: string }) {
+  const callNumber = phone?.trim() || contact.phone;
   const t = useTranslations('nav');
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
@@ -50,11 +51,11 @@ export function Header({ locale }: { locale: Locale }) {
 
         <div className="flex items-center gap-2">
           <a
-            href={`tel:${contact.phone.replace(/\s/g, '')}`}
+            href={`tel:${callNumber.replace(/\s/g, '')}`}
             className="hidden shrink-0 items-center gap-2 whitespace-nowrap rounded-full px-3 py-2 text-sm font-medium text-brand-700 hover:bg-brand-50 xl:flex"
           >
             <Phone className="h-4 w-4" aria-hidden />
-            <span dir="ltr">{contact.phone}</span>
+            <span dir="ltr">{callNumber}</span>
           </a>
           <LanguageSwitcher locale={locale} label={t('language')} />
           <Link
@@ -91,8 +92,8 @@ export function Header({ locale }: { locale: Locale }) {
                 {t(link.key)}
               </Link>
             ))}
-            <a href={`tel:${contact.phone.replace(/\s/g, '')}`} className="px-3 py-3 text-sm font-medium text-brand-700" dir="ltr">
-              {contact.phone}
+            <a href={`tel:${callNumber.replace(/\s/g, '')}`} className="px-3 py-3 text-sm font-medium text-brand-700" dir="ltr">
+              {callNumber}
             </a>
           </nav>
         </div>

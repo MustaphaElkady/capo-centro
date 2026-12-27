@@ -52,7 +52,7 @@ export function Footer({ locale, settings }: { locale: Locale; settings?: Resolv
           <ul className="mt-4 space-y-3 text-small text-cream/85">
             <li className="flex items-start gap-2">
               <Phone className="mt-0.5 h-4 w-4 shrink-0 text-brand-500" aria-hidden />
-              <a href={`tel:${contact.phone.replace(/\s/g, '')}`} dir="ltr" className="hover:text-brand-700">{contact.phone}</a>
+              <a href={`tel:${(settings?.phone ?? contact.phone).replace(/\s/g, '')}`} dir="ltr" className="hover:text-brand-700">{settings?.phone ?? contact.phone}</a>
             </li>
             <li className="flex items-start gap-2">
               <MessageCircle className="mt-0.5 h-4 w-4 shrink-0 text-brand-500" aria-hidden />

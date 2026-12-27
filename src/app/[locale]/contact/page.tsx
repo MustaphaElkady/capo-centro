@@ -4,6 +4,7 @@ import { Clock, Mail, MapPin, MessageCircle, Phone } from 'lucide-react';
 import { Breadcrumbs } from '@/components/layout/breadcrumbs';
 import { ContactForm } from '@/components/forms/contact-form';
 import { contact as details, inquiryMessage, whatsappNumber } from '@/lib/site';
+import { getSiteSettings } from '@/lib/settings';
 import { whatsappLink } from '@/lib/utils';
 import { isLocale, type Locale } from '@/i18n/routing';
 import { localizedAlternates } from '@/lib/seo';
@@ -22,6 +23,9 @@ export default async function ContactPage({ params }: { params: Promise<{ locale
   const locale: Locale = isLocale(raw) ? raw : 'en';
   setRequestLocale(locale);
 
+  const settings = await getSiteSettings();
+  const callNumber = settings.phone || details.phone;
+
   const [t, common, footer] = await Promise.all([
     getTranslations('contact'),
     getTranslations('common'),
@@ -32,8 +36,8 @@ export default async function ContactPage({ params }: { params: Promise<{ locale
     {
       icon: Phone,
       title: t('phone'),
-      lines: details.emergencyPhone ? [details.phone, details.emergencyPhone] : [details.phone],
-      href: `tel:${details.phone.replace(/\s/g, '')}`,
+      lines: details.emergencyPhone ? [callNumber, details.emergencyPhone] : [callNumber],
+      href: `tel:${callNumber.replace(/\s/g, '')}`,
       dir: 'ltr' as const,
     },
     {
