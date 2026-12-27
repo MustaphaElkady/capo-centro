@@ -356,6 +356,7 @@
     "responseTime": "Average reply time: 3 hours"
   },
   "faqPage": {
+    "moreQuestions": "More questions we are asked",
     "metaTitle": "FAQ",
     "title": "Frequently Asked Questions",
     "subtitle": "Still unsure about something? Message us on WhatsApp."
@@ -386,6 +387,7 @@
       "blog": "Blog",
       "messages": "Messages",
       "newsletter": "Subscribers",
+      "faq": "FAQ",
       "backToSite": "Back to site",
       "signOut": "Sign out"
     },
@@ -455,6 +457,17 @@
       "category": "Category",
       "price": "Price (USD)",
       "duration": "Duration (days)",
+      "faqCategory": "Group",
+      "faqStatus": "Status",
+      "faqDraft": "Draft - not published",
+      "faqApproved": "Approved - published",
+      "faqSource": "Where it came from",
+      "faqSourceManual": "Written by us",
+      "faqSourceWhatsapp": "From a customer question",
+      "faqQuestion": "Question",
+      "faqAnswer": "Answer",
+      "faqRowTitle": "FAQ entry",
+      "faqUntitled": "Untitled",
       "propertyType": "Property type",
       "propertyHotel": "Hotel",
       "propertyApartment": "Apartment",

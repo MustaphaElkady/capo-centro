@@ -223,3 +223,16 @@ export const postSchema = z.object({
   cover_image: z.string().url(),
   published_at: z.string(),
 });
+
+/**
+ * Brief item 17: answers drafted from customer questions. A row is published
+ * only when status is 'approved'; the RLS policy enforces that on read.
+ */
+export const faqSchema = z.object({
+  id: z.string().uuid().optional(),
+  category: optionalText(60),
+  question_i18n: z.record(z.string()),
+  answer_i18n: z.record(z.string()),
+  status: z.enum(['draft', 'approved']),
+  source: z.enum(['whatsapp', 'manual']),
+});

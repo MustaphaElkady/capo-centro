@@ -212,6 +212,7 @@ export const pages = {
     responseTime: t("Average reply time: 3 hours", "Tempo medio di risposta: 3 ore", "Średni czas odpowiedzi: 3 godziny", "Durchschnittliche Antwortzeit: 3 Stunden"),
   },
   faqPage: {
+    moreQuestions: t("More questions we are asked", "Altre domande che ci fanno", "Inne pytania, które dostajemy", "Weitere Fragen, die uns gestellt werden"),
     metaTitle: t("FAQ", "Domande frequenti", "FAQ", "FAQ"),
     title: t("Frequently Asked Questions", "Domande frequenti", "Najczęściej zadawane pytania", "Häufige Fragen"),
     subtitle: t("Still unsure about something? Message us on WhatsApp.", "Hai ancora dubbi? Scrivici su WhatsApp.", "Masz jeszcze wątpliwości? Napisz na WhatsApp.", "Noch Fragen? Schreib uns auf WhatsApp."),

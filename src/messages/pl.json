@@ -356,6 +356,7 @@
     "responseTime": "Średni czas odpowiedzi: 3 godziny"
   },
   "faqPage": {
+    "moreQuestions": "Inne pytania, które dostajemy",
     "metaTitle": "FAQ",
     "title": "Najczęściej zadawane pytania",
     "subtitle": "Masz jeszcze wątpliwości? Napisz na WhatsApp."
@@ -386,6 +387,7 @@
       "blog": "Blog",
       "messages": "Wiadomości",
       "newsletter": "Subskrybenci",
+      "faq": "FAQ",
       "backToSite": "Powrót na stronę",
       "signOut": "Wyloguj"
     },
@@ -455,6 +457,17 @@
       "category": "Kategoria",
       "price": "Cena (USD)",
       "duration": "Czas trwania (dni)",
+      "faqCategory": "Grupa",
+      "faqStatus": "Status",
+      "faqDraft": "Szkic - niepublikowana",
+      "faqApproved": "Zatwierdzona - publikowana",
+      "faqSource": "Źródło",
+      "faqSourceManual": "Napisana przez nas",
+      "faqSourceWhatsapp": "Z pytania klienta",
+      "faqQuestion": "Pytanie",
+      "faqAnswer": "Odpowiedź",
+      "faqRowTitle": "Wpis FAQ",
+      "faqUntitled": "Bez tytułu",
       "propertyType": "Typ obiektu",
       "propertyHotel": "Hotel",
       "propertyApartment": "Apartament",

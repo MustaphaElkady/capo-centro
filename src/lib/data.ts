@@ -10,6 +10,7 @@ import {
 } from '@/lib/seed-data';
 import type {
   BlogPost,
+  FaqEntry,
   Guide,
   Booking,
   ContactMessage,
@@ -467,3 +468,32 @@ export async function getAdminGuides(): Promise<Guide[]> {
   if (error || !data) return [];
   return data as Guide[];
 }
+
+/**
+ * Brief item 17: only approved answers are public. The RLS policy already hides
+ * drafts; this filter keeps the same rule for the seed path and makes the intent
+ * explicit at the call site.
+ */
+export async function getApprovedFaqs(): Promise<FaqEntry[]> {
+  if (!isSupabaseConfigured) return [];
+  const supabase = await createClient();
+  if (!supabase) return [];
+  const { data, error } = await supabase
+    .from('faq_entries')
+    .select('*')
+    .eq('status', 'approved')
+    .order('category', { ascending: true });
+  if (error || !data) return [];
+  return data as FaqEntry[];
+}
+
+/** Every FAQ entry, drafts included. Requires an admin session. */
+export async function getAdminFaqs(): Promise<FaqEntry[]> {
+  if (!isSupabaseConfigured) return [];
+  const supabase = await createClient();
+  if (!supabase) return [];
+  const { data, error } = await supabase.from('faq_entries').select('*').order('created_at', { ascending: false });
+  if (error || !data) return [];
+  return data as FaqEntry[];
+}
+

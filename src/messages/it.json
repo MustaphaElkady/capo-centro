@@ -356,6 +356,7 @@
     "responseTime": "Tempo medio di risposta: 3 ore"
   },
   "faqPage": {
+    "moreQuestions": "Altre domande che ci fanno",
     "metaTitle": "Domande frequenti",
     "title": "Domande frequenti",
     "subtitle": "Hai ancora dubbi? Scrivici su WhatsApp."
@@ -386,6 +387,7 @@
       "blog": "Blog",
       "messages": "Messaggi",
       "newsletter": "Iscritti",
+      "faq": "FAQ",
       "backToSite": "Torna al sito",
       "signOut": "Esci"
     },
@@ -455,6 +457,17 @@
       "category": "Categoria",
       "price": "Prezzo (USD)",
       "duration": "Durata (giorni)",
+      "faqCategory": "Gruppo",
+      "faqStatus": "Stato",
+      "faqDraft": "Bozza - non pubblicata",
+      "faqApproved": "Approvata - pubblicata",
+      "faqSource": "Provenienza",
+      "faqSourceManual": "Scritta da noi",
+      "faqSourceWhatsapp": "Da una domanda del cliente",
+      "faqQuestion": "Domanda",
+      "faqAnswer": "Risposta",
+      "faqRowTitle": "Voce FAQ",
+      "faqUntitled": "Senza titolo",
       "propertyType": "Tipo di struttura",
       "propertyHotel": "Hotel",
       "propertyApartment": "Appartamento",

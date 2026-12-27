@@ -5,7 +5,7 @@ import type { SupabaseClient } from '@supabase/supabase-js';
 import { createClient } from '@/lib/supabase/server';
 import { getAdminUser } from '@/lib/admin-guard';
 import { createAdminClient } from '@/lib/supabase/admin';
-import { hotelSchema, postSchema, tripSchema, vehicleSchema } from '@/lib/validation';
+import { faqSchema, hotelSchema, postSchema, tripSchema, vehicleSchema } from '@/lib/validation';
 import type { BookingStatus } from '@/lib/types';
 
 export type { EntityTable };
@@ -28,6 +28,7 @@ const schemas = {
   hotels: hotelSchema,
   transfer_vehicles: vehicleSchema,
   blog_posts: postSchema,
+  faq_entries: faqSchema,
 } as const;
 
 export async function saveEntity(table: EntityTable, input: unknown): Promise<AdminResult> {
