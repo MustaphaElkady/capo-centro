@@ -21,7 +21,7 @@ export const tripsA = [
   },
   {
     slug: 'hurghada-diving-1', destination: 'hurghada', category: 'adventure', price: 449, duration_days: 4, is_bestseller: true,
-    images: ['trip-photo-turtle-swimmer', 'trip-photo-turtle-jellyfish'],
+    images: ['trip-diving', 'blog-redsea', 'dest-hurghada'],
     title: L('Hurghada Deep Sea Diving', 'Immersioni profonde a Hurghada', 'Nurkowanie głębinowe w Hurghadzie', 'Tiefseetauchen in Hurghada'),
     overview: L('Four days of guided diving for certified divers: two reef days, one wreck day on the Thistlegorm, and a night dive. Nitrox and full equipment included.', 'Quattro giorni di immersioni guidate per sub certificati: due giorni di barriera, uno sul relitto Thistlegorm e un’immersione notturna. Nitrox e attrezzatura inclusi.', 'Cztery dni nurkowania z przewodnikiem dla certyfikowanych nurków: dwa dni rafowe, jeden na wraku Thistlegorm i nurkowanie nocne. Nitrox i pełny sprzęt w cenie.', 'Vier Tage geführtes Tauchen für zertifizierte Taucher: zwei Rifftage, ein Wracktag auf der Thistlegorm und ein Nachttauchgang. Nitrox und komplette Ausrüstung inklusive.'),
     included: L(['8 guided dives including one night dive', 'Full equipment, 12L tanks and nitrox', 'PADI divemaster on every boat', 'Lunch and drinks on board'], ['8 immersioni guidate, inclusa una notturna', 'Attrezzatura completa, bombole 12L e nitrox', 'Divemaster PADI su ogni barca', 'Pranzo e bevande a bordo'], ['8 nurkowań z przewodnikiem, w tym nocne', 'Pełny sprzęt, butle 12 l i nitrox', 'Divemaster PADI na każdej łodzi', 'Lunch i napoje na pokładzie'], ['8 geführte Tauchgänge inkl. Nachttauchgang', 'Komplette Ausrüstung, 12-l-Flaschen und Nitrox', 'PADI-Divemaster auf jedem Boot', 'Mittagessen und Getränke an Bord']),

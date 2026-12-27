@@ -534,8 +534,9 @@ export const seedTrips: Trip[] = [
       "de": "Abfahrt jeden Montag und Donnerstag. Nur zertifizierte Taucher (Open Water oder gleichwertig), mindestens 10 geloggte Tauchgänge."
     },
     "images": [
-      "/photos/trips/turtle-swimmer-01.webp",
-      "/photos/trips/turtle-jellyfish-03.webp"
+      "/photos/trip-reef.svg",
+      "/photos/trip-reef.svg",
+      "/photos/trip-beach.svg"
     ],
     "created_at": "2026-01-01T00:00:00Z"
   },
