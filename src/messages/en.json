@@ -542,6 +542,7 @@
       "permission": "Permission to publish",
       "permissionHint": "Name and photo appear on the site only when this is ticked. Get it in writing first.",
       "published": "published",
+      "reviewPublishedHint": "Only published reviews appear on the site. Leave a review unpublished until a real guest wrote it.",
       "hidden": "hidden",
       "destinationRowTitle": "Destination",
       "imageUrl": "Image URL",

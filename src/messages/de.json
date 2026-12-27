@@ -542,6 +542,7 @@
       "permission": "Erlaubnis zur Veröffentlichung",
       "permissionHint": "Name und Foto erscheinen nur mit Haken auf der Website. Holen Sie vorher eine schriftliche Zusage ein.",
       "published": "veröffentlicht",
+      "reviewPublishedHint": "Nur veröffentlichte Bewertungen erscheinen auf der Seite. Lass eine Bewertung unveröffentlicht, bis ein echter Gast sie geschrieben hat.",
       "hidden": "verborgen",
       "destinationRowTitle": "Reiseziel",
       "imageUrl": "Bild-URL",

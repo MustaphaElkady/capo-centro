@@ -542,6 +542,7 @@
       "permission": "Permesso di pubblicazione",
       "permissionHint": "Nome e foto compaiono sul sito solo se spuntato. Ottieni prima il consenso scritto.",
       "published": "pubblicato",
+      "reviewPublishedHint": "Solo le recensioni pubblicate compaiono sul sito. Lascia non pubblicata una recensione finché non l'ha scritta un ospite reale.",
       "hidden": "nascosto",
       "destinationRowTitle": "Destinazione",
       "imageUrl": "URL immagine",

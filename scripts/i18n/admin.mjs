@@ -197,6 +197,12 @@ export const admin = {
         "Name und Foto erscheinen nur mit Haken auf der Website. Holen Sie vorher eine schriftliche Zusage ein."
       ),
       published: t("published", "pubblicato", "opublikowany", "veröffentlicht"),
+      reviewPublishedHint: t(
+        "Only published reviews appear on the site. Leave a review unpublished until a real guest wrote it.",
+        "Solo le recensioni pubblicate compaiono sul sito. Lascia non pubblicata una recensione finché non l'ha scritta un ospite reale.",
+        "Tylko opublikowane opinie pojawiają się na stronie. Nie publikuj opinii, dopóki nie napisał jej prawdziwy gość.",
+        "Nur veröffentlichte Bewertungen erscheinen auf der Seite. Lass eine Bewertung unveröffentlicht, bis ein echter Gast sie geschrieben hat."
+      ),
       hidden: t("hidden", "nascosto", "ukryty", "verborgen"),
       destinationRowTitle: t("Destination", "Destinazione", "Kierunek", "Reiseziel"),
       imageUrl: t("Image URL", "URL immagine", "URL zdjęcia", "Bild-URL"),

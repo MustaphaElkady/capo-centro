@@ -542,6 +542,7 @@
       "permission": "Zgoda na publikację",
       "permissionHint": "Imię i zdjęcie pojawiają się na stronie tylko po zaznaczeniu. Najpierw uzyskaj pisemną zgodę.",
       "published": "opublikowany",
+      "reviewPublishedHint": "Tylko opublikowane opinie pojawiają się na stronie. Nie publikuj opinii, dopóki nie napisał jej prawdziwy gość.",
       "hidden": "ukryty",
       "destinationRowTitle": "Kierunek",
       "imageUrl": "Adres URL zdjęcia",
