@@ -10,13 +10,11 @@ import {
 } from '@/lib/seed-data';
 import type {
   BlogPost,
-  Destination,
-  FaqEntry,
-  Guide,
-  Review,
   Booking,
   ContactMessage,
   Destination,
+  FaqEntry,
+  Guide,
   Hotel,
   NewsletterSubscriber,
   Review,
