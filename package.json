@@ -10,7 +10,9 @@
     "typecheck": "tsc --noEmit",
     "i18n:build": "node scripts/build-messages.mjs",
     "seed:build": "node scripts/build-seed.mjs",
-    "i18n:check": "node scripts/check-i18n.mjs"
+    "i18n:check": "node scripts/check-i18n.mjs",
+    "test": "vitest run",
+    "test:watch": "vitest"
   },
   "dependencies": {
     "@hookform/resolvers": "3.9.0",
@@ -38,6 +40,7 @@
     "playwright": "^1.49.1",
     "postcss": "8.4.49",
     "tailwindcss": "3.4.17",
-    "typescript": "5.9.3"
+    "typescript": "5.9.3",
+    "vitest": "^2.1.9"
   }
 }

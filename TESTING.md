@@ -59,6 +59,39 @@ The database was checked directly with `psql` for the row counts quoted above
    outside the settings-driven label, "within X hours") appears in the message
    files.
 
+## Automated tests, 2026-12-27
+
+There is now a Vitest suite: 35 tests across pricing, dates, the i18n fallback,
+captions and the Zod schemas. It runs locally:
+
+```
+npm test        # vitest run
+```
+
+Last run: **35 passed, 0 failed** (3 files, 591 ms), on a clean `npm ci` in a
+shallow clone. `npx tsc --noEmit` and `npx next lint` also pass on the same tree.
+
+Three tests failed on the first run and each one was worth having:
+
+- `facts()` returned an empty object instead of falling back to English. That was
+  a real gap in the fallback: `isBlank` did not treat `{}` as blank. Fixed in
+  `src/lib/utils.ts`.
+- Two expectations were wrong, not the code: a fully prepaid quote reports its
+  balance as `null` (nothing left to pay later), and `durationMinutesFromTimes`
+  accepts `8.30` as well as `08:30`.
+
+A copy guard also runs without a test runner: `node scripts/check-copy.mjs`
+fails when a message file contains a claim the site cannot back (a licence, an
+insurance cover, a hold period, a response time). It passes today.
+
+### Why npm ci failed before and works now
+
+`npm ci` hung in the deep `/workspace` tree with near-zero CPU. In a shallow
+clone (`/tmp/ci`) the same command installs 407 packages in about ten seconds
+with `--cache /tmp/npmcache`. So the earlier note in this file about the sandbox
+being unable to install was a path-depth problem, not the network, and the local
+commands above are now the first line of verification rather than the Vercel build.
+
 ## How to run the checks that exist
 
 ```
@@ -69,7 +102,6 @@ npm run lint           # next lint
 npm run build          # production build, typecheck and lint included
 ```
 
-`npm ci` cannot complete in the sandbox used for this work (deep-path filesystem
-stalls), so the Vercel build is the verification of record for the last three.
-That limitation is stated rather than hidden: a local `npm ci` on a normal machine
-should be run once before trusting the commands above.
+Install with `npm ci --no-audit --no-fund` in a shallow directory. The Vercel build
+remains the verification of record for what actually ships, because it builds the
+real deployment; the local commands are what catch a problem before the push.
