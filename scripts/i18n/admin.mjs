@@ -267,10 +267,10 @@ export const admin = {
       ),
       photos: t("photos", "foto", "zdjęć", "Fotos"),
       photosHint: t(
-        "At least 10 distinct, owner-approved photos. Stock images and demo images do not count.",
-        "Almeno 10 foto distinte approvate dal proprietario. Le immagini stock e demo non contano.",
-        "Co najmniej 10 różnych zdjęć zatwierdzonych przez właściciela. Zdjęcia stockowe i demo się nie liczą.",
-        "Mindestens 10 verschiedene, vom Inhaber freigegebene Fotos. Stock- und Demobilder zählen nicht."
+        "REQUIRED: at least 10 distinct, owner-approved photos. The images in place now are generated stand-ins that must be replaced with the owner's own photographs before launch. Stock images and demo images do not count.",
+        "OBBLIGATORIO: almeno 10 foto distinte approvate dal proprietario. Le immagini attuali sono segnaposto generati e vanno sostituite con le foto del proprietario prima del lancio. Le immagini stock e demo non contano.",
+        "WYMAGANE: co najmniej 10 różnych zdjęć zatwierdzonych przez właściciela. Obecne obrazy to wygenerowane atrapy i przed startem trzeba je zastąpić zdjęciami właściciela. Zdjęcia stockowe i demo się nie liczą.",
+        "PFLICHT: mindestens 10 verschiedene, vom Inhaber freigegebene Fotos. Die jetzt hinterlegten Bilder sind generierte Platzhalter und müssen vor dem Start durch eigene Fotos des Inhabers ersetzt werden. Stock- und Demobilder zählen nicht."
       ),
       photoCaptionsPerLanguage: t(
         "Captions per language",

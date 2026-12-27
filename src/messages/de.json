@@ -589,7 +589,7 @@
       "photoCaptions": "Bildunterschriften",
       "photoCaptionsHint": "Eine Zeile pro Foto, in derselben Reihenfolge wie die Galerie. Eine leere Zeile nutzt den Titel und die Fotonummer.",
       "photos": "Fotos",
-      "photosHint": "Mindestens 10 verschiedene, vom Inhaber freigegebene Fotos. Stock- und Demobilder zählen nicht.",
+      "photosHint": "PFLICHT: mindestens 10 verschiedene, vom Inhaber freigegebene Fotos. Die jetzt hinterlegten Bilder sind generierte Platzhalter und müssen vor dem Start durch eigene Fotos des Inhabers ersetzt werden. Stock- und Demobilder zählen nicht.",
       "photoCaptionsPerLanguage": "Bildunterschriften je Sprache",
       "photoCaptionsPerLanguageHint": "Eine Bildunterschrift pro Foto je Sprache, in derselben Reihenfolge wie die Galerie. Sie wird als Alternativtext in dieser Sprache verwendet; leer bedeutet die Angaben oben.",
       "people": "Personen auf dieser Tour",

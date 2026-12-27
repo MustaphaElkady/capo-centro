@@ -204,3 +204,10 @@ work is small and listed in section 9.
 `ARCHITECTURE.md`, `BUSINESS_REQUIREMENTS.md`, `CODE_AUDIT.md`, `SECURITY.md`,
 `PERFORMANCE.md`, `TESTING.md`, `DEPLOYMENT.md`, `CHANGELOG.md`, `AGENTS.md`,
 `IMAGE_SOURCES.md`, and this report.
+
+## Generated stand-in images (must be replaced before launch)
+
+- Property cards and detail pages use generated images: an exterior, a room and a shared space per property, eighteen in total. They are stand-ins; the owner has no property photographs yet.
+- Trip galleries are filled to ten images each with generated stand-ins. The owner's real photographs stay first in every gallery; the generated ones follow.
+- Guide portraits are generated stand-ins for six placeholder people in the demo data. Each guide needs a real photograph and written consent before launch.
+- Every generated image carries alt text in all four locales saying it is illustrative, and every image field is flagged REQUIRED in the admin.

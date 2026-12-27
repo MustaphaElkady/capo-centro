@@ -589,7 +589,7 @@
       "photoCaptions": "Didascalie delle foto",
       "photoCaptionsHint": "Una riga per foto, nello stesso ordine della galleria. Una riga vuota usa il titolo e il numero della foto.",
       "photos": "foto",
-      "photosHint": "Almeno 10 foto distinte approvate dal proprietario. Le immagini stock e demo non contano.",
+      "photosHint": "OBBLIGATORIO: almeno 10 foto distinte approvate dal proprietario. Le immagini attuali sono segnaposto generati e vanno sostituite con le foto del proprietario prima del lancio. Le immagini stock e demo non contano.",
       "photoCaptionsPerLanguage": "Didascalie per lingua",
       "photoCaptionsPerLanguageHint": "Una didascalia per foto per lingua, nello stesso ordine della galleria. Diventa il testo alternativo in quella lingua; se vuota vale la didascalia sopra.",
       "people": "Persone di questo tour",

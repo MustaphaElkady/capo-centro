@@ -589,7 +589,7 @@
       "photoCaptions": "Podpisy zdjęć",
       "photoCaptionsHint": "Jedna linia na zdjęcie, w tej samej kolejności co galeria. Pusta linia użyje tytułu i numeru zdjęcia.",
       "photos": "zdjęć",
-      "photosHint": "Co najmniej 10 różnych zdjęć zatwierdzonych przez właściciela. Zdjęcia stockowe i demo się nie liczą.",
+      "photosHint": "WYMAGANE: co najmniej 10 różnych zdjęć zatwierdzonych przez właściciela. Obecne obrazy to wygenerowane atrapy i przed startem trzeba je zastąpić zdjęciami właściciela. Zdjęcia stockowe i demo się nie liczą.",
       "photoCaptionsPerLanguage": "Podpisy w każdym języku",
       "photoCaptionsPerLanguageHint": "Jeden podpis na zdjęcie w każdym języku, w tej samej kolejności co galeria. Używany jako tekst alternatywny w tym języku; puste oznacza podpis powyżej.",
       "people": "Osoby na tej wycieczce",

@@ -589,7 +589,7 @@
       "photoCaptions": "Photo captions",
       "photoCaptionsHint": "One line per photo, in the same order as the gallery. A blank line falls back to the listing title and the photo number.",
       "photos": "photos",
-      "photosHint": "At least 10 distinct, owner-approved photos. Stock images and demo images do not count.",
+      "photosHint": "REQUIRED: at least 10 distinct, owner-approved photos. The images in place now are generated stand-ins that must be replaced with the owner's own photographs before launch. Stock images and demo images do not count.",
       "photoCaptionsPerLanguage": "Captions per language",
       "photoCaptionsPerLanguageHint": "One caption per photo per language, in the same order as the gallery. Used as the alt text in that language; empty falls back to the captions above.",
       "people": "People on this trip",

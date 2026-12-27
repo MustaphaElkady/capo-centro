@@ -63,3 +63,10 @@ screenshots for the FAQ work.
 Demo guides now exist as rows in `public.guides` (`supabase/seed-guides-demo.sql`)
 with `permission_granted = true` purely so the block renders; that flag must be
 revisited when the real names arrive.
+
+## Photographs before launch (REQUIRED)
+
+- Every property needs the owner's own photographs: at least ten per property, replacing the generated stand-in exterior, room and shared-space images now in place.
+- Every trip needs the owner's own photographs: the galleries are padded to ten images each with generated stand-ins, and those must be replaced.
+- Every guide needs a real photograph plus the written consent the guides table already requires (permission_granted) before the portrait is shown.
+- Generated stand-ins are labelled in the alt text and flagged REQUIRED in the admin. They are placeholders, not the property, not the trip and not the person.
