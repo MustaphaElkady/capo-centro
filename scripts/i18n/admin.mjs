@@ -138,6 +138,13 @@ export const admin = {
         "Alle Felder optional. Was leer bleibt, wird auf der Tourenseite nicht angezeigt. Die als Pflichtfeld markierten Felder enthalten Platzhaltertext, der vor dem Start ersetzt werden muss."
       ),
       required: t("Required", "Obbligatorio", "Wymagane", "Pflichtfeld"),
+      photoCaptions: t("Photo captions", "Didascalie delle foto", "Podpisy zdjęć", "Bildunterschriften"),
+      photoCaptionsHint: t(
+        "One line per photo, in the same order as the gallery. A blank line falls back to the listing title and the photo number.",
+        "Una riga per foto, nello stesso ordine della galleria. Una riga vuota usa il titolo e il numero della foto.",
+        "Jedna linia na zdjęcie, w tej samej kolejności co galeria. Pusta linia użyje tytułu i numeru zdjęcia.",
+        "Eine Zeile pro Foto, in derselben Reihenfolge wie die Galerie. Eine leere Zeile nutzt den Titel und die Fotonummer."
+      ),
       photos: t("photos", "foto", "zdjęć", "Fotos"),
       photosHint: t(
         "At least 10 distinct, owner-approved photos. Stock images and demo images do not count.",

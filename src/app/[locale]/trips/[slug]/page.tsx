@@ -8,6 +8,7 @@ import { FaqAccordion } from '@/components/faq-accordion';
 import { BookingForm } from '@/components/forms/booking-form';
 import { Stars } from '@/components/cards';
 import { TripTrust } from '@/components/trips/trip-trust';
+import { TripGallery } from '@/components/trips/trip-gallery';
 import { TripTerms } from '@/components/trips/trip-terms';
 import { getDestinationById, getPublishedGuides, getRelatedTrips, getReviews, getTrip, getTripBlockedDates } from '@/lib/data';
 import { isLocale, type Locale } from '@/i18n/routing';
@@ -98,16 +99,18 @@ export default async function TripPage({
       <div className="container py-10">
         <div className="grid gap-8 lg:grid-cols-[1fr_360px]">
           <div className="space-y-10">
-            <div className="grid gap-3 sm:grid-cols-2">
-              <div className="relative aspect-[16/10] overflow-hidden rounded-2xl sm:col-span-2">
-                <Image src={trip.images[0]} alt={title} fill sizes="(max-width: 1024px) 100vw, 66vw" className="object-cover" priority />
-              </div>
-              {trip.images.slice(1, 3).map((image, index) => (
-                <div key={image + index} className="relative aspect-[16/10] overflow-hidden rounded-2xl">
-                  <Image src={image} alt={`${title} ${index + 2}`} fill sizes="33vw" className="object-cover" />
-                </div>
-              ))}
-            </div>
+            <TripGallery
+              images={trip.images ?? []}
+              captions={trip.images_alt ?? null}
+              title={title}
+              labels={{
+                open: t('galleryOpen'),
+                close: t('galleryClose'),
+                next: t('galleryNext'),
+                previous: t('galleryPrevious'),
+                counter: (index: number, total: number) => t('galleryCounter', { index, total }),
+              }}
+            />
 
             <TripTrust trip={trip} guide={tripGuide} />
             <TripTerms trip={trip} locale={locale} />

@@ -49,6 +49,8 @@ export interface Trip {
   itinerary_i18n: I18nItinerary;
   departure_info_i18n: I18nText;
   images: string[];
+  /** Brief 7: caption per photo, same order as images. Empty entries fall back to a generated alt. */
+  images_alt?: (string | null)[] | null;
   /**
    * Trust block. Every field is optional and nullable: the section renders only
    * what is filled in, and a trip with none of them set looks exactly as it did
@@ -111,6 +113,8 @@ export interface Hotel {
   description_i18n: I18nText;
   amenities_i18n: I18nList;
   images: string[];
+  /** Brief 7: caption per photo, same order as images. */
+  images_alt?: (string | null)[] | null;
   created_at: string;
 }
 
