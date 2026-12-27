@@ -1,0 +1,85 @@
+name: CI
+
+on:
+  push:
+    branches: ['**']
+  pull_request:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+
+      - run: npm ci --no-audit --no-fund
+
+      # Messages are generated from scripts/i18n/*.mjs. This fails when the
+      # generated JSON is stale or a key is missing in one of the four locales.
+      - name: Messages are up to date
+        run: |
+          node scripts/build-messages.mjs
+          git diff --exit-code -- src/messages
+
+      - name: Message keys are complete
+        run: npm run i18n:check
+
+      # Fails when a message file carries a claim the site cannot back: a licence,
+      # an insurance cover, a hold period, a response time.
+      - name: Copy guard
+        run: npm run check:copy
+
+      - name: Unit tests
+        run: npm test
+
+      - name: Typecheck
+        run: npm run typecheck
+
+      - name: Lint
+        run: npm run lint
+
+      # The site falls back to the bundled demo dataset when Supabase is not
+      # configured, so the build needs no secrets here.
+      - name: Build
+        run: npm run build
+        env:
+          NEXT_TELEMETRY_DISABLED: '1'
+
+  smoke:
+    # Runs against the URL Vercel already published. Skipped on pull requests from
+    # forks, where no preview exists yet.
+    needs: verify
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+
+      - run: npm ci --no-audit --no-fund
+
+      - name: Install the browser
+        run: npx playwright install --with-deps chromium
+
+      - name: Browser tests against the deployment
+        run: npx playwright test
+        env:
+          PLAYWRIGHT_BASE_URL: ${{ vars.SMOKE_BASE_URL }}
+
+      - name: Smoke test the deployment
+        run: node scripts/smoke.mjs "${{ vars.SMOKE_BASE_URL }}"
+        env:
+          NEXT_TELEMETRY_DISABLED: '1'
