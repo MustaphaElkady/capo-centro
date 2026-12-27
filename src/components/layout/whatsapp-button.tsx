@@ -1,13 +1,13 @@
 import { useTranslations } from 'next-intl';
 import { MessageCircle } from 'lucide-react';
-import { contact, whatsappNumber } from '@/lib/site';
+import { contact, inquiryMessage, whatsappNumber } from '@/lib/site';
 import { whatsappLink } from '@/lib/utils';
 
 export function WhatsAppButton({ locale }: { locale: string }) {
   const t = useTranslations('common');
   return (
     <a
-      href={whatsappLink(whatsappNumber, 'Hello Egypt Travel, I would like to ask about a trip.')}
+      href={whatsappLink(whatsappNumber, inquiryMessage())}
       target="_blank"
       rel="noreferrer noopener"
       aria-label={t('whatsappUs')}

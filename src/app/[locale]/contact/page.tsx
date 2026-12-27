@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 import { Clock, Mail, MapPin, MessageCircle, Phone } from 'lucide-react';
 import { Breadcrumbs } from '@/components/layout/breadcrumbs';
 import { ContactForm } from '@/components/forms/contact-form';
-import { contact as details, whatsappNumber } from '@/lib/site';
+import { contact as details, inquiryMessage, whatsappNumber } from '@/lib/site';
 import { whatsappLink } from '@/lib/utils';
 import { isLocale, type Locale } from '@/i18n/routing';
 import { localizedAlternates } from '@/lib/seo';
@@ -32,21 +32,21 @@ export default async function ContactPage({ params }: { params: Promise<{ locale
     {
       icon: Phone,
       title: t('phone'),
-      lines: [details.phone, details.phoneAlt],
+      lines: details.emergencyPhone ? [details.phone, details.emergencyPhone] : [details.phone],
       href: `tel:${details.phone.replace(/\s/g, '')}`,
       dir: 'ltr' as const,
     },
     {
       icon: Mail,
       title: t('email'),
-      lines: [details.email, details.emailAlt],
+      lines: [details.email],
       href: `mailto:${details.email}`,
     },
     {
       icon: MessageCircle,
       title: t('whatsapp'),
       lines: [whatsappNumber],
-      href: whatsappLink(whatsappNumber, 'Hello Egypt Travel'),
+      href: whatsappLink(whatsappNumber, inquiryMessage()),
       dir: 'ltr' as const,
     },
     { icon: MapPin, title: t('address'), lines: [footer('address')] },
