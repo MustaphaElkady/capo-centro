@@ -13,7 +13,13 @@ export async function signIn(locale: string, input: unknown): Promise<{ ok: bool
   if (!supabase) return { ok: false };
 
   const { data: signIn, error } = await supabase.auth.signInWithPassword(parsed.data);
-  if (error || !signIn.user) return { ok: false };
+  if (error || !signIn.user) {
+    // The form shows one message for every failure, on purpose: it must not tell
+    // an attacker whether an address exists. The real reason goes to the server
+    // log so a genuine lockout can be told apart from a wrong password.
+    console.error('[auth] sign-in failed:', error?.code ?? error?.message ?? 'no user returned');
+    return { ok: false };
+  }
 
   // A valid password is not enough: the account must also be in public.admins.
   // Only an explicit "not an admin" closes the session. A failing lookup must not
@@ -21,6 +27,7 @@ export async function signIn(locale: string, input: unknown): Promise<{ ok: bool
   // applies the same rule on every request.
   const { data: isAdmin } = await supabase.rpc('is_admin', { check_user_id: signIn.user.id });
   if (isAdmin === false) {
+    console.error('[auth] sign-in refused: account is not in public.admins');
     await supabase.auth.signOut();
     return { ok: false };
   }
