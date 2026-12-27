@@ -44,6 +44,41 @@ const schemas = {
   reviews: reviewSchema,
 } as const;
 
+/**
+ * Admin forms edit every locale at once, so an untouched language arrives as an
+ * empty string or an empty list. Dropping those keys keeps "not translated yet"
+ * as one value (missing) instead of an empty string that would blank the page.
+ */
+function stripBlankLocales(value: unknown): unknown {
+  if (Array.isArray(value)) return value.map(stripBlankLocales);
+  if (!value || typeof value !== 'object') return value;
+  const record = value as Record<string, unknown>;
+  const keys = Object.keys(record);
+  const looksLikeI18n =
+    keys.length > 0 && keys.every((key) => (['en', 'it', 'pl', 'de'] as string[]).includes(key));
+  if (looksLikeI18n) {
+    const cleaned: Record<string, unknown> = {};
+    for (const [key, inner] of Object.entries(record)) {
+      const stripped = stripBlankLocales(inner);
+      if (stripped === null || stripped === undefined) continue;
+      if (typeof stripped === 'string' && stripped.trim() === '') continue;
+      if (Array.isArray(stripped) && stripped.length === 0) continue;
+      if (
+        typeof stripped === 'object' &&
+        !Array.isArray(stripped) &&
+        Object.keys(stripped as Record<string, unknown>).length === 0
+      ) {
+        continue;
+      }
+      cleaned[key] = stripped;
+    }
+    return cleaned;
+  }
+  const out: Record<string, unknown> = {};
+  for (const [key, inner] of Object.entries(record)) out[key] = stripBlankLocales(inner);
+  return out;
+}
+
 export async function saveEntity(table: EntityTable, input: unknown): Promise<AdminResult> {
   try {
     const supabase = await requireAdmin();
@@ -51,7 +86,7 @@ export async function saveEntity(table: EntityTable, input: unknown): Promise<Ad
     if (!parsed.success) {
       return { ok: false, error: parsed.error.issues[0]?.message ?? 'Invalid data' };
     }
-    const payload = { ...parsed.data } as Record<string, unknown>;
+    const payload = stripBlankLocales(parsed.data) as Record<string, unknown>;
     const id = payload.id as string | undefined;
     delete payload.id;
 

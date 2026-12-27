@@ -7,24 +7,40 @@ export function cn(...inputs: ClassValue[]) {
   return twMerge(clsx(inputs));
 }
 
+const isBlank = (value: unknown) =>
+  value === null ||
+  value === undefined ||
+  (typeof value === 'string' && value.trim() === '') ||
+  (Array.isArray(value) && value.length === 0);
+
+/**
+ * Picks the value for the visitor's language and falls back to English when that
+ * translation is missing or blank. A form that saves an empty string for a locale
+ * must not blank the page: an empty translation is a missing translation.
+ */
+function pick<T>(value: Record<string, T> | null | undefined, locale: Locale): T | null {
+  if (!value) return null;
+  const local = value[locale];
+  if (!isBlank(local)) return local;
+  const fallback = value.en;
+  if (!isBlank(fallback)) return fallback;
+  return null;
+}
+
 export function text(value: I18nText | null | undefined, locale: Locale): string {
-  if (!value) return '';
-  return value[locale] ?? value.en ?? '';
+  return pick(value, locale) ?? '';
 }
 
 export function list(value: I18nList | null | undefined, locale: Locale): string[] {
-  if (!value) return [];
-  return value[locale] ?? value.en ?? [];
+  return pick(value, locale) ?? [];
 }
 
 export function facts(value: I18nFacts | null | undefined, locale: Locale) {
-  if (!value) return null;
-  return value[locale] ?? value.en ?? null;
+  return pick(value, locale);
 }
 
 export function itinerary(value: I18nItinerary | null | undefined, locale: Locale) {
-  if (!value) return [];
-  return value[locale] ?? value.en ?? [];
+  return pick(value, locale) ?? [];
 }
 
 /**
