@@ -30,8 +30,8 @@ export function Header({ locale, phone }: { locale: Locale; phone?: string }) {
     href === '/' ? pathname === '/' : pathname === href || pathname.startsWith(`${href}/`);
 
   return (
-    <header className="sticky top-0 z-50 h-header border-b border-line bg-paper/94 backdrop-blur">
-      <div className="mx-auto flex h-header max-w-container items-center justify-between gap-4 px-6 lg:px-8">
+    <header className="sticky top-0 z-50 h-16 border-b border-brand-800 bg-brand-700 lg:h-header">
+      <div className="mx-auto flex h-16 max-w-container items-center justify-between gap-4 px-6 lg:h-header lg:px-8">
         <Logo locale={locale} />
 
         <nav className="hidden items-center gap-1 lg:flex" aria-label="Main">
@@ -41,7 +41,7 @@ export function Header({ locale, phone }: { locale: Locale; phone?: string }) {
               href={link.href}
               className={cn(
                 'rounded-control px-3 py-2 text-small font-medium transition',
-                isActive(link.href) ? 'bg-lagoon-100 text-lagoon-600' : 'text-ink hover:text-lagoon-600'
+                isActive(link.href) ? 'bg-brand-800 text-sunset-500' : 'text-cream hover:text-sunset-500'
               )}
             >
               {t(link.key)}
@@ -52,7 +52,7 @@ export function Header({ locale, phone }: { locale: Locale; phone?: string }) {
         <div className="flex items-center gap-2">
           <a
             href={`tel:${callNumber.replace(/\s/g, '')}`}
-            className="hidden shrink-0 items-center gap-2 whitespace-nowrap rounded-full px-3 py-2 text-sm font-medium text-brand-700 hover:bg-brand-50 xl:flex"
+            className="hidden shrink-0 items-center gap-2 whitespace-nowrap rounded-full px-3 py-2 text-sm font-medium text-cream hover:bg-brand-800 xl:flex"
           >
             <Phone className="h-4 w-4" aria-hidden />
             <span dir="ltr">{callNumber}</span>
@@ -60,14 +60,14 @@ export function Header({ locale, phone }: { locale: Locale; phone?: string }) {
           <LanguageSwitcher locale={locale} label={t('language')} />
           <Link
             href="/trips"
-            className="hidden h-12 items-center rounded-control bg-brand-700 px-6 text-label font-medium tracking-[0.02em] text-cream transition hover:bg-brand-500 sm:inline-flex"
+            className="hidden h-12 items-center rounded-control bg-sunset-500 px-6 text-label font-medium tracking-[0.02em] text-brand-700 transition hover:bg-sunset-300 sm:inline-flex"
           >
             {t('bookNow')}
           </Link>
           <button
             type="button"
             onClick={() => setOpen((value) => !value)}
-            className="inline-flex h-10 w-10 items-center justify-center rounded-pill border border-line text-brand-800 lg:hidden"
+            className="inline-flex h-10 w-10 items-center justify-center rounded-pill border border-brand-800 text-cream lg:hidden"
             aria-label={open ? t('close') : t('menu')}
             aria-expanded={open}
           >

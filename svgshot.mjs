@@ -1,0 +1,10 @@
+import { chromium } from 'playwright';
+import fs from 'fs';
+const svg = fs.readFileSync('/workspace/brand/Desert-Soul-Brand/ds.svg','utf8');
+const b = await chromium.launch({ channel:'chrome' });
+const p = await b.newPage({ viewport:{width:520,height:560} });
+await p.setContent(`<body style="margin:0;background:#063D40;display:flex;align-items:center;justify-content:center;height:560px">${svg.replace('viewBox','width="420" viewBox')}</body>`);
+await p.waitForTimeout(300);
+await p.screenshot({ path:'/tmp/ds-render.png' });
+await b.close();
+console.log('ok');

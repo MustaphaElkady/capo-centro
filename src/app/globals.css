@@ -3,26 +3,29 @@
 @tailwind utilities;
 
 :root {
-  /* Desert Soul tokens: Midnight, Ivory, Dune, Lagoon, Sunset, Slate. */
+  /* Desert Soul tokens: Petrol Green #063D40, Sand Gold #F4DCAE, Ivory #FCF9F1. */
   --color-pine-950: #041726;
   --color-pine-900: #06192A;
   --color-pine-800: #082031;
-  --color-pine-700: #092337;
+  --color-petrol: #063D40;
+  --color-gold: #F4DCAE;
+  --color-ivory: #FCF9F1;
+  --color-pine-700: #063D40;
   --color-pine-600: #123449;
   --color-pine-500: #1D4459;
   --color-pine-400: #2F5C71;
   --color-pine-200: #A9BEC7;
   --color-pine-100: #DCE5E8;
-  --color-sunset-700: #C56B23;
-  --color-sunset-500: #F39849;
-  --color-sunset-300: #F8B77D;
-  --color-sunset-100: #FCE9D6;
-  --color-paper: #FFFCF5;
-  --color-cream: #FFFCF5;
+  --color-sunset-700: #D8BC85;
+  --color-sunset-500: #F4DCAE;
+  --color-sunset-300: #F8EACA;
+  --color-sunset-100: #FBF3E2;
+  --color-paper: #FCF9F1;
+  --color-cream: #FCF9F1;
   --color-sand-100: #F1E4D1;
   --color-sand-200: #E5D3B8;
   --color-sand-300: #D3BC99;
-  --color-ink: #092337;
+  --color-ink: #063D40;
   --color-stone: #405461;
   --color-line: #E3D6C2;
   --color-lagoon: #006D70;
@@ -34,7 +37,7 @@
   --border: var(--color-line);
   --action: var(--color-pine-700);
   --action-hover: var(--color-pine-500);
-  --scrim: rgba(9, 35, 55, 0.58);
+  --scrim: rgba(6, 61, 64, 0.58);
   --focus-ring: var(--color-lagoon);
   --container: 1200px;
   --gutter: 24px;

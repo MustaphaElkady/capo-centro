@@ -1,58 +1,54 @@
 import Link from 'next/link';
-import Image from 'next/image';
 import { cn } from '@/lib/utils';
 
 /**
- * Desert Soul lockup: the doorway-horizon symbol plus the wordmark set in Fraunces.
- * The symbol is a proposed identity drawn from the cues of the owner's badge; it is
- * not an approved logo and must not be presented as one.
+ * Desert Soul lockup, built from the approved DS monogram supplied by the owner.
+ *
+ * The symbol is the flat gold mark on petrol (or petrol on ivory). No shadow, no
+ * gradient, no surrounding badge. Three variants: horizontal for the header and
+ * footer, stacked for social previews, icon-only where the wordmark would not fit.
  */
 export function Logo({
   locale,
   className,
-  tone = 'dark',
-  showTagline = true,
+  tone = 'gold',
+  variant = 'horizontal',
 }: {
   locale: string;
   className?: string;
-  tone?: 'dark' | 'light';
-  showTagline?: boolean;
+  /** gold: gold mark and wordmark on petrol. petrol: petrol on ivory. */
+  tone?: 'gold' | 'petrol';
+  variant?: 'horizontal' | 'stacked' | 'icon';
 }) {
-  const light = tone === 'light';
+  const mark = tone === 'gold' ? '/brand/ds-mark-gold.svg' : '/brand/ds-mark-petrol.svg';
+  const wordColour = tone === 'gold' ? 'text-sunset-500' : 'text-brand-700';
+  const markSize =
+    variant === 'icon' ? 'h-8 w-auto lg:h-[42px]' : 'h-8 w-auto lg:h-[42px]';
+
+  const wordmark = (
+    <span
+      className={cn(
+        'font-sans text-[13px] font-medium uppercase leading-none tracking-[0.13em] lg:text-[15px]',
+        wordColour
+      )}
+    >
+      Desert Soul
+    </span>
+  );
+
   return (
     <Link
       href={`/${locale}`}
-      className={cn('group flex min-h-11 items-center gap-2.5', className)}
-      aria-label="Desert Soul"
+      className={cn(
+        'group inline-flex min-h-11 items-center',
+        variant === 'stacked' ? 'flex-col gap-3' : 'gap-3',
+        className
+      )}
+      aria-label="Desert Soul, home"
     >
-      <Image
-        src={light ? '/brand/desert-soul-symbol-reverse.svg' : '/brand/desert-soul-symbol.svg'}
-        alt=""
-        width={36}
-        height={36}
-        priority
-        className="h-9 w-9 shrink-0"
-      />
-      <span className="flex flex-col leading-none">
-        <span
-          className={cn(
-            'font-serif text-[19px] font-semibold tracking-[-0.01em]',
-            light ? 'text-cream' : 'text-ink'
-          )}
-        >
-          Desert Soul
-        </span>
-        {showTagline && (
-          <span
-            className={cn(
-              'mt-1 text-[10px] uppercase tracking-[0.18em]',
-              light ? 'text-cream/70' : 'text-stone'
-            )}
-          >
-            Red Sea &middot; Egypt
-          </span>
-        )}
-      </span>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img src={mark} alt="" width={42} height={51} className={cn(markSize, 'shrink-0')} />
+      {variant !== 'icon' && wordmark}
     </Link>
   );
 }

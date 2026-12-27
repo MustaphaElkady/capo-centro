@@ -15,7 +15,7 @@ export function Footer({ locale, settings }: { locale: Locale; settings?: Resolv
     <footer className="mt-auto border-t border-cream/15 bg-brand-700 text-cream">
       <div className="mx-auto grid max-w-container gap-10 px-6 py-16 md:grid-cols-2 lg:grid-cols-4 lg:px-8">
         <div>
-          <Logo locale={locale} tone="light" />
+          <Logo locale={locale} tone="gold" />
           <p className="mt-4 text-small leading-6 text-cream/85">{t('about')}</p>
           <div className="mt-4 flex items-center gap-3">
             <a href={contact.facebook} target="_blank" rel="noreferrer noopener" aria-label="Facebook" className="rounded-pill bg-cream p-2 text-brand-700 hover:bg-brand-100">
