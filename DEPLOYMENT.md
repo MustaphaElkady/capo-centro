@@ -62,3 +62,21 @@ column would destroy any content the owner has since entered.
 - Supabase logs cover auth, Postgres and edge functions.
 - No error tracker is wired yet. Adding Sentry or equivalent is on the open list
   in CODE_AUDIT.md.
+
+## Continuous integration
+
+The CI workflow is versioned at `ci/ci.yml`. It belongs at `.github/workflows/ci.yml`
+and cannot be pushed there yet: the GitHub token used during the build has no
+`workflow` scope, so GitHub rejects files under `.github/workflows/`.
+
+To switch it on: add the `workflow` scope to the token (or paste the file into
+`.github/workflows/ci.yml` in the GitHub UI), delete `ci/ci.yml`, and set the
+repository variable `SMOKE_BASE_URL` to the deployed URL, for example
+`https://capo-centro.vercel.app`.
+
+It runs two jobs. `verify` regenerates the messages and fails if they are stale,
+checks that every key exists in all four locales, runs the copy guard, the Vitest
+suite, typecheck, lint and the production build. `smoke` runs on pushes, installs
+Chromium, runs the Playwright suite against the deployment URL, then the 21-check
+smoke test. Every one of those commands passes today when run by hand; see
+`TESTING.md` for the results.
