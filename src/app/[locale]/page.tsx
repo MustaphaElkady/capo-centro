@@ -142,15 +142,15 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
         </div>
       </Section>
 
-      <Section tone="canvas">
-              {reviews.length > 0 && (
-<SectionHeading title={reviewsT('title')} subtitle={reviewsT('subtitle')} />
-        <ReviewsCarousel
-          reviews={reviews}
-          locale={locale}
-          labels={{ previous: t('hero.previous'), next: t('hero.next') }}
-        />
-      </Section>
+      {reviews.length > 0 && (
+        <Section tone="canvas">
+          <SectionHeading title={reviewsT('title')} subtitle={reviewsT('subtitle')} />
+          <ReviewsCarousel
+            reviews={reviews}
+            locale={locale}
+            labels={{ previous: t('hero.previous'), next: t('hero.next') }}
+          />
+        </Section>
       )}
 
       <Section tone="white">
