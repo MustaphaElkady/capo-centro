@@ -12,7 +12,7 @@ import { TripGallery } from '@/components/trips/trip-gallery';
 import { TripTerms } from '@/components/trips/trip-terms';
 import { getDestinationById, getPublishedGuides, getRelatedTrips, getReviews, getTrip, getTripBlockedDates } from '@/lib/data';
 import { isLocale, type Locale } from '@/i18n/routing';
-import { list, money, shortDate, text, whatsappLink } from '@/lib/utils';
+import { captionsFor, list, money, shortDate, text, whatsappLink } from '@/lib/utils';
 import { whatsappNumber } from '@/lib/site';
 import { localizedAlternates } from '@/lib/seo';
 
@@ -101,7 +101,7 @@ export default async function TripPage({
           <div className="space-y-10">
             <TripGallery
               images={trip.images ?? []}
-              captions={trip.images_alt ?? null}
+              captions={captionsFor(trip.images_alt_i18n, trip.images_alt, locale)}
               title={title}
               labels={{
                 open: t('galleryOpen', { count: trip.images?.length ?? 0 }),

@@ -551,6 +551,8 @@
       "photoCaptionsHint": "Una riga per foto, nello stesso ordine della galleria. Una riga vuota usa il titolo e il numero della foto.",
       "photos": "foto",
       "photosHint": "Almeno 10 foto distinte approvate dal proprietario. Le immagini stock e demo non contano.",
+      "photoCaptionsPerLanguage": "Didascalie per lingua",
+      "photoCaptionsPerLanguageHint": "Una didascalia per foto per lingua, nello stesso ordine della galleria. Diventa il testo alternativo in quella lingua; se vuota vale la didascalia sopra.",
       "people": "Persone di questo tour",
       "peopleHint": "Collega una guida e un autista dall'elenco guide. Nome e foto sono pubblicati solo se la casella del permesso è spuntata.",
       "guideFallbackHint": "Solo per i tour senza guida collegata. Quando una guida è collegata, l'elenco guide è l'unica fonte per nome, foto e lingue e questo campo viene ignorato.",

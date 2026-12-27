@@ -551,6 +551,8 @@
       "photoCaptionsHint": "One line per photo, in the same order as the gallery. A blank line falls back to the listing title and the photo number.",
       "photos": "photos",
       "photosHint": "At least 10 distinct, owner-approved photos. Stock images and demo images do not count.",
+      "photoCaptionsPerLanguage": "Captions per language",
+      "photoCaptionsPerLanguageHint": "One caption per photo per language, in the same order as the gallery. Used as the alt text in that language; empty falls back to the captions above.",
       "people": "People on this trip",
       "peopleHint": "Link a guide and a driver from the guides list. A name and portrait are published only when that guide's permission box is ticked.",
       "guideFallbackHint": "Only for trips with no guide linked. Once a guide is linked above, the guides list is the single source for the name, photo and languages and this field is ignored.",

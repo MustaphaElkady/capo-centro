@@ -231,6 +231,18 @@ export const admin = {
         "Co najmniej 10 różnych zdjęć zatwierdzonych przez właściciela. Zdjęcia stockowe i demo się nie liczą.",
         "Mindestens 10 verschiedene, vom Inhaber freigegebene Fotos. Stock- und Demobilder zählen nicht."
       ),
+      photoCaptionsPerLanguage: t(
+        "Captions per language",
+        "Didascalie per lingua",
+        "Podpisy w każdym języku",
+        "Bildunterschriften je Sprache"
+      ),
+      photoCaptionsPerLanguageHint: t(
+        "One caption per photo per language, in the same order as the gallery. Used as the alt text in that language; empty falls back to the captions above.",
+        "Una didascalia per foto per lingua, nello stesso ordine della galleria. Diventa il testo alternativo in quella lingua; se vuota vale la didascalia sopra.",
+        "Jeden podpis na zdjęcie w każdym języku, w tej samej kolejności co galeria. Używany jako tekst alternatywny w tym języku; puste oznacza podpis powyżej.",
+        "Eine Bildunterschrift pro Foto je Sprache, in derselben Reihenfolge wie die Galerie. Sie wird als Alternativtext in dieser Sprache verwendet; leer bedeutet die Angaben oben."
+      ),
       people: t("People on this trip", "Persone di questo tour", "Osoby na tej wycieczce", "Personen auf dieser Tour"),
       peopleHint: t(
         "Link a guide and a driver from the guides list. A name and portrait are published only when that guide's permission box is ticked.",

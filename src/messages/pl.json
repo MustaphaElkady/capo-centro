@@ -551,6 +551,8 @@
       "photoCaptionsHint": "Jedna linia na zdjęcie, w tej samej kolejności co galeria. Pusta linia użyje tytułu i numeru zdjęcia.",
       "photos": "zdjęć",
       "photosHint": "Co najmniej 10 różnych zdjęć zatwierdzonych przez właściciela. Zdjęcia stockowe i demo się nie liczą.",
+      "photoCaptionsPerLanguage": "Podpisy w każdym języku",
+      "photoCaptionsPerLanguageHint": "Jeden podpis na zdjęcie w każdym języku, w tej samej kolejności co galeria. Używany jako tekst alternatywny w tym języku; puste oznacza podpis powyżej.",
       "people": "Osoby na tej wycieczce",
       "peopleHint": "Powiąż przewodnika i kierowcę z listy przewodników. Imię i zdjęcie są publikowane tylko po zaznaczeniu zgody.",
       "guideFallbackHint": "Tylko dla wycieczek bez powiązanego przewodnika. Po powiązaniu przewodnika lista przewodników jest jedynym źródłem imienia, zdjęcia i języków, a to pole jest ignorowane.",

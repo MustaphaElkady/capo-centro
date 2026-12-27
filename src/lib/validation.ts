@@ -133,6 +133,7 @@ export const tripSchema = z.object({
   departure_info_i18n: z.record(z.string()),
   images: z.array(z.string()),
   images_alt: z.array(z.string()).optional(),
+  images_alt_i18n: z.record(z.string(), z.array(z.string())).optional(),
   // Trust block. All optional, all nullable.
   guide_name: optionalText(120),
   guide_photo_url: optionalLink(),
@@ -201,6 +202,7 @@ export const hotelSchema = z.object({
   amenities_i18n: z.record(z.array(z.string())),
   images: z.array(z.string()),
   images_alt: z.array(z.string()).optional(),
+  images_alt_i18n: z.record(z.string(), z.array(z.string())).optional(),
 });
 
 export const vehicleSchema = z.object({

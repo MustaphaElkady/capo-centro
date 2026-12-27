@@ -9,7 +9,7 @@ import { Stars } from '@/components/cards';
 import { TripGallery } from '@/components/trips/trip-gallery';
 import { getDestinations, getHotel, getRelatedHotels } from '@/lib/data';
 import { isLocale, type Locale } from '@/i18n/routing';
-import { list, money, text } from '@/lib/utils';
+import { captionsFor, list, money, text } from '@/lib/utils';
 import { localizedAlternates } from '@/lib/seo';
 
 export const dynamic = 'force-dynamic';
@@ -81,7 +81,7 @@ export default async function HotelPage({ params }: { params: Promise<{ locale: 
           <div className="space-y-10">
             <TripGallery
               images={hotel.images ?? []}
-              captions={hotel.images_alt ?? null}
+              captions={captionsFor(hotel.images_alt_i18n, hotel.images_alt, locale)}
               title={name}
               labels={{
                 open: gallery('galleryOpen', { count: hotel.images?.length ?? 0 }),

@@ -97,3 +97,17 @@ export function durationMinutesFromTimes(
   const diff = end - start;
   return diff > 0 ? diff : diff + 24 * 60;
 }
+
+/**
+ * Captions for the visitor's language. Falls back to the single-language list,
+ * then to nothing, in which case the gallery builds an alt from the title.
+ */
+export function captionsFor(
+  byLocale: I18nList | null | undefined,
+  single: (string | null)[] | null | undefined,
+  locale: Locale
+): (string | null)[] | null {
+  const localized = list(byLocale, locale);
+  if (localized.length > 0) return localized;
+  return single && single.length > 0 ? single : null;
+}

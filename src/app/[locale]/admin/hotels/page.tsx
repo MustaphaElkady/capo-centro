@@ -53,6 +53,7 @@ export default async function AdminHotelsPage({ params }: { params: Promise<{ lo
     { name: 'amenities_i18n', label: entity('amenities'), type: 'i18n-list' },
     { name: 'images', label: entity('images'), type: 'images', hint: entity('photosHint') },
     { name: 'images_alt', label: entity('photoCaptions'), type: 'list', hint: entity('photoCaptionsHint') },
+    { name: 'images_alt_i18n', label: entity('photoCaptionsPerLanguage'), type: 'i18n-list', hint: entity('photoCaptionsPerLanguageHint') },
   ];
 
   return (
@@ -74,6 +75,7 @@ export default async function AdminHotelsPage({ params }: { params: Promise<{ lo
         amenities_i18n: empty([]),
         images: [],
         images_alt: [],
+        images_alt_i18n: empty([]),
       }}
     />
   );
