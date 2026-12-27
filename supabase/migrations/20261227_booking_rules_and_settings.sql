@@ -1,5 +1,5 @@
 -- ============================================================================
--- Capo Centro | booking rules, company settings and content sources
+-- Desert Soul | booking rules, company settings and content sources
 --
 -- Brief items 1, 2, 5, 7, 10, 13, 14, 15, 16 and 17.
 --

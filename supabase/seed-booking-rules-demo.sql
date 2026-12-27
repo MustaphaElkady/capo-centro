@@ -1,5 +1,5 @@
 -- ============================================================================
--- Capo Centro | demo booking rules and policies for the six trips
+-- Desert Soul | demo booking rules and policies for the six trips
 --
 -- CONTENT, not schema. It exists so the "Good to know before you book" panel
 -- is populated for the client walkthrough. Every value here is demo data and

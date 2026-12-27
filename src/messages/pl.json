@@ -1,7 +1,7 @@
 {
   "brand": {
-    "name": "Capo Centro",
-    "full": "Capo Centro",
+    "name": "Desert Soul",
+    "full": "Desert Soul",
     "tagline": "Wycieczki premium nad Morze Czerwone i Nil"
   },
   "nav": {
@@ -106,8 +106,8 @@
     "guestsRange": "Od 1 do 10 gości"
   },
   "meta": {
-    "siteName": "Capo Centro",
-    "title": "Capo Centro | Wycieczki nad Morze Czerwone i Nil",
+    "siteName": "Desert Soul",
+    "title": "Desert Soul | Wycieczki nad Morze Czerwone i Nil",
     "description": "Snorkeling, nurkowanie i wycieczki kulturowe w małych grupach w Marsa Alam, Hurghadzie i Luksorze z lokalnymi egipskimi przewodnikami."
   },
   "hero": {
@@ -442,7 +442,7 @@
     },
     "login": {
       "title": "Zaloguj się do panelu",
-      "subtitle": "Zaloguj się swoim adresem e-mail i hasłem administratora Capo Centro.",
+      "subtitle": "Zaloguj się swoim adresem e-mail i hasłem administratora Desert Soul.",
       "email": "E-mail",
       "password": "Hasło",
       "signIn": "Zaloguj się",

@@ -1,7 +1,7 @@
 {
   "brand": {
-    "name": "Capo Centro",
-    "full": "Capo Centro",
+    "name": "Desert Soul",
+    "full": "Desert Soul",
     "tagline": "Premium-Touren an das Rote Meer und den Nil"
   },
   "nav": {
@@ -106,8 +106,8 @@
     "guestsRange": "Zwischen 1 und 10 Gästen"
   },
   "meta": {
-    "siteName": "Capo Centro",
-    "title": "Capo Centro | Touren am Roten Meer und Nil",
+    "siteName": "Desert Soul",
+    "title": "Desert Soul | Touren am Roten Meer und Nil",
     "description": "Schnorchel-, Tauch- und Kulturreisen in Kleingruppen in Marsa Alam, Hurghada und Luxor mit einheimischen ägyptischen Guides."
   },
   "hero": {
@@ -442,7 +442,7 @@
     },
     "login": {
       "title": "Anmeldung zur Verwaltung",
-      "subtitle": "Melden Sie sich mit Ihrer Capo Centro Admin-E-Mail und Ihrem Passwort an.",
+      "subtitle": "Melden Sie sich mit Ihrer Desert Soul Admin-E-Mail und Ihrem Passwort an.",
       "email": "E-Mail",
       "password": "Passwort",
       "signIn": "Anmelden",

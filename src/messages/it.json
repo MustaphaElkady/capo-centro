@@ -1,7 +1,7 @@
 {
   "brand": {
-    "name": "Capo Centro",
-    "full": "Capo Centro",
+    "name": "Desert Soul",
+    "full": "Desert Soul",
     "tagline": "Tour premium sul Mar Rosso e sul Nilo"
   },
   "nav": {
@@ -106,8 +106,8 @@
     "guestsRange": "Da 1 a 10 ospiti"
   },
   "meta": {
-    "siteName": "Capo Centro",
-    "title": "Capo Centro | Tour Mar Rosso e Nilo",
+    "siteName": "Desert Soul",
+    "title": "Desert Soul | Tour Mar Rosso e Nilo",
     "description": "Tour di snorkeling, immersioni e cultura in piccoli gruppi a Marsa Alam, Hurghada e Luxor con guide egiziane locali."
   },
   "hero": {
@@ -442,7 +442,7 @@
     },
     "login": {
       "title": "Accedi all'area admin",
-      "subtitle": "Accedi con l'email e la password del tuo account amministratore Capo Centro.",
+      "subtitle": "Accedi con l'email e la password del tuo account amministratore Desert Soul.",
       "email": "Email",
       "password": "Password",
       "signIn": "Accedi",

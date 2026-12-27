@@ -1,4 +1,4 @@
-# Code audit | Capo Centro
+# Code audit | Desert Soul
 
 Baseline: main at 66eeb0a, 2026-12-27. Next.js 15.5.31, React 19, TypeScript,
 Tailwind, next-intl, Supabase, Zod, React Hook Form. Four locales (en, it, pl,

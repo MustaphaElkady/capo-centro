@@ -4,7 +4,7 @@ import { cn } from '@/lib/utils';
 
 export function Logo({ locale, className, compact }: { locale: string; className?: string; compact?: boolean }) {
   return (
-    <Link href={`/${locale}`} className={cn('group flex min-h-11 items-center', className)} aria-label="Capo Centro">
+    <Link href={`/${locale}`} className={cn('group flex min-h-11 items-center', className)} aria-label="Desert Soul">
       <span className="hidden sm:inline-flex">
         <Image
           src="/brand/capo-centro-logo-primary.svg"
@@ -18,7 +18,7 @@ export function Logo({ locale, className, compact }: { locale: string; className
       <span className="sm:hidden">
         <Image src="/brand/capo-centro-mark.svg" alt="" width={44} height={44} priority />
       </span>
-      {compact && <span className="sr-only">Capo Centro</span>}
+      {compact && <span className="sr-only">Desert Soul</span>}
     </Link>
   );
 }

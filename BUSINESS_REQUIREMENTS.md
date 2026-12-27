@@ -1,4 +1,4 @@
-# Capo Centro | Business requirements
+# Desert Soul | Business requirements
 
 Status of the 17 requirements in the owner's brief, mapped to the code that
 implements them, how each was verified, and what is still missing from the
@@ -13,7 +13,7 @@ implemented for some listings or surfaces. **Pending** = not started.
 
 | # | Requirement | Implementation | Verified | Owner input |
 | --- | --- | --- | --- | --- |
-| 1 | Official Arabic and English company names, Arabic right-to-left | English name applied everywhere as "Capo Centro" (title, footer, site name); `company.legalNameAr` holds the Arabic form flagged as awaiting confirmation; `site_settings` columns exist for the admin override | Live: page title and footer now read Capo Centro | Confirm the registered Arabic legal name |
+| 1 | Official Arabic and English company names, Arabic right-to-left | English name applied everywhere as "Desert Soul" (title, footer, site name); `company.legalNameAr` holds the Arabic form flagged as awaiting confirmation; `site_settings` columns exist for the admin override | Live: page title and footer now read Desert Soul | Confirm the registered Arabic legal name |
 | 2 | Ministry of Tourism license number in footer and contact page | `public.site_settings.license_number`; nothing renders until set | Column exists, deliberately empty | License number, with proof it is current |
 | 3 | One owner-confirmed WhatsApp number everywhere, prefilled with listing and date | `src/lib/site.ts` (`whatsappNumber`, `inquiryMessage`), `src/lib/utils.ts` (`whatsappLink`) | Live contact page shows `+20 100 009 8140` and `wa.me/201000098140?text=...` | None for the number. Date prefill on the trip page still sends title, duration and price only |
 | 4 | Verified company-domain email in contact links and booking mail | `src/lib/site.ts`, `src/lib/email.ts`, privacy text in all four locales | Live contact page shows `info@capocentro.com`; `i18n:check` green | Confirmed mailbox owner (works) |

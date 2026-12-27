@@ -1,5 +1,5 @@
 -- ============================================================================
--- Capo Centro | demo content for the "who meets you" trust block
+-- Desert Soul | demo content for the "who meets you" trust block
 --
 -- This is CONTENT, not schema. It exists so the trip pages look complete for a
 -- client walkthrough while the owner collects the real details. Every value
@@ -21,7 +21,7 @@ update public.trips set
   meeting_point_name = coalesce(meeting_point_name, 'Hurghada Marina, pier 3, in front of the dive centre'),
   meeting_point_photo_url = coalesce(meeting_point_photo_url, '/trust/meeting-point.svg'),
   meeting_map_url = coalesce(meeting_map_url, 'https://www.google.com/maps/search/?api=1&query=Hurghada+Marina'),
-  meeting_point_note = coalesce(meeting_point_note, 'Walk to the end of pier 3. Your guide is there from 30 minutes before departure holding a Capo Centro sign.'),
+  meeting_point_note = coalesce(meeting_point_note, 'Walk to the end of pier 3. Your guide is there from 30 minutes before departure holding a Desert Soul sign.'),
   late_arrival_note = coalesce(late_arrival_note, 'If your flight is delayed, send us a WhatsApp message with your flight number. We move you to the next boat at no extra cost.'),
   guarantee_text = coalesce(guarantee_text, 'If the sea is closed by the coast guard we reschedule your dive day free of charge, or refund it in full.')
 where slug = 'hurghada-diving-1';
@@ -47,7 +47,7 @@ update public.trips set
   meeting_point_name = coalesce(meeting_point_name, 'Luxor railway station, main entrance by the clock'),
   meeting_point_photo_url = coalesce(meeting_point_photo_url, '/trust/meeting-point.svg'),
   meeting_map_url = coalesce(meeting_map_url, 'https://www.google.com/maps/search/?api=1&query=Luxor+railway+station'),
-  meeting_point_note = coalesce(meeting_point_note, 'Your guide waits under the station clock with a Capo Centro sign, 20 minutes before the tour starts.'),
+  meeting_point_note = coalesce(meeting_point_note, 'Your guide waits under the station clock with a Desert Soul sign, 20 minutes before the tour starts.'),
   late_arrival_note = coalesce(late_arrival_note, 'Trains run late. Send us a message and we will adjust the pickup time and keep the day as planned.'),
   guarantee_text = coalesce(guarantee_text, 'If a site closes without notice we replace it with an equivalent visit and tell you before we set off.')
 where slug = 'luxor-cultural-1';

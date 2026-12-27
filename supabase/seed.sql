@@ -1,4 +1,4 @@
--- Seed data for Egypt Travel Experience (Capo Centro).
+-- Seed data for Egypt Travel Experience (Desert Soul).
 -- Every *_i18n column carries en, it, pl and de.
 begin;
 

@@ -1,4 +1,4 @@
-# Final report | Capo Centro
+# Final report | Desert Soul
 
 Master prompt section 14. Written 2026-12-27 against `main` at `d43e7f1` and the
 live production deployment. Everything below was measured or run on that day;
@@ -8,7 +8,7 @@ anything that was not verified is marked **untested** rather than assumed.
 
 ## 1. Executive summary
 
-The site is a working, deployable Capo Centro site: four locales, trips, hotels,
+The site is a working, deployable Desert Soul site: four locales, trips, hotels,
 transfers, blog, FAQ, contact, a bookings pipeline with server-side pricing, and an
 admin area that the owner can actually run. It is demo-ready today and it is not yet
 launch-ready, for one reason that is not technical: most of the content that makes it

@@ -2,8 +2,8 @@ import { t } from './t.mjs';
 
 export const common = {
   brand: {
-    name: t("Capo Centro", "Capo Centro", "Capo Centro", "Capo Centro"),
-    full: t("Capo Centro", "Capo Centro", "Capo Centro", "Capo Centro"),
+    name: t("Desert Soul", "Desert Soul", "Desert Soul", "Desert Soul"),
+    full: t("Desert Soul", "Desert Soul", "Desert Soul", "Desert Soul"),
     tagline: t("Premium tours to the Red Sea and the Nile", "Tour premium sul Mar Rosso e sul Nilo", "Wycieczki premium nad Morze Czerwone i Nil", "Premium-Touren an das Rote Meer und den Nil"),
   },
   nav: {

@@ -93,7 +93,7 @@ export const admin = {
     },
     login: {
       title: t("Sign in to the admin", "Accedi all'area admin", "Zaloguj się do panelu", "Anmeldung zur Verwaltung"),
-      subtitle: t("Sign in with your Capo Centro admin email and password.", "Accedi con l'email e la password del tuo account amministratore Capo Centro.", "Zaloguj się swoim adresem e-mail i hasłem administratora Capo Centro.", "Melden Sie sich mit Ihrer Capo Centro Admin-E-Mail und Ihrem Passwort an."),
+      subtitle: t("Sign in with your Desert Soul admin email and password.", "Accedi con l'email e la password del tuo account amministratore Desert Soul.", "Zaloguj się swoim adresem e-mail i hasłem administratora Desert Soul.", "Melden Sie sich mit Ihrer Desert Soul Admin-E-Mail und Ihrem Passwort an."),
       email: t("Email", "Email", "E-mail", "E-Mail"),
       password: t("Password", "Password", "Hasło", "Passwort"),
       signIn: t("Sign in", "Accedi", "Zaloguj się", "Anmelden"),

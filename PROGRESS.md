@@ -1,4 +1,4 @@
-# Resume notes — Capo Centro / Egypt Travel
+# Resume notes — Desert Soul / Egypt Travel
 
 Work dir: **/tmp/cc** (fast local disk). NEVER build in /workspace (rclone/S3 mount, ~20x slower).
 

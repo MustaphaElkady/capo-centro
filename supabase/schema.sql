@@ -1,5 +1,5 @@
 -- ============================================================================
--- Egypt Travel Experience (Capo Centro) — database schema
+-- Egypt Travel Experience (Desert Soul) — database schema
 -- Run this file first in the Supabase SQL editor, then seed.sql.
 -- ============================================================================
 

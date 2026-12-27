@@ -1,4 +1,4 @@
-# Security | Capo Centro
+# Security | Desert Soul
 
 What protects the site today, what it does not, and what has to happen before the
 owner takes real bookings. Written from the code and the live database on

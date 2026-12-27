@@ -1,4 +1,4 @@
-Capo Centro — 3 small fixes (25 Dec)
+Desert Soul — 3 small fixes (25 Dec)
 ====================================
 
 Files in this zip replace the same paths in your project folder.

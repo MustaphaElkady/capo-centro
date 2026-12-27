@@ -1,4 +1,4 @@
-# Performance | Capo Centro
+# Performance | Desert Soul
 
 Measured on 2026-12-27 against production (`https://capo-centro.vercel.app`), from
 a single vantage point. These are not Lighthouse scores: they are server timings

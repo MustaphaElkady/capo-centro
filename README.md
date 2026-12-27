@@ -1,11 +1,11 @@
-# Egypt Travel Experience — Capo Centro
+# Egypt Travel Experience — Desert Soul
 
 A production-ready, four-language Egypt tourism site: Next.js 15 (App Router, TypeScript,
 Server Components and Server Actions), Supabase (Postgres, Auth, Storage) and Cloudflare DNS
 in front of Vercel.
 
 - **Locales:** `en` (default), `it`, `pl`, `de` — all LTR.
-- **Brand:** Capo Centro badge in the header, Egypt Travel Experience in the footer.
+- **Brand:** Desert Soul badge in the header, Egypt Travel Experience in the footer.
 - **Palette:** deep teal `#0F5C6E` (hover `#0B4654`), off-white `#F8FAFC`, white cards, warm beige sections, amber newsletter banner, WhatsApp `#25D366`.
 - **Fonts:** Crimson Text (headings) and Inter (body), loaded with `next/font/google` including the `latin-ext` subset so Polish and German diacritics render correctly.
 

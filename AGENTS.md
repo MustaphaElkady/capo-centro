@@ -49,7 +49,7 @@ Say so explicitly in the report instead of claiming a local pass.
 
 ## Database work
 
-Use the session pooler URI from the vault login "Supabase (Capo Centro)" with
+Use the session pooler URI from the vault login "Supabase (Desert Soul)" with
 `psql`, delete the copied credential file afterwards, and record before/after
 schema, RLS state, policy list and row counts for every migration. Never run
 destructive statements. Keep `supabase/schema.sql` in step with the migrations.

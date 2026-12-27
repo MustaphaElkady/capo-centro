@@ -51,20 +51,20 @@ export const contact = {
  */
 export const company = {
   /** Owner-confirmed official English name, used for the brand, the title and the footer. */
-  brandName: 'Capo Centro',
-  legalNameEn: 'Capo Centro',
+  brandName: 'Desert Soul',
+  legalNameEn: 'Desert Soul',
   /**
-   * Arabic name. The owner confirmed this spelling as the Arabic form of the
-   * brand; the registered Arabic legal name is still awaiting his confirmation,
-   * so treat it as a brand translation, not a registered company name.
+   * Arabic name. Left empty on purpose: the new brand's Arabic form has not been
+   * confirmed by the owner, and an unconfirmed Arabic legal name must not appear
+   * on the site. The settings screen overrides this the moment he fills it in.
    */
-  legalNameAr: 'كابو سنترو',
+  legalNameAr: '',
   legalNameArStatus: 'awaiting-owner-confirmation' as const,
 };
 
 /** WhatsApp prefill: the listing the visitor is looking at, and the date. */
 export function inquiryMessage(listing?: string, date?: string): string {
-  const parts = ['Hello Capo Centro, I would like to ask about'];
+  const parts = ['Hello Desert Soul, I would like to ask about'];
   if (listing) parts.push(listing);
   if (date) parts.push(`for ${date}`);
   return `${parts.join(' ')}.`;

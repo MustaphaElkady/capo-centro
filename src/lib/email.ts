@@ -1,7 +1,7 @@
 import { Resend } from 'resend';
 
 const apiKey = process.env.RESEND_API_KEY;
-const from = process.env.RESEND_FROM_EMAIL ?? 'Capo Centro <onboarding@resend.dev>';
+const from = process.env.RESEND_FROM_EMAIL ?? 'Desert Soul <onboarding@resend.dev>';
 const to = process.env.NOTIFICATION_EMAIL ?? 'info@capocentro.com';
 
 /**

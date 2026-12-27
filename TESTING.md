@@ -1,4 +1,4 @@
-# Testing | Capo Centro
+# Testing | Desert Soul
 
 There is no automated test suite yet. This document records exactly what has been
 verified, how it was verified, and what a test suite has to cover first. Nothing

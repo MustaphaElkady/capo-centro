@@ -1,6 +1,6 @@
 # Changelog
 
-All changes to the Capo Centro site, newest first. Dates are the day the change
+All changes to the Desert Soul site, newest first. Dates are the day the change
 reached `main`.
 
 ## 2026-12-27

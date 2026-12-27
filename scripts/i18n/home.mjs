@@ -2,8 +2,8 @@ import { t } from './t.mjs';
 
 export const home = {
   meta: {
-    siteName: t("Capo Centro", "Capo Centro", "Capo Centro", "Capo Centro"),
-    title: t("Capo Centro | Red Sea & Nile Tours", "Capo Centro | Tour Mar Rosso e Nilo", "Capo Centro | Wycieczki nad Morze Czerwone i Nil", "Capo Centro | Touren am Roten Meer und Nil"),
+    siteName: t("Desert Soul", "Desert Soul", "Desert Soul", "Desert Soul"),
+    title: t("Desert Soul | Red Sea & Nile Tours", "Desert Soul | Tour Mar Rosso e Nilo", "Desert Soul | Wycieczki nad Morze Czerwone i Nil", "Desert Soul | Touren am Roten Meer und Nil"),
     description: t("Small-group snorkelling, diving and culture trips in Marsa Alam, Hurghada and Luxor with local Egyptian guides.", "Tour di snorkeling, immersioni e cultura in piccoli gruppi a Marsa Alam, Hurghada e Luxor con guide egiziane locali.", "Snorkeling, nurkowanie i wycieczki kulturowe w małych grupach w Marsa Alam, Hurghadzie i Luksorze z lokalnymi egipskimi przewodnikami.", "Schnorchel-, Tauch- und Kulturreisen in Kleingruppen in Marsa Alam, Hurghada und Luxor mit einheimischen ägyptischen Guides."),
   },
   hero: {

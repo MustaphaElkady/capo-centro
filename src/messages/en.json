@@ -1,7 +1,7 @@
 {
   "brand": {
-    "name": "Capo Centro",
-    "full": "Capo Centro",
+    "name": "Desert Soul",
+    "full": "Desert Soul",
     "tagline": "Premium tours to the Red Sea and the Nile"
   },
   "nav": {
@@ -106,8 +106,8 @@
     "guestsRange": "Between 1 and 10 guests"
   },
   "meta": {
-    "siteName": "Capo Centro",
-    "title": "Capo Centro | Red Sea & Nile Tours",
+    "siteName": "Desert Soul",
+    "title": "Desert Soul | Red Sea & Nile Tours",
     "description": "Small-group snorkelling, diving and culture trips in Marsa Alam, Hurghada and Luxor with local Egyptian guides."
   },
   "hero": {
@@ -442,7 +442,7 @@
     },
     "login": {
       "title": "Sign in to the admin",
-      "subtitle": "Sign in with your Capo Centro admin email and password.",
+      "subtitle": "Sign in with your Desert Soul admin email and password.",
       "email": "Email",
       "password": "Password",
       "signIn": "Sign in",
