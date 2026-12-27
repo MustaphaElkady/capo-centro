@@ -190,6 +190,7 @@ export const tripSchema = z.object({
 export const hotelSchema = z.object({
   id: z.string().uuid().optional(),
   slug: z.string().regex(/^[a-z0-9-]+$/).min(2).max(80),
+  property_type: z.enum(['hotel', 'apartment']).optional(),
   destination_id: z.string().uuid().nullable(),
   stars: z.coerce.number().int().min(1).max(5),
   price_per_night: z.coerce.number().min(0),

@@ -18,6 +18,8 @@ export type I18nItinerary = Record<Locale, ItineraryStop[]>;
 export type TripCategory = 'water-sports' | 'adventure' | 'culture' | 'history';
 export type BlogCategory = 'destinations' | 'travel-tips' | 'history' | 'accommodations';
 export type RoomType = 'single' | 'double' | 'suite';
+/** Brief item 7: apartments are accommodation too, not a separate catalogue. */
+export type PropertyType = 'hotel' | 'apartment';
 export type BookingType = 'trip' | 'hotel' | 'transfer';
 export type BookingStatus = 'pending' | 'confirmed' | 'cancelled';
 
@@ -99,6 +101,8 @@ export interface Trip {
 export interface Hotel {
   id: string;
   slug: string;
+  /** Brief item 7. Absent on rows created before the column existed. */
+  property_type?: PropertyType | null;
   destination_id: string | null;
   stars: number;
   price_per_night: number;

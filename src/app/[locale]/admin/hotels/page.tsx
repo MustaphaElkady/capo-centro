@@ -26,6 +26,15 @@ export default async function AdminHotelsPage({ params }: { params: Promise<{ lo
   const fields: FieldDef[] = [
     { name: 'slug', label: entity('slug'), type: 'text' },
     {
+      name: 'property_type',
+      label: entity('propertyType'),
+      type: 'select',
+      options: [
+        { value: 'hotel', label: entity('propertyHotel') },
+        { value: 'apartment', label: entity('propertyApartment') },
+      ],
+    },
+    {
       name: 'destination_id',
       label: entity('destination'),
       type: 'select',
@@ -54,6 +63,7 @@ export default async function AdminHotelsPage({ params }: { params: Promise<{ lo
       rows={hotels.map((hotel) => ({ id: hotel.id, label: text(hotel.name_i18n, 'en'), sub: `${hotel.slug} · $${hotel.price_per_night}` }))}
       emptyDraft={{
         slug: '',
+        property_type: 'hotel',
         destination_id: destinations[0]?.id ?? null,
         stars: 4,
         price_per_night: 0,
