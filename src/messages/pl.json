@@ -258,7 +258,7 @@
     "title": "Noclegi",
     "subtitle": "Hotele i apartamenty w Marsa Alam, Hurghadzie i Luksorze — z ceną i tym, co oferują.",
     "city": "Miasto",
-    "starClass": "{count} gwiazdki",
+    "starClass": "%count gwiazdki",
     "noResultsText": "Żaden obiekt nie pasuje do tych filtrów. Zmień filtr lub napisz do nas — powiemy, co jest dostępne.",
     "propertyType": "Typ obiektu",
     "anyType": "Hotele i apartamenty",

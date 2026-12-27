@@ -100,7 +100,7 @@ export const pages = {
     title: t("Properties", "Soggiorni", "Noclegi", "Unterkünfte"),
     subtitle: t("Hotels and apartments in Marsa Alam, Hurghada and Luxor, with the price and what each one offers.", "Hotel e appartamenti a Marsa Alam, Hurghada e Luxor, con il prezzo e quello che offrono.", "Hotele i apartamenty w Marsa Alam, Hurghadzie i Luksorze — z ceną i tym, co oferują.", "Hotels und Apartments in Marsa Alam, Hurghada und Luxor, mit Preis und Ausstattung."),
     city: t("City", "Città", "Miasto", "Stadt"),
-    starClass: t("{count}-star", "{count} stelle", "{count} gwiazdki", "{count} Sterne"),
+    starClass: t("%count-star", "%count stelle", "%count gwiazdki", "%count Sterne"),
     noResultsText: t("No property matches these filters yet. Change a filter, or contact us and we will tell you what is available.", "Nessuna struttura corrisponde a questi filtri. Cambia un filtro oppure contattaci e ti diciamo cosa è disponibile.", "Żaden obiekt nie pasuje do tych filtrów. Zmień filtr lub napisz do nas — powiemy, co jest dostępne.", "Keine Unterkunft passt zu diesen Filtern. Ändere einen Filter oder kontaktiere uns — wir sagen dir, was verfügbar ist."),
     propertyType: t("Property type", "Tipo di struttura", "Typ obiektu", "Objekttyp"),
     anyType: t("Hotels and apartments", "Hotel e appartamenti", "Hotele i apartamenty", "Hotels und Apartments"),
