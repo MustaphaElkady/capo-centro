@@ -3,7 +3,17 @@ import type { Locale } from '@/i18n/routing';
 export type I18nText = Record<Locale, string>;
 export type I18nList = Record<Locale, string[]>;
 export type I18nFacts = Record<Locale, { best_time: string; getting_there: string; language: string; currency: string }>;
-export type I18nItinerary = Record<Locale, { day: number; title: string; description: string }[]>;
+export interface ItineraryStop {
+  day: number;
+  title: string;
+  description: string;
+  /** Brief item 8: timed stops. All optional so existing itineraries still work. */
+  start_time?: string;
+  end_time?: string;
+  duration_minutes?: number;
+  kind?: 'pickup' | 'stop' | 'transfer' | 'return' | 'free-time';
+}
+export type I18nItinerary = Record<Locale, ItineraryStop[]>;
 
 export type TripCategory = 'water-sports' | 'adventure' | 'culture' | 'history';
 export type BlogCategory = 'destinations' | 'travel-tips' | 'history' | 'accommodations';
@@ -53,6 +63,33 @@ export interface Trip {
   meeting_point_note?: string | null;
   late_arrival_note?: string | null;
   guarantee_text?: string | null;
+
+  /*
+   * Brief items 8 to 16: booking rules, capacity and payment terms.
+   * Every field is optional and nullable. `null` means "not configured yet",
+   * and the public page must not invent a value: it shows the inquiry call to
+   * action instead. The admin sets these per trip.
+   */
+  min_guests?: number | null;
+  max_guests?: number | null;
+  child_age_min?: number | null;
+  child_age_max?: number | null;
+  /** Child price as a percentage of the adult price. */
+  child_price_percent?: number | null;
+  currency?: string | null;
+  payment_methods?: string[] | null;
+  /** Percentage of the total due at booking. */
+  deposit_percent?: number | null;
+  /** Days before departure the balance is due. */
+  balance_due_days?: number | null;
+  cancellation_policy_i18n?: I18nText | null;
+  weather_policy_i18n?: I18nText | null;
+  /** 0 = Sunday ... 6 = Saturday. */
+  operating_weekdays?: number[] | null;
+  pickup_time?: string | null;
+  return_time?: string | null;
+  total_duration_minutes?: number | null;
+
   created_at: string;
 }
 
@@ -117,6 +154,10 @@ export interface Booking {
   airport: string | null;
   special_requests: string | null;
   status: BookingStatus;
+  /** Server-calculated quote, so the amount quoted is the amount stored. */
+  quote_total?: number | null;
+  deposit_amount?: number | null;
+  currency?: string | null;
   created_at: string;
 }
 
@@ -132,5 +173,65 @@ export interface ContactMessage {
 export interface NewsletterSubscriber {
   id: string;
   email: string;
+  created_at: string;
+}
+
+/**
+ * Brief item 1, 2, 5: company identity and the details that must not be
+ * invented. A single settings row; anything null is not shown on the site.
+ */
+export interface SiteSettings {
+  id: number;
+  legal_name_en: string | null;
+  legal_name_ar: string | null;
+  license_number: string | null;
+  emergency_phone: string | null;
+  emergency_24_7: boolean;
+  contact_email: string | null;
+  whatsapp: string | null;
+  updated_at: string;
+}
+
+/** Brief item 13: guides and drivers, linked to trips. */
+export interface Guide {
+  id: string;
+  name: string;
+  photo_url: string | null;
+  languages: string[];
+  /** Names and portraits are shown only when the owner confirms permission. */
+  permission_granted: boolean;
+  created_at: string;
+}
+
+export type TripGuideRole = 'guide' | 'driver';
+
+export interface TripGuide {
+  trip_id: string;
+  guide_id: string;
+  role: TripGuideRole;
+}
+
+/** Brief item 16: dates a trip cannot run, on top of the weekly pattern. */
+export interface TripBlockedDate {
+  id: string;
+  trip_id: string;
+  date: string;
+  reason: string | null;
+}
+
+export type FaqStatus = 'draft' | 'approved';
+export type FaqSource = 'whatsapp' | 'manual';
+
+/**
+ * Brief item 17: FAQs drafted from redacted WhatsApp questions. Only rows with
+ * status 'approved' are ever published; drafts stay in the admin.
+ */
+export interface FaqEntry {
+  id: string;
+  category: string | null;
+  question_i18n: I18nText;
+  answer_i18n: I18nText;
+  status: FaqStatus;
+  source: FaqSource;
   created_at: string;
 }

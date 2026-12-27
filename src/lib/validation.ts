@@ -80,6 +80,16 @@ const blankToNull = (value: unknown) => {
 const optionalText = (max: number) =>
   z.preprocess(blankToNull, z.string().max(max).nullable().optional());
 
+const optionalInt = (min: number, max: number) =>
+  z.preprocess(
+    (value) => {
+      if (value === '' || value === null || value === undefined) return undefined;
+      const n = Number(value);
+      return Number.isFinite(n) ? n : undefined;
+    },
+    z.number().int().min(min).max(max).optional()
+  );
+
 const optionalLink = (max = 500) =>
   z.preprocess(
     blankToNull,
@@ -106,7 +116,20 @@ export const tripSchema = z.object({
   overview_i18n: z.record(z.string()),
   included_i18n: z.record(z.array(z.string())),
   excluded_i18n: z.record(z.array(z.string())),
-  itinerary_i18n: z.record(z.array(z.object({ day: z.coerce.number(), title: z.string(), description: z.string() }))),
+  itinerary_i18n: z.record(
+    z.array(
+      z.object({
+        day: z.coerce.number(),
+        title: z.string(),
+        description: z.string(),
+        // Brief item 8: timed stops, optional on every existing itinerary.
+        start_time: z.string().max(10).optional().or(z.literal('')),
+        end_time: z.string().max(10).optional().or(z.literal('')),
+        duration_minutes: z.coerce.number().int().min(0).max(20160).optional(),
+        kind: z.enum(['pickup', 'stop', 'transfer', 'return', 'free-time']).optional(),
+      })
+    )
+  ),
   departure_info_i18n: z.record(z.string()),
   images: z.array(z.string()),
   // Trust block. All optional, all nullable.
@@ -121,6 +144,45 @@ export const tripSchema = z.object({
   meeting_point_note: optionalText(400),
   late_arrival_note: optionalText(400),
   guarantee_text: optionalText(280),
+  // Brief items 8 to 16: booking rules. Optional; null means not configured.
+  min_guests: optionalInt(1, 60),
+  max_guests: optionalInt(1, 60),
+  child_age_min: optionalInt(0, 17),
+  child_age_max: optionalInt(0, 17),
+  child_price_percent: optionalInt(0, 100),
+  currency: optionalText(3),
+  payment_methods: z.array(z.string().max(40)).optional(),
+  deposit_percent: optionalInt(0, 100),
+  balance_due_days: optionalInt(0, 365),
+  cancellation_policy_i18n: z.record(z.string()).optional(),
+  weather_policy_i18n: z.record(z.string()).optional(),
+  operating_weekdays: z.array(z.coerce.number().int().min(0).max(6)).optional(),
+  pickup_time: optionalText(10),
+  return_time: optionalText(10),
+  total_duration_minutes: optionalInt(0, 20160),
+}).superRefine((value, ctx) => {
+  if (
+    typeof value.min_guests === 'number' &&
+    typeof value.max_guests === 'number' &&
+    value.max_guests < value.min_guests
+  ) {
+    ctx.addIssue({
+      code: z.ZodIssueCode.custom,
+      path: ['max_guests'],
+      message: 'Maximum guests must be at least the minimum.',
+    });
+  }
+  if (
+    typeof value.child_age_min === 'number' &&
+    typeof value.child_age_max === 'number' &&
+    value.child_age_max < value.child_age_min
+  ) {
+    ctx.addIssue({
+      code: z.ZodIssueCode.custom,
+      path: ['child_age_max'],
+      message: 'Child age band must end at or after it starts.',
+    });
+  }
 });
 
 export const hotelSchema = z.object({

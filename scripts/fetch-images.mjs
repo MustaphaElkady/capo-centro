@@ -6,7 +6,7 @@
  */
 import { writeFileSync } from 'node:fs';
 
-const UA = 'CapoCentroEgyptTravel/1.0 (build script; contact: info@egypttravel.com)';
+const UA = 'CapoCentroEgyptTravel/1.0 (build script; contact: info@capocentro.com)';
 const OK_LICENCE = /(cc[- ]?by|cc0|public domain|cc[- ]?zero|pd-|attribution)/i;
 
 const TARGETS = {

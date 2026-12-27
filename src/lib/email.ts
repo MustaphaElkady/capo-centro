@@ -1,8 +1,8 @@
 import { Resend } from 'resend';
 
 const apiKey = process.env.RESEND_API_KEY;
-const from = process.env.RESEND_FROM_EMAIL ?? 'Egypt Travel Experience <onboarding@resend.dev>';
-const to = process.env.NOTIFICATION_EMAIL ?? 'info@egypttravel.com';
+const from = process.env.RESEND_FROM_EMAIL ?? 'Capo Centro <onboarding@resend.dev>';
+const to = process.env.NOTIFICATION_EMAIL ?? 'info@capocentro.com';
 
 /**
  * Sends an internal notification. Without RESEND_API_KEY the call is skipped and

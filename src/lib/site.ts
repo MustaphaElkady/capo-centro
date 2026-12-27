@@ -19,14 +19,46 @@ export function getSiteUrl(): string {
   return 'http://localhost:3000';
 }
 
-export const whatsappNumber = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? '+201234567890';
+/**
+ * Owner-confirmed contact details.
+ *
+ * Every value here was given by the owner. Anything the owner has NOT supplied
+ * stays `null` and must never be invented or rendered as if real: no license
+ * number, no emergency number, no extra phone lines. The UI offers an inquiry
+ * call to action instead until the field is filled in the admin area.
+ */
+export const whatsappNumber = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? '+20 100 009 8140';
 
 export const contact = {
-  phone: '+20 123 456 7890',
-  phoneAlt: '+20 123 456 7891',
-  email: 'info@egypttravel.com',
-  emailAlt: 'booking@egypttravel.com',
+  /** Owner-confirmed, monitored line. */
+  phone: '+20 100 009 8140',
+  email: 'info@capocentro.com',
   whatsapp: whatsappNumber,
   facebook: 'https://www.facebook.com/',
   instagram: 'https://www.instagram.com/',
+  /** Not supplied yet. Render only when non-null. */
+  emergencyPhone: null as string | null,
+  /** Only label the emergency line 24/7 once the owner confirms it. */
+  emergencyIs24_7: false,
+  /** Ministry of Tourism license number: not supplied. Never fabricate one. */
+  licenseNumber: null as string | null,
 };
+
+/**
+ * Company identity. The brand name is fixed; the official Arabic and English
+ * company names are stored separately (brief item 1) and are editable in the
+ * admin area, which overrides these defaults once a settings row exists.
+ */
+export const company = {
+  brandName: 'Capo Centro',
+  legalNameEn: 'Capo Centro',
+  legalNameAr: 'كابو سنترو',
+};
+
+/** WhatsApp prefill: the listing the visitor is looking at, and the date. */
+export function inquiryMessage(listing?: string, date?: string): string {
+  const parts = ['Hello Capo Centro, I would like to ask about'];
+  if (listing) parts.push(listing);
+  if (date) parts.push(`for ${date}`);
+  return `${parts.join(' ')}.`;
+}

@@ -206,7 +206,7 @@ export const pages = {
     s2Title: t("How we use it", "Come li usiamo", "Jak je wykorzystujemy", "Wie wir sie nutzen"),
     s2Text: t("To confirm your booking, arrange your transfers and send service emails. We do not sell data.", "Per confermare la prenotazione, organizzare i transfer e inviare email di servizio. Non vendiamo dati.", "Aby potwierdzić rezerwację, zorganizować transfery i wysłać e-maile serwisowe. Nie sprzedajemy danych.", "Um deine Buchung zu bestätigen, Transfers zu organisieren und Service-Mails zu senden. Wir verkaufen keine Daten."),
     s3Title: t("Your rights", "I tuoi diritti", "Twoje prawa", "Deine Rechte"),
-    s3Text: t("Ask us for a copy or deletion of your data at any time by emailing info@egypttravel.com.", "Chiedi in qualsiasi momento una copia o la cancellazione dei tuoi dati scrivendo a info@egypttravel.com.", "W każdej chwili poproś o kopię lub usunięcie danych: info@egypttravel.com.", "Fordere jederzeit eine Kopie oder Löschung deiner Daten an: info@egypttravel.com."),
+    s3Text: t("Ask us for a copy or deletion of your data at any time by emailing info@capocentro.com.", "Chiedi in qualsiasi momento una copia o la cancellazione dei tuoi dati scrivendo a info@capocentro.com.", "W każdej chwili poproś o kopię lub usunięcie danych: info@capocentro.com.", "Fordere jederzeit eine Kopie oder Löschung deiner Daten an: info@capocentro.com."),
   },
   notFound: {
     title: t("Page not found", "Pagina non trovata", "Nie znaleziono strony", "Seite nicht gefunden"),
