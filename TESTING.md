@@ -1,0 +1,75 @@
+# Testing | Capo Centro
+
+There is no automated test suite yet. This document records exactly what has been
+verified, how it was verified, and what a test suite has to cover first. Nothing
+here is aspirational: if a check is described as done, it was run against the live
+site or the live database on the date given.
+
+## What is verified on every change
+
+Every branch is pushed to its own preview deployment before it reaches `main`.
+Because `eslint.ignoreDuringBuilds` and `typescript.ignoreBuildErrors` are both
+false, a green Vercel build means the production build compiled, typechecked and
+linted. That is the current safety net, and it is the reason a red preview is never
+merged.
+
+What a green build does **not** prove: that a page renders. A client/server
+boundary mistake compiles and then throws at request time. So after any change that
+touches a server component boundary, the built page is fetched and inspected, not
+assumed.
+
+## Checks run by hand on 2026-12-27
+
+| Area | Check | Result |
+| --- | --- | --- |
+| Routing | `/en`, `/it/trips`, `/de/faq`, `/pl/hotels/...` return 200 | pass |
+| Not found | `/en/this-does-not-exist`, `/en/trips/nope`, `/en/hotels/nope`, `/en/blog/nope`, `/en/destinations/nope` return **404** with the branded page | pass |
+| Admin gate | `/en/admin` redirects (307) to the login page without a session | pass |
+| Admin gate | a signed-in non-admin is refused by `requireAdmin()`, a real admin reaches every admin screen | pass |
+| Quotes | the server recomputes the price from the row, the guests and the child percentage | pass |
+| Guides | a linked guide with permission publishes name, portrait and languages; without permission, no name and no portrait | pass |
+| Photos | 10 images and 10 captions per trip and per hotel; no `http` image URLs left in the database | pass |
+| Alt text | `/de` and `/pl` pages carry German and Polish captions, `/en` English, `/it` Italian | pass |
+| i18n fallback | removing the Italian FAQ question, then blanking it, both fall back to English; the Italian text was restored afterwards | pass |
+| Duration | `hurghada-diving-1` shows "8 h 30 min" derived from 08:00 and 16:30 | pass |
+| Copy claims | no licence, insurance, 24/7, hold or response-time claim remains in the shipped messages | pass |
+| SEO | `og:image` is a 1200×630 PNG, `twitter:card` present, JSON-LD present, one `h1` per page, canonical and hreflang alternates | pass |
+| Accessibility | skip link, labelled controls, `role="alert"` on field errors, gallery dialog with `aria-modal` and Escape | pass (by inspection) |
+
+The database was checked directly with `psql` for the row counts quoted above
+(trips 6 / 60 images / 60 captions, hotels 6 / 60 / 60) and for the absence of
+`http` image URLs in `trips`, `hotels`, `destinations`, `transfer_vehicles` and
+`blog_posts`.
+
+## What the suite has to cover first
+
+1. **Quote calculation** - unit tests over `src/lib/pricing.ts`: child percentage,
+   deposit, rounding, zero and missing values, and the boundary at capacity.
+2. **Duration derivation** - `durationMinutesFromTimes` across normal, missing,
+   malformed and after-midnight times.
+3. **i18n fallback** - `text`, `list`, `facts`, `itinerary` and `captionsFor` with
+   a present locale, a blank string, a missing key and an empty array.
+4. **Validation** - the Zod schemas accept a good payload and reject a bad one for
+   each admin table.
+5. **Admin authorization** - `requireAdmin()` refuses an anonymous caller, a plain
+   signed-in user and a non-admin; accepts a member of `public.admins`.
+6. **Routing** - a smoke test that every locale renders the home, list, detail, FAQ
+   and contact pages, and that an unknown path answers 404.
+7. **Copy guard** - a test that fails when a banned claim (licence, insured, 24/7
+   outside the settings-driven label, "within X hours") appears in the message
+   files.
+
+## How to run the checks that exist
+
+```
+npm run i18n:build     # regenerate messages from scripts/i18n/*.mjs
+npm run i18n:check     # every key present in all four locales
+npm run typecheck      # tsc --noEmit
+npm run lint           # next lint
+npm run build          # production build, typecheck and lint included
+```
+
+`npm ci` cannot complete in the sandbox used for this work (deep-path filesystem
+stalls), so the Vercel build is the verification of record for the last three.
+That limitation is stated rather than hidden: a local `npm ci` on a normal machine
+should be run once before trusting the commands above.

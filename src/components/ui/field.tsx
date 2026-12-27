@@ -27,5 +27,10 @@ export function Label({ className, ...props }: React.LabelHTMLAttributes<HTMLLab
 
 export function FieldError({ children }: { children?: React.ReactNode }) {
   if (!children) return null;
-  return <p className="mt-1 text-small font-medium text-sunset-700">{children}</p>;
+  // Announced when it appears; the field points at it through aria-describedby.
+  return (
+    <p role="alert" className="mt-1 text-small font-medium text-sunset-700">
+      {children}
+    </p>
+  );
 }

@@ -11,6 +11,26 @@ const nextConfig: NextConfig = {
     unoptimized: true,
     remotePatterns: [{ protocol: 'https', hostname: '*.supabase.co' }],
   },
+  /**
+   * Baseline response headers. A nonce-based Content-Security-Policy is not set
+   * here: Next injects inline bootstrap scripts, so a CSP needs nonce plumbing
+   * through middleware, and a wrong one breaks the site silently. That work is
+   * recorded in SECURITY.md as the next step rather than half-done.
+   */
+  async headers() {
+    return [
+      {
+        source: '/:path*',
+        headers: [
+          { key: 'X-Content-Type-Options', value: 'nosniff' },
+          { key: 'X-Frame-Options', value: 'DENY' },
+          { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
+          { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=()' },
+          { key: 'X-DNS-Prefetch-Control', value: 'on' },
+        ],
+      },
+    ];
+  },
   eslint: { ignoreDuringBuilds: false },
   typescript: { ignoreBuildErrors: false },
 };
