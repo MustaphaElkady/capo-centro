@@ -4,7 +4,7 @@ export const common = {
   brand: {
     name: t("Desert Soul", "Desert Soul", "Desert Soul", "Desert Soul"),
     full: t("Desert Soul", "Desert Soul", "Desert Soul", "Desert Soul"),
-    tagline: t("Premium tours to the Red Sea and the Nile", "Tour premium sul Mar Rosso e sul Nilo", "Wycieczki premium nad Morze Czerwone i Nil", "Premium-Touren an das Rote Meer und den Nil"),
+    tagline: t("Trips and stays on the Red Sea and the Nile", "Tour e soggiorni sul Mar Rosso e sul Nilo", "Wycieczki i noclegi nad Morzem Czerwonym i Nilem", "Touren und Unterkünfte am Roten Meer und am Nil"),
   },
   nav: {
     home: t("Home", "Home", "Strona główna", "Startseite"),

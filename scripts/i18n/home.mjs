@@ -25,7 +25,7 @@ export const home = {
     next: t("Next slide", "Diapositiva successiva", "Następny slajd", "Nächste Folie"),
   },
   bestSellers: {
-    title: t("Best-Selling Trips", "I tour più venduti", "Najpopularniejsze wycieczki", "Beliebteste Touren"),
+    title: t("Our trips", "I nostri tour", "Nasze wycieczki", "Unsere Touren"),
     subtitle: t("Three trips, with the price, the duration and everything included.", "Tre tour, con il prezzo, la durata e tutto ciò che è incluso.", "Trzy wycieczki: cena, czas trwania i wszystko, co w cenie.", "Drei Touren mit Preis, Dauer und allem, was inklusive ist."),
   },
   destinationsSection: {

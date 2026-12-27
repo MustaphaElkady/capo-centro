@@ -2,7 +2,7 @@
   "brand": {
     "name": "Desert Soul",
     "full": "Desert Soul",
-    "tagline": "Premium tours to the Red Sea and the Nile"
+    "tagline": "Trips and stays on the Red Sea and the Nile"
   },
   "nav": {
     "home": "Home",
@@ -130,7 +130,7 @@
     "next": "Next slide"
   },
   "bestSellers": {
-    "title": "Best-Selling Trips",
+    "title": "Our trips",
     "subtitle": "Three trips, with the price, the duration and everything included."
   },
   "destinationsSection": {

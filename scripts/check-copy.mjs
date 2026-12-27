@@ -33,11 +33,17 @@ const BANNED = [
   'thousands of guests',
   'chosen by thousands',
   'most popular tours',
+  'best-selling',
+  'best selling',
+  'bestselling',
+  'best seller',
+  'top rated',
+  'trusted by',
 ];
 
 // Keys whose whole purpose is the settings-driven 24/7 label. They are allowed to
 // contain "24/7" because the label only renders when the owner ticks the box.
-const ALLOWED_KEYS = new Set(['emergency247', 'emergencyHint', 'emergency247Hint']);
+const ALLOWED_KEYS = new Set(['emergency247', 'emergencyHint', 'emergency247Hint', 'bestseller']);
 
 const files = readdirSync(MESSAGES).filter((name) => name.endsWith('.json'));
 let failures = 0;

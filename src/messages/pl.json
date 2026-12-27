@@ -2,7 +2,7 @@
   "brand": {
     "name": "Desert Soul",
     "full": "Desert Soul",
-    "tagline": "Wycieczki premium nad Morze Czerwone i Nil"
+    "tagline": "Wycieczki i noclegi nad Morzem Czerwonym i Nilem"
   },
   "nav": {
     "home": "Strona główna",
@@ -130,7 +130,7 @@
     "next": "Następny slajd"
   },
   "bestSellers": {
-    "title": "Najpopularniejsze wycieczki",
+    "title": "Nasze wycieczki",
     "subtitle": "Trzy wycieczki: cena, czas trwania i wszystko, co w cenie."
   },
   "destinationsSection": {

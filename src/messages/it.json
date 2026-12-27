@@ -2,7 +2,7 @@
   "brand": {
     "name": "Desert Soul",
     "full": "Desert Soul",
-    "tagline": "Tour premium sul Mar Rosso e sul Nilo"
+    "tagline": "Tour e soggiorni sul Mar Rosso e sul Nilo"
   },
   "nav": {
     "home": "Home",
@@ -130,7 +130,7 @@
     "next": "Diapositiva successiva"
   },
   "bestSellers": {
-    "title": "I tour più venduti",
+    "title": "I nostri tour",
     "subtitle": "Tre tour, con il prezzo, la durata e tutto ciò che è incluso."
   },
   "destinationsSection": {

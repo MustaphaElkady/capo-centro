@@ -2,7 +2,7 @@
   "brand": {
     "name": "Desert Soul",
     "full": "Desert Soul",
-    "tagline": "Premium-Touren an das Rote Meer und den Nil"
+    "tagline": "Touren und Unterkünfte am Roten Meer und am Nil"
   },
   "nav": {
     "home": "Startseite",
@@ -130,7 +130,7 @@
     "next": "Nächste Folie"
   },
   "bestSellers": {
-    "title": "Beliebteste Touren",
+    "title": "Unsere Touren",
     "subtitle": "Drei Touren mit Preis, Dauer und allem, was inklusive ist."
   },
   "destinationsSection": {
