@@ -14,7 +14,7 @@ import type { Locale } from '@/i18n/routing';
 const links = [
   { href: '/', key: 'home' },
   { href: '/trips', key: 'trips' },
-  { href: '/hotels', key: 'hotels' },
+  { href: '/hotels', key: 'properties' },
   { href: '/transfers', key: 'transfers' },
   { href: '/blog', key: 'blog' },
   { href: '/contact', key: 'contact' },
@@ -40,7 +40,7 @@ export function Header({ locale }: { locale: Locale }) {
               href={link.href}
               className={cn(
                 'rounded-control px-3 py-2 text-small font-medium transition',
-                isActive(link.href) ? 'bg-brand-50 text-brand-700' : 'text-ink hover:text-brand-700'
+                isActive(link.href) ? 'bg-lagoon-100 text-lagoon-600' : 'text-ink hover:text-lagoon-600'
               )}
             >
               {t(link.key)}
@@ -59,7 +59,7 @@ export function Header({ locale }: { locale: Locale }) {
           <LanguageSwitcher locale={locale} label={t('language')} />
           <Link
             href="/trips"
-            className="hidden h-12 items-center rounded-control bg-sunset-700 px-6 text-label font-medium tracking-[0.02em] text-cream transition hover:bg-sunset-500 sm:inline-flex"
+            className="hidden h-12 items-center rounded-control bg-brand-700 px-6 text-label font-medium tracking-[0.02em] text-cream transition hover:bg-brand-500 sm:inline-flex"
           >
             {t('bookNow')}
           </Link>

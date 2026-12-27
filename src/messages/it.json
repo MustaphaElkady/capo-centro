@@ -8,6 +8,7 @@
     "home": "Home",
     "trips": "Tour",
     "hotels": "Hotel",
+    "properties": "Soggiorni",
     "transfers": "Transfer",
     "destinations": "Destinazioni",
     "blog": "Blog",
@@ -111,6 +112,11 @@
     "description": "Tour di snorkeling, immersioni e cultura in piccoli gruppi a Marsa Alam, Hurghada e Luxor con guide egiziane locali."
   },
   "hero": {
+    "eyebrow": "La costa del Mar Rosso in Egitto",
+    "title": "Esplora la costa. Trova il tuo posto.",
+    "tripsCta": "Esplora i tour",
+    "propertiesCta": "Sfoglia i soggiorni",
+    "imageAlt": "Ombrelloni di paglia su una spiaggia deserta del Mar Rosso",
     "badge": "Operatore egiziano autorizzato · Dal 2009",
     "slide1Title": "Scopri il paradiso di Marsa Alam",
     "slide1Text": "Viaggi indimenticabili a Marsa Alam, Hurghada e Luxor: acqua turchese, giardini di corallo e 4.000 anni di storia.",

@@ -1,7 +1,7 @@
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import type { Metadata } from 'next';
 import { ShieldCheck, BadgeCheck, CreditCard, Headphones } from 'lucide-react';
-import { HeroCarousel } from '@/components/home/hero-carousel';
+import { Hero } from '@/components/home/hero';
 import { ReviewsCarousel } from '@/components/home/reviews-carousel';
 import { FaqAccordion } from '@/components/faq-accordion';
 import { Section, SectionHeading } from '@/components/section';
@@ -48,33 +48,6 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
     getReviews(),
   ]);
 
-  const slides = [
-    {
-      title: t('hero.slide1Title'),
-      text: t('hero.slide1Text'),
-      image: images['hero-marsa-alam'],
-      href: `/${locale}/destinations/marsa-alam`,
-      cta: common('viewDetails'),
-      whatsapp: t('hero.whatsapp'),
-    },
-    {
-      title: t('hero.slide2Title'),
-      text: t('hero.slide2Text'),
-      image: images['hero-hurghada'],
-      href: `/${locale}/destinations/hurghada`,
-      cta: common('viewDetails'),
-      whatsapp: t('hero.whatsapp'),
-    },
-    {
-      title: t('hero.slide3Title'),
-      text: t('hero.slide3Text'),
-      image: images['hero-luxor'],
-      href: `/${locale}/destinations/luxor`,
-      cta: common('viewDetails'),
-      whatsapp: t('hero.whatsapp'),
-    },
-  ];
-
   const cards = [
     { icon: ShieldCheck, title: whyUs('safety'), text: whyUs('safetyText') },
     { icon: BadgeCheck, title: whyUs('guides'), text: whyUs('guidesText') },
@@ -91,16 +64,15 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
 
   return (
     <>
-      <HeroCarousel
-        slides={slides}
-        whatsappNumber={whatsappNumber}
-        locale={locale}
-        labels={{
-          previous: t('hero.previous'),
-          next: t('hero.next'),
-          slide: t('hero.slideLabel'),
-          whatsapp: t('hero.whatsapp'),
-        }}
+      <Hero
+        kicker={t('hero.eyebrow')}
+        title={t('hero.title')}
+        tripsLabel={t('hero.tripsCta')}
+        propertiesLabel={t('hero.propertiesCta')}
+        tripsHref={`/${locale}/trips`}
+        propertiesHref={`/${locale}/hotels`}
+        image="/photos/trips/beach-umbrellas-07.webp"
+        imageAlt={t('hero.imageAlt')}
       />
 
       <Section tone="canvas">

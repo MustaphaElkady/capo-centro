@@ -1,11 +1,11 @@
 import { useTranslations } from 'next-intl';
 import Link from 'next/link';
-import Image from 'next/image';
 import { Facebook, Instagram, Mail, MapPin, MessageCircle, Phone } from 'lucide-react';
 import { contact, inquiryMessage, whatsappNumber } from '@/lib/site';
 import { whatsappLink } from '@/lib/utils';
 import type { Locale } from '@/i18n/routing';
 import type { ResolvedSettings } from '@/lib/settings';
+import { Logo } from './logo';
 
 export function Footer({ locale, settings }: { locale: Locale; settings?: ResolvedSettings }) {
   const t = useTranslations('footer');
@@ -15,7 +15,7 @@ export function Footer({ locale, settings }: { locale: Locale; settings?: Resolv
     <footer className="mt-auto border-t border-cream/15 bg-brand-700 text-cream">
       <div className="mx-auto grid max-w-container gap-10 px-6 py-16 md:grid-cols-2 lg:grid-cols-4 lg:px-8">
         <div>
-          <Image src="/brand/capo-centro-logo-reverse.svg" alt="Desert Soul" width={168} height={44} className="h-[44px] w-auto max-w-none" />
+          <Logo locale={locale} tone="light" />
           <p className="mt-4 text-small leading-6 text-cream/85">{t('about')}</p>
           <div className="mt-4 flex items-center gap-3">
             <a href={contact.facebook} target="_blank" rel="noreferrer noopener" aria-label="Facebook" className="rounded-pill bg-cream p-2 text-brand-700 hover:bg-brand-100">
@@ -32,7 +32,7 @@ export function Footer({ locale, settings }: { locale: Locale; settings?: Resolv
           <ul className="mt-4 space-y-2 text-small text-cream/85">
             <li><Link className="hover:text-cream" href={`/${locale}`}>{nav('home')}</Link></li>
             <li><Link className="hover:text-cream" href={`/${locale}/trips`}>{nav('trips')}</Link></li>
-            <li><Link className="hover:text-cream" href={`/${locale}/hotels`}>{nav('hotels')}</Link></li>
+            <li><Link className="hover:text-cream" href={`/${locale}/hotels`}>{nav('properties')}</Link></li>
             <li><Link className="hover:text-cream" href={`/${locale}/blog`}>{nav('blog')}</Link></li>
           </ul>
         </div>

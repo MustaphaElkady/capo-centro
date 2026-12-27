@@ -8,6 +8,7 @@
     "home": "Strona główna",
     "trips": "Wycieczki",
     "hotels": "Hotele",
+    "properties": "Noclegi",
     "transfers": "Transfery",
     "destinations": "Kierunki",
     "blog": "Blog",
@@ -111,6 +112,11 @@
     "description": "Snorkeling, nurkowanie i wycieczki kulturowe w małych grupach w Marsa Alam, Hurghadzie i Luksorze z lokalnymi egipskimi przewodnikami."
   },
   "hero": {
+    "eyebrow": "Wybrzeże Morza Czerwonego w Egipcie",
+    "title": "Poznaj wybrzeże. Znajdź swoje miejsce.",
+    "tripsCta": "Zobacz wycieczki",
+    "propertiesCta": "Przeglądaj noclegi",
+    "imageAlt": "Słomiane parasole na pustej plaży nad Morzem Czerwonym",
     "badge": "Licencjonowany operator egipski · od 2009",
     "slide1Title": "Odkryj raj w Marsa Alam",
     "slide1Text": "Niezapomniane podróże do Marsa Alam, Hurghady i Luksoru: turkusowa woda, ogrody koralowe i 4000 lat historii.",

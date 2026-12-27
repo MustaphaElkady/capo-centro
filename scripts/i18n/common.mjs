@@ -10,6 +10,7 @@ export const common = {
     home: t("Home", "Home", "Strona główna", "Startseite"),
     trips: t("Trips", "Tour", "Wycieczki", "Touren"),
     hotels: t("Hotels", "Hotel", "Hotele", "Hotels"),
+    properties: t("Properties", "Soggiorni", "Noclegi", "Unterkünfte"),
     transfers: t("Transfers", "Transfer", "Transfery", "Transfers"),
     destinations: t("Destinations", "Destinazioni", "Kierunki", "Reiseziele"),
     blog: t("Blog", "Blog", "Blog", "Blog"),

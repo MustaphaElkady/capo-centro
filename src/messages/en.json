@@ -8,6 +8,7 @@
     "home": "Home",
     "trips": "Trips",
     "hotels": "Hotels",
+    "properties": "Properties",
     "transfers": "Transfers",
     "destinations": "Destinations",
     "blog": "Blog",
@@ -111,6 +112,11 @@
     "description": "Small-group snorkelling, diving and culture trips in Marsa Alam, Hurghada and Luxor with local Egyptian guides."
   },
   "hero": {
+    "eyebrow": "Egypt's Red Sea coast",
+    "title": "Explore the coast. Find your place.",
+    "tripsCta": "Explore trips",
+    "propertiesCta": "Browse properties",
+    "imageAlt": "Thatched umbrellas along an empty Red Sea beach",
     "badge": "Licensed Egyptian operator · Since 2009",
     "slide1Title": "Discover Paradise in Marsa Alam",
     "slide1Text": "Unforgettable journeys to Marsa Alam, Hurghada and Luxor — turquoise water, coral gardens and 4,000 years of history.",

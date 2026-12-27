@@ -3,37 +3,39 @@
 @tailwind utilities;
 
 :root {
-  --color-pine-950: #04211F;
-  --color-pine-900: #06302D;
-  --color-pine-800: #0B3B37;
-  --color-pine-700: #0F4C46;
-  --color-pine-600: #1A6A61;
-  --color-pine-500: #2C8478;
-  --color-pine-400: #4E9C90;
-  --color-pine-200: #B9DAD5;
-  --color-pine-100: #DCEDE9;
-  --color-sunset-700: #B14A28;
-  --color-sunset-500: #D2603A;
-  --color-sunset-300: #E8946F;
-  --color-sunset-100: #F7E1D5;
-  --color-paper: #FBF8F3;
-  --color-cream: #F7F3EA;
-  --color-sand-100: #F4EDE0;
-  --color-sand-200: #E9DCC6;
-  --color-sand-300: #D6C4A5;
-  --color-ink: #12201F;
-  --color-stone: #6F6759;
-  --color-line: #E2D8C7;
+  /* Desert Soul tokens: Midnight, Ivory, Dune, Lagoon, Sunset, Slate. */
+  --color-pine-950: #041726;
+  --color-pine-900: #06192A;
+  --color-pine-800: #082031;
+  --color-pine-700: #092337;
+  --color-pine-600: #123449;
+  --color-pine-500: #1D4459;
+  --color-pine-400: #2F5C71;
+  --color-pine-200: #A9BEC7;
+  --color-pine-100: #DCE5E8;
+  --color-sunset-700: #C56B23;
+  --color-sunset-500: #F39849;
+  --color-sunset-300: #F8B77D;
+  --color-sunset-100: #FCE9D6;
+  --color-paper: #FFFCF5;
+  --color-cream: #FFFCF5;
+  --color-sand-100: #F1E4D1;
+  --color-sand-200: #E5D3B8;
+  --color-sand-300: #D3BC99;
+  --color-ink: #092337;
+  --color-stone: #405461;
+  --color-line: #E3D6C2;
+  --color-lagoon: #006D70;
   --surface: var(--color-paper);
   --surface-alt: var(--color-sand-100);
   --text: var(--color-ink);
   --text-muted: var(--color-stone);
   --text-inverse: var(--color-cream);
   --border: var(--color-line);
-  --action: var(--color-sunset-700);
-  --action-hover: var(--color-sunset-500);
-  --scrim: rgba(4, 33, 31, 0.62);
-  --focus-ring: var(--color-pine-600);
+  --action: var(--color-pine-700);
+  --action-hover: var(--color-pine-500);
+  --scrim: rgba(9, 35, 55, 0.58);
+  --focus-ring: var(--color-lagoon);
   --container: 1200px;
   --gutter: 24px;
   --header-h: 76px;
@@ -57,11 +59,11 @@
   h3 { @apply font-serif font-medium text-subheading; }
   p { @apply text-body; }
   ::selection {
-    background: #DCEDE9;
-    color: #12201F;
+    background: #DCEDED;
+    color: #092337;
   }
   :where(a, button, input, select, textarea):focus-visible {
-    outline: 2px solid var(--color-pine-600);
+    outline: 2px solid var(--color-lagoon);
     outline-offset: 2px;
   }
 }

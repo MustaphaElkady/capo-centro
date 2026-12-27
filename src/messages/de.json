@@ -8,6 +8,7 @@
     "home": "Startseite",
     "trips": "Touren",
     "hotels": "Hotels",
+    "properties": "Unterkünfte",
     "transfers": "Transfers",
     "destinations": "Reiseziele",
     "blog": "Blog",
@@ -111,6 +112,11 @@
     "description": "Schnorchel-, Tauch- und Kulturreisen in Kleingruppen in Marsa Alam, Hurghada und Luxor mit einheimischen ägyptischen Guides."
   },
   "hero": {
+    "eyebrow": "Ägyptens Küste am Roten Meer",
+    "title": "Entdecke die Küste. Finde deinen Platz.",
+    "tripsCta": "Touren entdecken",
+    "propertiesCta": "Unterkünfte ansehen",
+    "imageAlt": "Strohdächer an einem leeren Strand am Roten Meer",
     "badge": "Lizenzierter ägyptischer Veranstalter · seit 2009",
     "slide1Title": "Entdecke das Paradies in Marsa Alam",
     "slide1Text": "Unvergessliche Reisen nach Marsa Alam, Hurghada und Luxor: türkises Wasser, Korallengärten und 4000 Jahre Geschichte.",

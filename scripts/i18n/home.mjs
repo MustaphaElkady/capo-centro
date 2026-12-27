@@ -7,6 +7,11 @@ export const home = {
     description: t("Small-group snorkelling, diving and culture trips in Marsa Alam, Hurghada and Luxor with local Egyptian guides.", "Tour di snorkeling, immersioni e cultura in piccoli gruppi a Marsa Alam, Hurghada e Luxor con guide egiziane locali.", "Snorkeling, nurkowanie i wycieczki kulturowe w małych grupach w Marsa Alam, Hurghadzie i Luksorze z lokalnymi egipskimi przewodnikami.", "Schnorchel-, Tauch- und Kulturreisen in Kleingruppen in Marsa Alam, Hurghada und Luxor mit einheimischen ägyptischen Guides."),
   },
   hero: {
+    eyebrow: t("Egypt's Red Sea coast", "La costa del Mar Rosso in Egitto", "Wybrzeże Morza Czerwonego w Egipcie", "Ägyptens Küste am Roten Meer"),
+    title: t("Explore the coast. Find your place.", "Esplora la costa. Trova il tuo posto.", "Poznaj wybrzeże. Znajdź swoje miejsce.", "Entdecke die Küste. Finde deinen Platz."),
+    tripsCta: t("Explore trips", "Esplora i tour", "Zobacz wycieczki", "Touren entdecken"),
+    propertiesCta: t("Browse properties", "Sfoglia i soggiorni", "Przeglądaj noclegi", "Unterkünfte ansehen"),
+    imageAlt: t("Thatched umbrellas along an empty Red Sea beach", "Ombrelloni di paglia su una spiaggia deserta del Mar Rosso", "Słomiane parasole na pustej plaży nad Morzem Czerwonym", "Strohdächer an einem leeren Strand am Roten Meer"),
     badge: t("Licensed Egyptian operator · Since 2009", "Operatore egiziano autorizzato · Dal 2009", "Licencjonowany operator egipski · od 2009", "Lizenzierter ägyptischer Veranstalter · seit 2009"),
     slide1Title: t("Discover Paradise in Marsa Alam", "Scopri il paradiso di Marsa Alam", "Odkryj raj w Marsa Alam", "Entdecke das Paradies in Marsa Alam"),
     slide1Text: t("Unforgettable journeys to Marsa Alam, Hurghada and Luxor — turquoise water, coral gardens and 4,000 years of history.", "Viaggi indimenticabili a Marsa Alam, Hurghada e Luxor: acqua turchese, giardini di corallo e 4.000 anni di storia.", "Niezapomniane podróże do Marsa Alam, Hurghady i Luksoru: turkusowa woda, ogrody koralowe i 4000 lat historii.", "Unvergessliche Reisen nach Marsa Alam, Hurghada und Luxor: türkises Wasser, Korallengärten und 4000 Jahre Geschichte."),
