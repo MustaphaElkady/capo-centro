@@ -49,6 +49,14 @@ reached `main`.
 - Accessibility: skip link, announced field errors, labelled form controls, keyboard
   and swipe gallery with a focus-managed dialog.
 
+- Two-factor enrolment for the admin account (Admin > Security), available but not
+  enforced: signing in still accepts the password alone until the owner enrols.
+- Content-Security-Policy with a per-request nonce, plus baseline security headers.
+- Atomic capacity reservation in Postgres (`reserve_booking()`) and a
+  database-backed rate limit on the booking, contact and newsletter forms.
+- A Vitest suite (35 tests) and a copy guard that fails when a message file carries
+  an unbacked claim.
+
 ### Copy
 - Removed claims the site cannot back: licensed boats and guides, insured transport, a
   24/7 emergency line, a 24-hour room hold, an average reply time and "verified"

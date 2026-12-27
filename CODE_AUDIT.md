@@ -68,11 +68,12 @@ environment variables take precedence.
 Fixed: the file is removed from the repository and gitignored, and the variable
 names it carried are documented in DEPLOYMENT.md without values.
 
-### M2 Admin lists read whole tables | open
+### M2 Admin lists read whole tables | bounded
 
-`src/lib/data.ts` selects every row of the entity tables for the admin lists.
-Fine at six trips; it will not be at a thousand. Pagination and explicit column
-lists belong there before the catalogue grows.
+`src/lib/data.ts` selected every row of the entity tables for the admin lists.
+Fine at six trips; it will not be at a thousand. Bookings, contact messages and
+subscribers now cap at `ADMIN_LIST_LIMIT` (200) rows. Real pagination and explicit
+column lists are still the follow-up before the catalogue grows.
 
 ### M3 Demo content is live | flagged
 
@@ -193,9 +194,11 @@ and is recorded in SECURITY.md rather than half-implemented.
 
 ### Still open
 
-- **H1 atomic capacity** - unchanged: the capacity check and the insert are not one
-  transaction.
-- **H2 rate limiting** - unchanged: no limit on the public forms.
+- **H1 atomic capacity** - fixed: `reserve_booking()` checks and inserts in one
+  transaction; four parallel full-capacity requests produced exactly one booking.
+- **H2 rate limiting** - fixed: a database-backed limiter caps the booking, contact
+  and newsletter forms per client address (6/5/3 per hour), verified by calling the
+  function directly.
 - **CI workflow** - written, parked at `/workspace/pending/ci.yml`, because the
   GitHub token cannot create files under `.github/workflows` without the `workflow`
   scope.

@@ -373,10 +373,23 @@ export function averageRating(reviews: Review[]): number {
 // ---------------------------------------------------------------------------
 // Admin reads (require an authenticated session — RLS enforces it)
 // ---------------------------------------------------------------------------
+/**
+ * Brief M2: the admin lists cap what one page can pull. Two hundred rows is far
+ * above what this operator will ever hold in a day, and it stops a table that
+ * grows quietly from turning one page load into a full-table scan. Real
+ * pagination is still the follow-up; this is the guard that keeps today's page
+ * bounded.
+ */
+export const ADMIN_LIST_LIMIT = 200;
+
 export async function getBookings(type?: string): Promise<Booking[]> {
   const supabase = await db();
   if (!supabase) return [];
-  let query = supabase.from('bookings').select('*').order('created_at', { ascending: false });
+  let query = supabase
+    .from('bookings')
+    .select('*')
+    .order('created_at', { ascending: false })
+    .limit(ADMIN_LIST_LIMIT);
   if (type && type !== 'all') query = query.eq('booking_type', type);
   const { data, error } = await query;
   if (error) {
@@ -389,7 +402,11 @@ export async function getBookings(type?: string): Promise<Booking[]> {
 export async function getContactMessages(): Promise<ContactMessage[]> {
   const supabase = await db();
   if (!supabase) return [];
-  const { data, error } = await supabase.from('contact_messages').select('*').order('created_at', { ascending: false });
+  const { data, error } = await supabase
+    .from('contact_messages')
+    .select('*')
+    .order('created_at', { ascending: false })
+    .limit(ADMIN_LIST_LIMIT);
   if (error) {
     console.error('[data] messages:', error.message);
     return [];
@@ -400,7 +417,11 @@ export async function getContactMessages(): Promise<ContactMessage[]> {
 export async function getSubscribers(): Promise<NewsletterSubscriber[]> {
   const supabase = await db();
   if (!supabase) return [];
-  const { data, error } = await supabase.from('newsletter_subscribers').select('*').order('created_at', { ascending: false });
+  const { data, error } = await supabase
+    .from('newsletter_subscribers')
+    .select('*')
+    .order('created_at', { ascending: false })
+    .limit(ADMIN_LIST_LIMIT);
   if (error) {
     console.error('[data] subscribers:', error.message);
     return [];

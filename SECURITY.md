@@ -52,9 +52,14 @@ owner takes real bookings. Written from the code and the live database on
 - The site now sets `X-Content-Type-Options: nosniff`, `X-Frame-Options: DENY`,
   `Referrer-Policy: strict-origin-when-cross-origin` and a restrictive
   `Permissions-Policy`.
-- **No Content-Security-Policy yet.** Next injects inline bootstrap scripts, so a
-  CSP needs nonce plumbing through middleware. Half a CSP breaks the site
-  silently, so it is not shipped here; it is the first item under "next steps".
+- **Content-Security-Policy is set per request** in `src/middleware.ts`: a fresh
+  nonce on every response, `strict-dynamic` for the scripts Next injects,
+  `img-src` limited to the site and Supabase Storage, `frame-ancestors 'none'`,
+  `form-action 'self'`, `object-src 'none'`. `style-src` keeps `'unsafe-inline'`
+  because the layout sets inline custom properties; a style nonce would buy little
+  against the attacks this policy targets. Verified on production: the header
+  carries a nonce, 36-52 scripts per page are stamped with it, and a headless
+  browser load logged zero CSP violations.
 
 ## Known gaps
 
@@ -62,8 +67,8 @@ owner takes real bookings. Written from the code and the live database on
 | --- | --- | --- |
 | No rate limiting on the public forms (`bookings`, `contact`, `newsletter`) | A bot can fill the owner's inbox and the bookings table | Add a per-IP limit at the edge or in a server action, and a honeypot field |
 | Capacity is not reserved atomically | Two guests can book the last place on the same departure | Move the check and the insert into one transaction or a Postgres function |
-| No CSP | A future injection has more room than it needs | Nonce-based CSP through middleware, tested against the built pages |
-| Admin accounts have no second factor | A stolen password is enough | Enable MFA in Supabase Auth and require it for `public.admins` members |
+| Second factor is available but not enforced | A stolen password still signs in until he enrols | He enrols at Admin > Security, then enforcement is switched on |
+| Second factor not enrolled yet | A stolen password is enough | He enrols at Admin > Security, then enforcement is switched on |
 | Contact details in the repo history | Old demo values may be quoted by a search engine | Rotate anything real that was ever committed; the repo is private today |
 
 ## Reporting
@@ -71,3 +76,24 @@ owner takes real bookings. Written from the code and the live database on
 Security questions about this site go to the owner's contact address once it is
 confirmed in the settings screen. Nothing in this document should be read as a
 guarantee: it describes what the code does today.
+
+## Two-factor: the exact steps
+
+Enrolment is live at **Admin > Security**. Nothing is enforced yet: signing in still
+accepts the password alone until the owner says he has enrolled and stored his
+recovery codes.
+
+What he does, in order:
+
+1. Sign in to the admin, open **Security** in the admin tab bar.
+2. Tap **Set up two-factor**. A QR code and a manual key appear.
+3. Open an authenticator app (Google Authenticator, Authy, 1Password, Microsoft
+   Authenticator) and scan the QR, or type the key.
+4. Type the six digits the app shows into **Six-digit code** and tap **Confirm**.
+5. Save the recovery codes the app offers somewhere he can reach without the
+   phone. This is the step that decides whether enforcement is safe.
+
+What I do after he confirms: turn enforcement on so the admin sign-in requires the
+six-digit code, and test both the enrolled path and a wrong code before telling him
+it is on. If he ever loses the phone before that, removing the factor is one click
+on the same screen.
