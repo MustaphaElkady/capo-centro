@@ -663,5 +663,8 @@
       "received": "Eingegangen",
       "notConfigured": "Supabase ist nicht konfiguriert — diese Liste ist nur Demo. Setze die Umgebungsvariablen, um echte Daten zu verwalten."
     }
+  },
+  "showcase": {
+    "title": "Aus unseren Reisen"
   }
 }

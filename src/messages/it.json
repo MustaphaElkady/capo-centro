@@ -663,5 +663,8 @@
       "received": "Ricevuto",
       "notConfigured": "Supabase non è configurato: questa lista è solo dimostrativa. Imposta le variabili d'ambiente per gestire i dati reali."
     }
+  },
+  "showcase": {
+    "title": "Dai nostri viaggi"
   }
 }

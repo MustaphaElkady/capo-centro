@@ -663,5 +663,8 @@
       "received": "Received",
       "notConfigured": "Supabase is not configured, so this list is read-only demo data. Set the environment variables to manage real records."
     }
+  },
+  "showcase": {
+    "title": "From our trips"
   }
 }

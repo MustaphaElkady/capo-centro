@@ -663,5 +663,8 @@
       "received": "Otrzymano",
       "notConfigured": "Supabase nie jest skonfigurowany — ta lista jest demonstracyjna. Ustaw zmienne środowiskowe, aby zarządzać danymi."
     }
+  },
+  "showcase": {
+    "title": "Z naszych wycieczek"
   }
 }

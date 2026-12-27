@@ -2,12 +2,14 @@ import { getTranslations, setRequestLocale } from 'next-intl/server';
 import type { Metadata } from 'next';
 import { ShieldCheck, BadgeCheck, CreditCard, Headphones } from 'lucide-react';
 import { Hero } from '@/components/home/hero';
+import { ShowcaseStrip } from '@/components/home/showcase-strip';
 import { ReviewsCarousel } from '@/components/home/reviews-carousel';
 import { FaqAccordion } from '@/components/faq-accordion';
 import { Section, SectionHeading } from '@/components/section';
 import { DestinationCard, HotelCard, TripCard } from '@/components/cards';
 import { NewsletterForm } from '@/components/forms/newsletter-form';
-import { getBestsellerTrips, getDestinations, getHotels, getReviews, getTripCounts } from '@/lib/data';
+import { getBestsellerTrips, getDestinations, getHotels, getReviews, getTripCounts, getTrips } from '@/lib/data';
+import { tripShowcaseTiles } from '@/lib/showcase';
 import { images } from '@/lib/images';
 import { whatsappNumber } from '@/lib/site';
 import { isLocale, type Locale } from '@/i18n/routing';
@@ -31,7 +33,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
   const locale: Locale = isLocale(raw) ? raw : 'en';
   setRequestLocale(locale);
 
-  const [t, common, tripsT, whyUs, reviewsT, faq, newsletter, hotelsT] = await Promise.all([
+  const [t, common, tripsT, whyUs, reviewsT, faq, newsletter, hotelsT, showcaseT] = await Promise.all([
     getTranslations(),
     getTranslations('common'),
     getTranslations('trips'),
@@ -40,15 +42,21 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
     getTranslations('faq'),
     getTranslations('newsletter'),
     getTranslations('hotels'),
+    getTranslations('showcase'),
   ]);
 
-  const [destinations, bestsellers, counts, reviews, properties] = await Promise.all([
+  const [destinations, bestsellers, counts, reviews, properties, allTrips] = await Promise.all([
     getDestinations(),
     getBestsellerTrips(3),
     getTripCounts(),
     getReviews(),
     getHotels(),
+    getTrips(),
   ]);
+
+  /* Showcase: only trips with a photograph of their own, so a tile never opens
+     someone else's trip. Properties join once the owner supplies their photos. */
+  const showcaseTiles = tripShowcaseTiles(allTrips, locale, { day: common('day'), days: common('days') });
 
   const cityName = (destinationId: string | null) => {
     const found = destinations.find((item) => item.id === destinationId);
@@ -81,6 +89,8 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
         image="/photos/trips/beach-umbrellas-07.webp"
         imageAlt={t('hero.imageAlt')}
       />
+
+      <ShowcaseStrip title={showcaseT('title')} tiles={showcaseTiles} />
 
       <Section tone="canvas">
         <SectionHeading title={t('bestSellers.title')} subtitle={t('bestSellers.subtitle')} />

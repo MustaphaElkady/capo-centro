@@ -78,6 +78,15 @@ const config: Config = {
         card: '0 1px 2px rgba(18, 32, 31, 0.06)',
         sticky: '0 18px 40px -28px rgba(18, 32, 31, 0.45)',
       },
+      keyframes: {
+        marquee: {
+          from: { transform: 'translateX(0)' },
+          to: { transform: 'translateX(-50%)' },
+        },
+      },
+      animation: {
+        marquee: 'marquee 48s linear infinite',
+      },
       maxWidth: { container: '1200px' },
       height: { header: '76px' },
     },
