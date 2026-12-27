@@ -40,7 +40,7 @@ export default async function DestinationPage({ params }: { params: Promise<{ lo
     return (
       <div className="mx-auto flex min-h-[50vh] max-w-container flex-col items-center justify-center px-6 text-center">
         <p className="text-body text-stone">{t('error')}</p>
-        <a href={`/${locale}/destinations/${slug}`} className="mt-6 inline-flex h-12 items-center rounded-control bg-sunset-700 px-6 text-label font-medium text-cream">
+        <a href={`/${locale}/destinations/${slug}`} className="mt-6 inline-flex h-12 items-center rounded-control bg-brand-700 px-6 text-label font-medium text-cream">
           {t('reset')}
         </a>
       </div>
@@ -63,7 +63,7 @@ export default async function DestinationPage({ params }: { params: Promise<{ lo
     return (
       <div className="mx-auto flex min-h-[50vh] max-w-container flex-col items-center justify-center px-6 text-center">
         <p className="text-body text-stone">{common('error')}</p>
-        <a href={`/${locale}/destinations/${slug}`} className="mt-6 inline-flex h-12 items-center rounded-control bg-sunset-700 px-6 text-label font-medium text-cream">
+        <a href={`/${locale}/destinations/${slug}`} className="mt-6 inline-flex h-12 items-center rounded-control bg-brand-700 px-6 text-label font-medium text-cream">
           {common('reset')}
         </a>
       </div>

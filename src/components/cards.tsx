@@ -60,7 +60,7 @@ export function TripCard({
           </div>
           <Link
             href={`/${locale}/trips/${trip.slug}`}
-            className="h-8 rounded-chip bg-sunset-700 px-4 text-small font-medium text-cream hover:bg-sunset-500"
+            className="h-8 rounded-chip bg-brand-700 px-4 text-small font-medium text-cream hover:bg-brand-500"
           >
             {labels.view}
           </Link>
@@ -140,7 +140,7 @@ export function HotelCard({
         </div>
         <Link
           href={`/${locale}/hotels/${hotel.slug}`}
-          className="mt-5 inline-flex h-8 items-center justify-center rounded-chip bg-sunset-700 px-4 text-small font-medium text-cream hover:bg-sunset-500"
+          className="mt-5 inline-flex h-8 items-center justify-center rounded-chip bg-brand-700 px-4 text-small font-medium text-cream hover:bg-brand-500"
         >
           {labels.view}
         </Link>

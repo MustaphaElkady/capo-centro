@@ -15,7 +15,7 @@ export default function NotFound() {
       <p className="font-serif text-6xl font-semibold text-brand-200">404</p>
       <h1 className="mt-4 font-serif text-heading font-medium text-brand-900">{t('title')}</h1>
       <p className="mt-2 max-w-md text-body text-stone">{t('text')}</p>
-      <Link href={`/${locale}`} className="mt-6 inline-flex h-12 items-center rounded-control bg-sunset-700 px-6 text-label font-medium text-cream">
+      <Link href={`/${locale}`} className="mt-6 inline-flex h-12 items-center rounded-control bg-brand-700 px-6 text-label font-medium text-cream">
         {nav('home')}
       </Link>
     </div>
