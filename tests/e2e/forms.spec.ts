@@ -24,13 +24,14 @@ test.describe('forms and the admin gate', () => {
   });
 
   test('a newsletter signup refuses an invalid address', async ({ page }) => {
+    // The signup form sits in the newsletter section of the home page, not the footer.
     await page.goto('/en');
 
-    const input = page.locator('footer input[type="email"], footer input[name="email"]').first();
-    if ((await input.count()) === 0) test.skip(true, 'no newsletter field on this layout');
-
+    const input = page.locator('input[type="email"]').first();
+    await expect(input).toBeVisible();
     await input.fill('not-an-email');
-    await page.locator('footer button[type="submit"]').first().click();
+    await input.press('Enter');
+
     await expect(page.locator('[role="alert"]').first()).toBeVisible();
   });
 });

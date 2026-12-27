@@ -122,16 +122,16 @@ server timings from one vantage point, not field data.
 | `npm run typecheck` (tsc --noEmit) | clean |
 | `npm run lint` (next lint) | no warnings or errors |
 | `npm test` (Vitest) | 35 tests, 35 passed |
-| `npm run test:e2e` (Playwright, against production) | 8 tests: 7 passed, 1 skipped (no newsletter field on the home footer) |
+| `npm run test:e2e` (Playwright, against production) | 8 tests, 8 passed |
 | `npm run smoke` (21 checks against production) | all pass |
 | `npm run check:copy` | clean |
 | `npm run i18n:check` | 566 keys x 4 locales |
 | Vercel production build | green, `d43e7f1`, READY |
 
 Browser tests cover: one `h1` per page, the language switch, the gallery opening and
-closing by keyboard, empty-submit errors on the booking and contact forms, the admin
-login rejecting bad credentials, the admin gate redirecting, and a real 404 with the
-branded page. The gallery test is also the proof that React hydrates under the CSP.
+closing by keyboard, empty-submit errors on the booking, contact and newsletter forms, the
+admin login rejecting bad credentials, the admin gate redirecting, and a real 404
+with the branded page. The gallery test is also the proof that React hydrates under the CSP.
 
 **Untested:** the admin screens behind the login (no admin credentials available to
 this environment), the two-factor enrolment flow end to end, and any email delivery.

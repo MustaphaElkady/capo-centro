@@ -47,7 +47,12 @@ for (const page of PAGES) {
     // Static assets skip the middleware matcher, so only HTML pages carry the CSP.
     const csp = response.headers.get('content-security-policy');
     const isHtml = type.includes('text/html');
-    if (page.expect === 200 && isHtml && !csp) problems.push('no Content-Security-Policy header');
+    if (page.expect === 200 && isHtml) {
+      if (!csp) problems.push('no Content-Security-Policy header');
+      if (response.headers.get('x-content-type-options') !== 'nosniff') problems.push('no nosniff');
+      if (response.headers.get('x-frame-options') !== 'DENY') problems.push('no frame protection');
+      if (!response.headers.get('referrer-policy')) problems.push('no referrer policy');
+    }
     if (page.expect === 200 && body && (body.match(/<h1/g) || []).length > 1) {
       problems.push('more than one h1');
     }

@@ -89,8 +89,10 @@ Nothing official is invented: the license number and emergency line stay empty.
   check now runs in every admin surface.
 - **L2** Dummy contact details were removed in stage 1; the remaining social URLs
   are still placeholders and are on the owner's list.
-- **L3** `next.config.ts` disables image optimisation globally. Correct for the
-  current remote sources, worth revisiting if real photography lands.
+- **L3** `next.config.ts` disables image optimisation globally. That was correct for
+  the old remote sources and is still correct now: the demo ships 20 local SVGs, and
+  the owner's own photographs will arrive already sized from Supabase Storage. If he
+  ever uploads full-resolution originals instead, revisit this.
 
 ## Not defects, recorded so they are not re-opened
 
