@@ -63,3 +63,22 @@ update public.hotels
    set images = array['/photos/hotel-terrace.svg', '/photos/trip-beach.svg', '/photos/trip-marina.svg', '/photos/trip-mountains.svg', '/photos/trip-dune-sunset.svg', '/photos/hotel-exterior.svg', '/photos/hotel-lobby.svg', '/photos/hotel-room.svg', '/photos/hotel-pool.svg', '/photos/hotel-breakfast.svg']::text[],
        images_alt = array['Illustration of a terrace looking over the sea', 'Illustration of a beach with an umbrella and palms', 'Illustration of yachts moored in a marina', 'Illustration of mountains at sunrise', 'Illustration of desert dunes at sunset', 'Illustration of the hotel facade with palms', 'Illustration of a hotel lobby with arches', 'Illustration of a hotel room with a sea view', 'Illustration of a hotel pool with sun loungers', 'Illustration of a breakfast table']::text[]
  where slug = 'marsa-resort-1';
+
+-- ---------------------------------------------------------------------------
+-- The rest of the demo content that still pointed at Commons photographs:
+-- destinations, transfer vehicles and blog covers.
+-- ---------------------------------------------------------------------------
+
+update public.destinations set image_url = '/photos/trip-snorkel.svg' where slug = 'marsa-alam';
+update public.destinations set image_url = '/photos/trip-marina.svg' where slug = 'hurghada';
+update public.destinations set image_url = '/photos/trip-temple.svg' where slug = 'luxor';
+
+update public.transfer_vehicles set image_url = '/photos/vehicle-car.svg' where slug = 'private-car';
+update public.transfer_vehicles set image_url = '/photos/vehicle-van.svg' where slug = 'minivan';
+update public.transfer_vehicles set image_url = '/photos/vehicle-bus.svg' where slug = 'minibus';
+
+update public.blog_posts set cover_image = '/photos/trip-snorkel.svg' where slug = 'top-10-things-to-do-in-marsa-alam';
+update public.blog_posts set cover_image = '/photos/trip-reef.svg' where slug = 'first-timers-guide-to-the-red-sea';
+update public.blog_posts set cover_image = '/photos/trip-temple.svg' where slug = 'inside-the-temples-of-luxor';
+update public.blog_posts set cover_image = '/photos/hotel-lobby.svg' where slug = 'choosing-a-hotel-in-hurghada';
+update public.blog_posts set cover_image = '/photos/trip-dune-sunset.svg' where slug = 'best-time-to-visit-egypt';
