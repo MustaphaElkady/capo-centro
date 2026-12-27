@@ -6,6 +6,7 @@ import { BedDouble, MapPin, Star } from 'lucide-react';
 import { Breadcrumbs } from '@/components/layout/breadcrumbs';
 import { BookingForm } from '@/components/forms/booking-form';
 import { Stars } from '@/components/cards';
+import { TripGallery } from '@/components/trips/trip-gallery';
 import { getDestinations, getHotel, getRelatedHotels } from '@/lib/data';
 import { isLocale, type Locale } from '@/i18n/routing';
 import { list, money, text } from '@/lib/utils';
@@ -37,9 +38,10 @@ export default async function HotelPage({ params }: { params: Promise<{ locale: 
   const hotel = await getHotel(slug);
   if (!hotel) notFound();
 
-  const [t, common, destinations, related] = await Promise.all([
+  const [t, common, gallery, destinations, related] = await Promise.all([
     getTranslations('hotels'),
     getTranslations('common'),
+    getTranslations('trips'),
     getDestinations(),
     getRelatedHotels(hotel.destination_id, hotel.slug, 3),
   ]);
@@ -77,16 +79,18 @@ export default async function HotelPage({ params }: { params: Promise<{ locale: 
       <div className="container py-10">
         <div className="grid gap-8 lg:grid-cols-[1fr_360px]">
           <div className="space-y-10">
-            <div className="grid gap-3 sm:grid-cols-2">
-              <div className="relative aspect-[16/10] overflow-hidden rounded-2xl sm:col-span-2">
-                <Image src={hotel.images[0]} alt={name} fill sizes="(max-width: 1024px) 100vw, 66vw" className="object-cover" priority />
-              </div>
-              {hotel.images.slice(1, 3).map((image, index) => (
-                <div key={image + index} className="relative aspect-[16/10] overflow-hidden rounded-2xl">
-                  <Image src={image} alt={`${name} ${index + 2}`} fill sizes="33vw" className="object-cover" />
-                </div>
-              ))}
-            </div>
+            <TripGallery
+              images={hotel.images ?? []}
+              captions={hotel.images_alt ?? null}
+              title={name}
+              labels={{
+                open: gallery('galleryOpen', { count: hotel.images?.length ?? 0 }),
+                close: gallery('galleryClose'),
+                next: gallery('galleryNext'),
+                previous: gallery('galleryPrevious'),
+                counterTemplate: gallery('galleryCounter', { index: '{index}', total: '{total}' }),
+              }}
+            />
 
             <section>
               <h2 className="font-serif text-2xl font-semibold text-brand-900">{t('metaTitle')}</h2>
