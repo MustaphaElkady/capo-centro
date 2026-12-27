@@ -576,6 +576,7 @@
       "pickupTime": "Godzina odbioru",
       "returnTime": "Godzina powrotu",
       "totalDuration": "Czas trwania (minuty)",
+      "totalDurationHint": "Zostaw puste, a strona wyliczy to z godzin odbioru i powrotu. Wypełnij tylko wtedy, gdy długość wycieczki jest inna, np. wielodniowa.",
       "policies": "Zasady pokazywane przed rezerwacją",
       "policiesHint": "Napisane w języku odwiedzającego. Zostaw puste, dopóki właściciel nie potwierdzi warunków: nic nie jest wymyślane.",
       "cancellationPolicy": "Warunki anulowania i zwrotu",

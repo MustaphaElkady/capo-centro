@@ -576,6 +576,7 @@
       "pickupTime": "Abholzeit",
       "returnTime": "Rückkehrzeit",
       "totalDuration": "Gesamtdauer (Minuten)",
+      "totalDurationHint": "Leer lassen: die Seite berechnet sie aus Abhol- und Rückkehrzeit. Nur ausfüllen, wenn die Dauer abweicht, zum Beispiel bei mehrtägigen Touren.",
       "policies": "Bedingungen vor der Buchung",
       "policiesHint": "In der Sprache des Besuchers. Leer lassen, bis der Inhaber die Bedingungen bestätigt; nichts wird erfunden.",
       "cancellationPolicy": "Stornierungs- und Rückerstattungsbedingungen",

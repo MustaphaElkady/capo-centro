@@ -286,6 +286,12 @@ export const admin = {
       pickupTime: t("Pickup time", "Ora di prelievo", "Godzina odbioru", "Abholzeit"),
       returnTime: t("Return time", "Ora di rientro", "Godzina powrotu", "Rückkehrzeit"),
       totalDuration: t("Total duration (minutes)", "Durata totale (minuti)", "Czas trwania (minuty)", "Gesamtdauer (Minuten)"),
+      totalDurationHint: t(
+        "Leave empty and the page works it out from the pickup and return times. Fill it only when the trip's length differs from that, for example a multi-day trip.",
+        "Lascia vuoto e la pagina lo calcola dalle ore di prelievo e rientro. Compila solo se la durata del tour è diversa, per esempio su più giorni.",
+        "Zostaw puste, a strona wyliczy to z godzin odbioru i powrotu. Wypełnij tylko wtedy, gdy długość wycieczki jest inna, np. wielodniowa.",
+        "Leer lassen: die Seite berechnet sie aus Abhol- und Rückkehrzeit. Nur ausfüllen, wenn die Dauer abweicht, zum Beispiel bei mehrtägigen Touren."
+      ),
       policies: t("Policies shown before booking", "Politiche mostrate prima di prenotare", "Zasady pokazywane przed rezerwacją", "Bedingungen vor der Buchung"),
       policiesHint: t(
         "Written in the visitor's language. Leave empty until the owner confirms the terms; nothing is invented.",

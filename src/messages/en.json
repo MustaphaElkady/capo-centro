@@ -576,6 +576,7 @@
       "pickupTime": "Pickup time",
       "returnTime": "Return time",
       "totalDuration": "Total duration (minutes)",
+      "totalDurationHint": "Leave empty and the page works it out from the pickup and return times. Fill it only when the trip's length differs from that, for example a multi-day trip.",
       "policies": "Policies shown before booking",
       "policiesHint": "Written in the visitor's language. Leave empty until the owner confirms the terms; nothing is invented.",
       "cancellationPolicy": "Cancellation and refund terms",

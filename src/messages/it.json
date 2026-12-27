@@ -576,6 +576,7 @@
       "pickupTime": "Ora di prelievo",
       "returnTime": "Ora di rientro",
       "totalDuration": "Durata totale (minuti)",
+      "totalDurationHint": "Lascia vuoto e la pagina lo calcola dalle ore di prelievo e rientro. Compila solo se la durata del tour è diversa, per esempio su più giorni.",
       "policies": "Politiche mostrate prima di prenotare",
       "policiesHint": "Scritte nella lingua del visitatore. Lascia vuoto finché il proprietario non conferma le condizioni: nulla viene inventato.",
       "cancellationPolicy": "Termini di cancellazione e rimborso",

@@ -2,7 +2,7 @@ import { getTranslations } from 'next-intl/server';
 import { CalendarDays, Clock, CreditCard, ShieldCheck, Users } from 'lucide-react';
 import type { Trip } from '@/lib/types';
 import type { Locale } from '@/i18n/routing';
-import { text } from '@/lib/utils';
+import { durationMinutesFromTimes, text } from '@/lib/utils';
 
 /**
  * Brief items 10, 14, 15 and 16: what a visitor needs before paying.
@@ -23,8 +23,13 @@ export async function TripTerms({ trip, locale }: { trip: Trip; locale: Locale }
   const methods = Array.isArray(trip.payment_methods) ? trip.payment_methods.filter(Boolean) : [];
   const hasCapacity = typeof trip.min_guests === 'number' || typeof trip.max_guests === 'number';
   const hasChildPrice = typeof trip.child_price_percent === 'number';
-  const hasTiming =
-    Boolean(trip.pickup_time) || Boolean(trip.return_time) || Boolean(trip.total_duration_minutes);
+  // The owner can type a total, but when he only fills the pickup and return times
+  // the page derives the length for display. Nothing is written back to the row.
+  const durationMinutes =
+    trip.total_duration_minutes && trip.total_duration_minutes > 0
+      ? trip.total_duration_minutes
+      : durationMinutesFromTimes(trip.pickup_time, trip.return_time);
+  const hasTiming = Boolean(trip.pickup_time) || Boolean(trip.return_time) || Boolean(durationMinutes);
   const hasPayment =
     methods.length > 0 || typeof trip.deposit_percent === 'number' || typeof trip.balance_due_days === 'number';
   const cancellation = trip.cancellation_policy_i18n ? text(trip.cancellation_policy_i18n, locale) : '';
@@ -35,7 +40,7 @@ export async function TripTerms({ trip, locale }: { trip: Trip; locale: Locale }
   }
 
   const duration = (() => {
-    const total = trip.total_duration_minutes;
+    const total = durationMinutes;
     if (!total || total <= 0) return null;
     const hours = Math.floor(total / 60);
     const minutes = total % 60;

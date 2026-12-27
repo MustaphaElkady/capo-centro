@@ -76,7 +76,7 @@ export default async function AdminTripsPage({ params }: { params: Promise<{ loc
     { name: 'timing-heading', label: entity('timing'), type: 'heading', hint: entity('timingHint') },
     { name: 'pickup_time', label: entity('pickupTime'), type: 'text' },
     { name: 'return_time', label: entity('returnTime'), type: 'text' },
-    { name: 'total_duration_minutes', label: entity('totalDuration'), type: 'number' },
+    { name: 'total_duration_minutes', label: entity('totalDuration'), type: 'number', hint: entity('totalDurationHint') },
     { name: 'people-heading', label: entity('people'), type: 'heading', hint: entity('peopleHint') },
     {
       name: 'guide_id',

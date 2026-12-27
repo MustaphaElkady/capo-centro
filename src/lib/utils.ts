@@ -56,3 +56,28 @@ export function whatsappLink(number: string, message: string): string {
 export function readingTime(content: string): number {
   return Math.max(1, Math.round(content.split(/\s+/).length / 200));
 }
+
+/**
+ * Minutes between two "HH:MM" clock times, for trips that publish a pickup and a
+ * return time but no explicit total. A return earlier than the pickup means the
+ * trip runs past midnight, so a full day is added instead of a negative number.
+ * Returns null when either time is missing or not a valid clock time.
+ */
+export function durationMinutesFromTimes(
+  pickup?: string | null,
+  back?: string | null
+): number | null {
+  const parse = (value?: string | null) => {
+    const match = /^(\d{1,2})[:.](\d{2})$/.exec((value ?? '').trim());
+    if (!match) return null;
+    const hours = Number(match[1]);
+    const minutes = Number(match[2]);
+    if (hours > 23 || minutes > 59) return null;
+    return hours * 60 + minutes;
+  };
+  const start = parse(pickup);
+  const end = parse(back);
+  if (start === null || end === null) return null;
+  const diff = end - start;
+  return diff > 0 ? diff : diff + 24 * 60;
+}
