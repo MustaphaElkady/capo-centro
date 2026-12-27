@@ -53,7 +53,7 @@ export default async function ContactPage({ params }: { params: Promise<{ locale
       href: whatsappLink(whatsappNumber, inquiryMessage()),
       dir: 'ltr' as const,
     },
-    { icon: MapPin, title: t('address'), lines: [footer('address')] },
+    ...(settings?.address ? [{ icon: MapPin, title: t('address'), lines: [settings.address] }] : []),
     { icon: Clock, title: t('hours'), lines: [t('hoursValue')] },
   ];
 

@@ -59,7 +59,8 @@
     "tagline": "Explore the Red Sea. Find Your Place.",
     "emergency247": "24/7",
     "license": "Tourism license",
-    "about": "Licensed Egyptian tour operator based in Hurghada, running small-group trips, dive weeks and Nile itineraries across the Red Sea and Upper Egypt.",
+    "about": "Small-group trips, dive weeks and Nile itineraries across the Red Sea and Upper Egypt, run by a local team based in Hurghada.",
+    "aboutLicensed": "Licensed Egyptian tour operator based in Hurghada, running small-group trips, dive weeks and Nile itineraries across the Red Sea and Upper Egypt.",
     "quickLinks": "Quick Links",
     "support": "Support",
     "contact": "Contact",
@@ -68,8 +69,7 @@
     "privacy": "Privacy Policy",
     "terms": "Booking Terms",
     "rights": "All rights reserved.",
-    "hours": "Reach us on WhatsApp",
-    "address": "Corniche Road, Hurghada, Red Sea, Egypt"
+    "hours": "Reach us on WhatsApp"
   },
   "forms": {
     "firstName": "First Name",
@@ -118,7 +118,6 @@
     "tripsCta": "Explore trips",
     "propertiesCta": "Find a property",
     "imageAlt": "Thatched umbrellas along an empty Red Sea beach",
-    "badge": "Licensed Egyptian operator · Since 2009",
     "slide1Title": "Discover Paradise in Marsa Alam",
     "slide1Text": "Unforgettable journeys to Marsa Alam, Hurghada and Luxor — turquoise water, coral gardens and 4,000 years of history.",
     "slide2Title": "Dive the Red Sea",
@@ -454,6 +453,8 @@
       "contactEmail": "Contact email",
       "phone": "Number for phone calls",
       "phoneHint": "Shown in the header, the footer and on the contact page. Leave empty to use the default.",
+      "address": "Business address",
+      "addressHint": "Shown in the footer and on the contact page only when filled. Leave empty until the owner confirms the address.",
       "whatsapp": "WhatsApp number",
       "save": "Save",
       "saving": "Saving...",

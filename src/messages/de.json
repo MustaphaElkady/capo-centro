@@ -59,7 +59,8 @@
     "tagline": "Entdecke das Rote Meer. Finde deinen Platz.",
     "emergency247": "24/7",
     "license": "Tourismuslizenz",
-    "about": "Lizenzierter ägyptischer Reiseveranstalter mit Sitz in Hurghada: Kleingruppenreisen, Tauchwochen und Nilrouten zwischen Rotem Meer und Oberägypten.",
+    "about": "Kleingruppenreisen, Tauchwochen und Nilrouten zwischen Rotem Meer und Oberägypten, geführt von einem lokalen Team mit Sitz in Hurghada.",
+    "aboutLicensed": "Lizenzierter ägyptischer Reiseveranstalter mit Sitz in Hurghada: Kleingruppenreisen, Tauchwochen und Nilrouten zwischen Rotem Meer und Oberägypten.",
     "quickLinks": "Schnellzugriff",
     "support": "Hilfe",
     "contact": "Kontakt",
@@ -68,8 +69,7 @@
     "privacy": "Datenschutz",
     "terms": "Buchungsbedingungen",
     "rights": "Alle Rechte vorbehalten.",
-    "hours": "Erreiche uns über WhatsApp",
-    "address": "Corniche Road, Hurghada, Rotes Meer, Ägypten"
+    "hours": "Erreiche uns über WhatsApp"
   },
   "forms": {
     "firstName": "Vorname",
@@ -118,7 +118,6 @@
     "tripsCta": "Touren entdecken",
     "propertiesCta": "Unterkunft finden",
     "imageAlt": "Strohdächer an einem leeren Strand am Roten Meer",
-    "badge": "Lizenzierter ägyptischer Veranstalter · seit 2009",
     "slide1Title": "Entdecke das Paradies in Marsa Alam",
     "slide1Text": "Unvergessliche Reisen nach Marsa Alam, Hurghada und Luxor: türkises Wasser, Korallengärten und 4000 Jahre Geschichte.",
     "slide2Title": "Tauche im Roten Meer",
@@ -454,6 +453,8 @@
       "contactEmail": "Kontakt-E-Mail",
       "phone": "Nummer für Anrufe",
       "phoneHint": "Erscheint in der Kopfzeile, im Footer und auf der Kontaktseite. Leer lassen für den Standardwert.",
+      "address": "Geschäftsadresse",
+      "addressHint": "Erscheint nur im Footer und auf der Kontaktseite, wenn ausgefüllt. Leer lassen, bis der Inhaber die Adresse bestätigt.",
       "whatsapp": "WhatsApp-Nummer",
       "save": "Speichern",
       "saving": "Wird gespeichert...",

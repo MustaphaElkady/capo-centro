@@ -59,7 +59,8 @@
     "tagline": "Poznaj Morze Czerwone. Znajdź swoje miejsce.",
     "emergency247": "24/7",
     "license": "Licencja turystyczna",
-    "about": "Licencjonowany egipski touroperator z siedzibą w Hurghadzie: wycieczki w małych grupach, tygodnie nurkowe i rejsy po Nilu od Morza Czerwonego po Górny Egipt.",
+    "about": "Wycieczki w małych grupach, tygodnie nurkowe i rejsy po Nilu od Morza Czerwonego po Górny Egipt, prowadzone przez lokalny zespół z siedzibą w Hurghadzie.",
+    "aboutLicensed": "Licencjonowany egipski touroperator z siedzibą w Hurghadzie: wycieczki w małych grupach, tygodnie nurkowe i rejsy po Nilu od Morza Czerwonego po Górny Egipt.",
     "quickLinks": "Szybkie linki",
     "support": "Pomoc",
     "contact": "Kontakt",
@@ -68,8 +69,7 @@
     "privacy": "Polityka prywatności",
     "terms": "Warunki rezerwacji",
     "rights": "Wszelkie prawa zastrzeżone.",
-    "hours": "Napisz na WhatsAppie",
-    "address": "Corniche Road, Hurghada, Morze Czerwone, Egipt"
+    "hours": "Napisz na WhatsAppie"
   },
   "forms": {
     "firstName": "Imię",
@@ -118,7 +118,6 @@
     "tripsCta": "Zobacz wycieczki",
     "propertiesCta": "Znajdź nocleg",
     "imageAlt": "Słomiane parasole na pustej plaży nad Morzem Czerwonym",
-    "badge": "Licencjonowany operator egipski · od 2009",
     "slide1Title": "Odkryj raj w Marsa Alam",
     "slide1Text": "Niezapomniane podróże do Marsa Alam, Hurghady i Luksoru: turkusowa woda, ogrody koralowe i 4000 lat historii.",
     "slide2Title": "Nurkuj w Morzu Czerwonym",
@@ -454,6 +453,8 @@
       "contactEmail": "E-mail kontaktowy",
       "phone": "Numer do połączeń",
       "phoneHint": "Pojawia się w nagłówku, stopce i na stronie kontaktu. Puste pole oznacza wartość domyślną.",
+      "address": "Adres firmy",
+      "addressHint": "Pokazywany w stopce i na stronie kontaktu tylko po wypełnieniu. Zostaw puste, dopóki właściciel nie potwierdzi adresu.",
       "whatsapp": "Numer WhatsApp",
       "save": "Zapisz",
       "saving": "Zapisywanie...",

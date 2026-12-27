@@ -16,6 +16,7 @@ const MESSAGES = 'src/messages';
 // Phrases that may never appear in shipped copy. Keep them lowercase: matching is
 // case-insensitive.
 const BANNED = [
+  'licensed',
   'licensed boat',
   'licensed guide',
   'insured transport',
@@ -43,7 +44,16 @@ const BANNED = [
 
 // Keys whose whole purpose is the settings-driven 24/7 label. They are allowed to
 // contain "24/7" because the label only renders when the owner ticks the box.
-const ALLOWED_KEYS = new Set(['emergency247', 'emergencyHint', 'emergency247Hint', 'bestseller']);
+// Keys whose whole purpose is a settings-driven claim: they render only when the owner
+// has filled the setting behind them.
+const ALLOWED_KEYS = new Set([
+  'emergency247',
+  'emergencyHint',
+  'emergency247Hint',
+  'bestseller',
+  // Rendered only when site_settings.license_number holds a value.
+  'aboutLicensed',
+]);
 
 const files = readdirSync(MESSAGES).filter((name) => name.endsWith('.json'));
 let failures = 0;

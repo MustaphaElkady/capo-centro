@@ -59,7 +59,8 @@
     "tagline": "Esplora il Mar Rosso. Trova il tuo posto.",
     "emergency247": "24/7",
     "license": "Licenza turistica",
-    "about": "Tour operator egiziano con licenza, con sede a Hurghada: viaggi in piccoli gruppi, settimane subacquee e itinerari sul Nilo tra Mar Rosso e Alto Egitto.",
+    "about": "Viaggi in piccoli gruppi, settimane subacquee e itinerari sul Nilo tra Mar Rosso e Alto Egitto, gestiti da un team locale con sede a Hurghada.",
+    "aboutLicensed": "Tour operator egiziano con licenza, con sede a Hurghada: viaggi in piccoli gruppi, settimane subacquee e itinerari sul Nilo tra Mar Rosso e Alto Egitto.",
     "quickLinks": "Link rapidi",
     "support": "Assistenza",
     "contact": "Contatti",
@@ -68,8 +69,7 @@
     "privacy": "Privacy",
     "terms": "Condizioni di prenotazione",
     "rights": "Tutti i diritti riservati.",
-    "hours": "Scrivici su WhatsApp",
-    "address": "Corniche Road, Hurghada, Mar Rosso, Egitto"
+    "hours": "Scrivici su WhatsApp"
   },
   "forms": {
     "firstName": "Nome",
@@ -118,7 +118,6 @@
     "tripsCta": "Esplora i tour",
     "propertiesCta": "Trova un soggiorno",
     "imageAlt": "Ombrelloni di paglia su una spiaggia deserta del Mar Rosso",
-    "badge": "Operatore egiziano autorizzato · Dal 2009",
     "slide1Title": "Scopri il paradiso di Marsa Alam",
     "slide1Text": "Viaggi indimenticabili a Marsa Alam, Hurghada e Luxor: acqua turchese, giardini di corallo e 4.000 anni di storia.",
     "slide2Title": "Immergiti nel Mar Rosso",
@@ -454,6 +453,8 @@
       "contactEmail": "Email di contatto",
       "phone": "Numero per le chiamate",
       "phoneHint": "Compare nell'intestazione, nel footer e nella pagina contatti. Lascia vuoto per usare il valore predefinito.",
+      "address": "Indirizzo della sede",
+      "addressHint": "Mostrato nel footer e nella pagina contatti solo se compilato. Lascia vuoto finché il proprietario non conferma l'indirizzo.",
       "whatsapp": "Numero WhatsApp",
       "save": "Salva",
       "saving": "Salvataggio...",

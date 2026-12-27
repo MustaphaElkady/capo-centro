@@ -17,7 +17,7 @@ export function Footer({ locale, settings }: { locale: Locale; settings?: Resolv
         <div>
           <Logo locale={locale} tone="gold" />
           <p className="mt-4 text-small font-medium text-sunset-500">{t('tagline')}</p>
-          <p className="mt-3 text-small leading-6 text-cream/85">{t('about')}</p>
+          <p className="mt-3 text-small leading-6 text-cream/85">{settings?.licenseNumber ? t('aboutLicensed') : t('about')}</p>
           <div className="mt-4 flex items-center gap-3">
             <a href={contact.facebook} target="_blank" rel="noreferrer noopener" aria-label="Facebook" className="rounded-pill bg-cream p-2 text-brand-700 hover:bg-brand-100">
               <Facebook className="h-4 w-4" />
@@ -65,7 +65,7 @@ export function Footer({ locale, settings }: { locale: Locale; settings?: Resolv
             </li>
             <li className="flex items-start gap-2">
               <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-brand-500" aria-hidden />
-              <span>{t('address')}</span>
+              {settings?.address ? <span>{settings.address}</span> : null}
             </li>
             {settings?.emergencyPhone ? (
               <li className="flex items-start gap-2">

@@ -27,6 +27,7 @@ export function SettingsForm({ initial }: { initial: ResolvedSettings }) {
     contact_email: initial.contactEmail ?? '',
     whatsapp: initial.whatsapp ?? '',
     phone: initial.phone ?? '',
+    address: initial.address ?? '',
   });
 
   const set = (key: keyof typeof values, value: string | boolean) =>
@@ -83,6 +84,11 @@ export function SettingsForm({ initial }: { initial: ResolvedSettings }) {
         <Label htmlFor="phone">{t('phone')}</Label>
         <Input id="phone" dir="ltr" value={values.phone} onChange={(event) => set('phone', event.target.value)} />
         <p className="mt-1 text-xs text-slate-500">{t('phoneHint')}</p>
+      </div>
+      <div>
+        <Label htmlFor="address">{t('address')}</Label>
+        <Input id="address" value={values.address} onChange={(event) => set('address', event.target.value)} />
+        <p className="mt-1 text-xs text-slate-500">{t('addressHint')}</p>
       </div>
       <div>
         <Label htmlFor="whatsapp">{t('whatsapp')}</Label>

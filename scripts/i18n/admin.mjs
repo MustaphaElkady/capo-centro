@@ -93,6 +93,13 @@ export const admin = {
         "Pojawia się w nagłówku, stopce i na stronie kontaktu. Puste pole oznacza wartość domyślną.",
         "Erscheint in der Kopfzeile, im Footer und auf der Kontaktseite. Leer lassen für den Standardwert."
       ),
+      address: t("Business address", "Indirizzo della sede", "Adres firmy", "Geschäftsadresse"),
+      addressHint: t(
+        "Shown in the footer and on the contact page only when filled. Leave empty until the owner confirms the address.",
+        "Mostrato nel footer e nella pagina contatti solo se compilato. Lascia vuoto finché il proprietario non conferma l'indirizzo.",
+        "Pokazywany w stopce i na stronie kontaktu tylko po wypełnieniu. Zostaw puste, dopóki właściciel nie potwierdzi adresu.",
+        "Erscheint nur im Footer und auf der Kontaktseite, wenn ausgefüllt. Leer lassen, bis der Inhaber die Adresse bestätigt."
+      ),
       whatsapp: t("WhatsApp number", "Numero WhatsApp", "Numer WhatsApp", "WhatsApp-Nummer"),
       save: t("Save", "Salva", "Zapisz", "Speichern"),
       saving: t("Saving...", "Salvataggio...", "Zapisywanie...", "Wird gespeichert..."),

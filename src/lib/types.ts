@@ -198,6 +198,7 @@ export interface NewsletterSubscriber {
  * invented. A single settings row; anything null is not shown on the site.
  */
 export interface SiteSettings {
+  address?: string | null;
   id: number;
   legal_name_en: string | null;
   legal_name_ar: string | null;

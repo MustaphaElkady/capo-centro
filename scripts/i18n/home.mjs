@@ -12,7 +12,6 @@ export const home = {
     tripsCta: t("Explore trips", "Esplora i tour", "Zobacz wycieczki", "Touren entdecken"),
     propertiesCta: t("Find a property", "Trova un soggiorno", "Znajdź nocleg", "Unterkunft finden"),
     imageAlt: t("Thatched umbrellas along an empty Red Sea beach", "Ombrelloni di paglia su una spiaggia deserta del Mar Rosso", "Słomiane parasole na pustej plaży nad Morzem Czerwonym", "Strohdächer an einem leeren Strand am Roten Meer"),
-    badge: t("Licensed Egyptian operator · Since 2009", "Operatore egiziano autorizzato · Dal 2009", "Licencjonowany operator egipski · od 2009", "Lizenzierter ägyptischer Veranstalter · seit 2009"),
     slide1Title: t("Discover Paradise in Marsa Alam", "Scopri il paradiso di Marsa Alam", "Odkryj raj w Marsa Alam", "Entdecke das Paradies in Marsa Alam"),
     slide1Text: t("Unforgettable journeys to Marsa Alam, Hurghada and Luxor — turquoise water, coral gardens and 4,000 years of history.", "Viaggi indimenticabili a Marsa Alam, Hurghada e Luxor: acqua turchese, giardini di corallo e 4.000 anni di storia.", "Niezapomniane podróże do Marsa Alam, Hurghady i Luksoru: turkusowa woda, ogrody koralowe i 4000 lat historii.", "Unvergessliche Reisen nach Marsa Alam, Hurghada und Luxor: türkises Wasser, Korallengärten und 4000 Jahre Geschichte."),
     slide2Title: t("Dive the Red Sea", "Immergiti nel Mar Rosso", "Nurkuj w Morzu Czerwonym", "Tauche im Roten Meer"),
