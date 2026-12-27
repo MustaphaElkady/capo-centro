@@ -47,7 +47,7 @@ export default async function AdminTripsPage({ params }: { params: Promise<{ loc
     { name: 'excluded_i18n', label: entity('excluded'), type: 'i18n-list' },
     { name: 'itinerary_i18n', label: entity('itinerary'), type: 'itinerary' },
     { name: 'departure_info_i18n', label: entity('departureInfo'), type: 'i18n-textarea' },
-    { name: 'images', label: entity('images'), type: 'images' },
+    { name: 'images', label: entity('images'), type: 'images', required: true, hint: entity('photosHint') },
     { name: 'trust-heading', label: entity('trustSection'), type: 'heading', hint: entity('trustHint') },
     { name: 'guide_name', label: entity('guideName'), type: 'text', required: true },
     { name: 'guide_photo_url', label: entity('guidePhotoUrl'), type: 'url', required: true },
@@ -60,6 +60,24 @@ export default async function AdminTripsPage({ params }: { params: Promise<{ loc
     { name: 'meeting_point_note', label: entity('meetingPointNote'), type: 'textarea' },
     { name: 'late_arrival_note', label: entity('lateArrivalNote'), type: 'textarea', required: true },
     { name: 'guarantee_text', label: entity('guaranteeText'), type: 'textarea', required: true },
+    { name: 'booking-heading', label: entity('bookingRules'), type: 'heading', hint: entity('bookingRulesHint') },
+    { name: 'min_guests', label: entity('minGuests'), type: 'number' },
+    { name: 'max_guests', label: entity('maxGuests'), type: 'number' },
+    { name: 'child_age_min', label: entity('childAgeMin'), type: 'number' },
+    { name: 'child_age_max', label: entity('childAgeMax'), type: 'number' },
+    { name: 'child_price_percent', label: entity('childPricePercent'), type: 'number' },
+    { name: 'currency', label: entity('currency'), type: 'text' },
+    { name: 'deposit_percent', label: entity('depositPercent'), type: 'number' },
+    { name: 'balance_due_days', label: entity('balanceDueDays'), type: 'number' },
+    { name: 'payment_methods', label: entity('paymentMethods'), type: 'list', hint: entity('paymentMethodsHint') },
+    { name: 'operating_weekdays', label: entity('operatingWeekdays'), type: 'list', hint: entity('operatingWeekdaysHint') },
+    { name: 'timing-heading', label: entity('timing'), type: 'heading', hint: entity('timingHint') },
+    { name: 'pickup_time', label: entity('pickupTime'), type: 'text' },
+    { name: 'return_time', label: entity('returnTime'), type: 'text' },
+    { name: 'total_duration_minutes', label: entity('totalDuration'), type: 'number' },
+    { name: 'policies-heading', label: entity('policies'), type: 'heading', hint: entity('policiesHint') },
+    { name: 'cancellation_policy_i18n', label: entity('cancellationPolicy'), type: 'i18n-textarea' },
+    { name: 'weather_policy_i18n', label: entity('weatherPolicy'), type: 'i18n-textarea' },
   ];
 
   return (
@@ -68,7 +86,11 @@ export default async function AdminTripsPage({ params }: { params: Promise<{ loc
       title={t('nav.trips')}
       rowTitle={entity('listTitle')}
       fields={fields}
-      rows={trips.map((trip) => ({ id: trip.id, label: text(trip.title_i18n, 'en'), sub: `${trip.slug} · $${trip.price}` }))}
+      rows={trips.map((trip) => ({
+        id: trip.id,
+        label: text(trip.title_i18n, 'en'),
+        sub: `${trip.slug} · $${trip.price} · ${trip.images?.length ?? 0}/10 ${entity('photos')}`,
+      }))}
       emptyDraft={{
         slug: '',
         destination_id: destinations[0]?.id ?? null,
@@ -94,6 +116,21 @@ export default async function AdminTripsPage({ params }: { params: Promise<{ loc
         meeting_point_note: '',
         late_arrival_note: '',
         guarantee_text: '',
+        min_guests: 1,
+        max_guests: 20,
+        child_age_min: 2,
+        child_age_max: 11,
+        child_price_percent: 50,
+        currency: 'EUR',
+        deposit_percent: 100,
+        balance_due_days: 0,
+        payment_methods: [],
+        operating_weekdays: [0, 1, 2, 3, 4, 5, 6],
+        pickup_time: '',
+        return_time: '',
+        total_duration_minutes: 0,
+        cancellation_policy_i18n: empty(''),
+        weather_policy_i18n: empty(''),
       }}
     />
   );

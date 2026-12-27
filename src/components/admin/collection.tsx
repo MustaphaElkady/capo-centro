@@ -18,7 +18,7 @@ import { cn } from '@/lib/utils';
  * the admin, not a validation rule: a record with placeholder content must
  * still save, otherwise nothing could be reviewed before the real data exists.
  */
-type FieldBase = { name: string; label: string; required?: boolean };
+type FieldBase = { name: string; label: string; required?: boolean; hint?: string };
 
 export type FieldDef =
   | (FieldBase & { type: 'text' | 'number' | 'textarea' | 'url' })
@@ -198,6 +198,9 @@ export function Collection({
                       </span>
                     ) : null}
                   </Label>
+                  {field.hint ? (
+                    <p className="mb-1 text-xs leading-5 text-slate-500">{field.hint}</p>
+                  ) : null}
                   {field.type === 'text' && (
                     <Input value={(draft[field.name] as string) ?? ''} onChange={(event) => set(field.name, event.target.value)} />
                   )}

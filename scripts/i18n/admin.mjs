@@ -123,6 +123,61 @@ export const admin = {
         "Alle Felder optional. Was leer bleibt, wird auf der Tourenseite nicht angezeigt. Die als Pflichtfeld markierten Felder enthalten Platzhaltertext, der vor dem Start ersetzt werden muss."
       ),
       required: t("Required", "Obbligatorio", "Wymagane", "Pflichtfeld"),
+      photos: t("photos", "foto", "zdjęć", "Fotos"),
+      photosHint: t(
+        "At least 10 distinct, owner-approved photos. Stock images and demo images do not count.",
+        "Almeno 10 foto distinte approvate dal proprietario. Le immagini stock e demo non contano.",
+        "Co najmniej 10 różnych zdjęć zatwierdzonych przez właściciela. Zdjęcia stockowe i demo się nie liczą.",
+        "Mindestens 10 verschiedene, vom Inhaber freigegebene Fotos. Stock- und Demobilder zählen nicht."
+      ),
+      bookingRules: t("Booking rules", "Regole di prenotazione", "Zasady rezerwacji", "Buchungsregeln"),
+      bookingRulesHint: t(
+        "Capacity, child pricing and payment terms. Anything left empty is not quoted on the site; the visitor is offered an inquiry instead.",
+        "Capienza, prezzi bambini e condizioni di pagamento. Ciò che resta vuoto non viene quotato sul sito: al visitatore viene proposta una richiesta.",
+        "Liczba miejsc, ceny dla dzieci i warunki płatności. Puste pola nie są wyceniane na stronie; odwiedzający widzi prośbę o zapytanie.",
+        "Kapazität, Kinderpreise und Zahlungsbedingungen. Leere Felder werden auf der Website nicht berechnet; Besucher sehen stattdessen eine Anfrage."
+      ),
+      minGuests: t("Minimum guests", "Ospiti minimi", "Min. gości", "Mindestgäste"),
+      maxGuests: t("Maximum guests", "Ospiti massimi", "Maks. gości", "Höchstgäste"),
+      childAgeMin: t("Child age from", "Età bambini da", "Wiek dziecka od", "Kinderalter ab"),
+      childAgeMax: t("Child age to", "Età bambini fino a", "Wiek dziecka do", "Kinderalter bis"),
+      childPricePercent: t("Child price (% of adult)", "Prezzo bambino (% adulto)", "Cena dziecka (% dorosłego)", "Kinderpreis (% des Erwachsenen)"),
+      currency: t("Currency", "Valuta", "Waluta", "Währung"),
+      depositPercent: t("Deposit (% of total)", "Acconto (% del totale)", "Zaliczka (% całości)", "Anzahlung (% der Summe)"),
+      balanceDueDays: t("Balance due (days before departure)", "Saldo (giorni prima della partenza)", "Saldo (dni przed wyjazdem)", "Restzahlung (Tage vor Abreise)"),
+      paymentMethods: t("Payment methods", "Metodi di pagamento", "Metody płatności", "Zahlungsmethoden"),
+      paymentMethodsHint: t(
+        "One per line, for example: Card, Bank transfer, Cash on arrival.",
+        "Uno per riga, ad esempio: Carta, Bonifico, Contanti all'arrivo.",
+        "Jeden w wierszu, na przykład: Karta, Przelew, Gotówka na miejscu.",
+        "Eine pro Zeile, zum Beispiel: Karte, Überweisung, Bar bei Ankunft."
+      ),
+      operatingWeekdays: t("Operating weekdays", "Giorni operativi", "Dni operacyjne", "Betriebstage"),
+      operatingWeekdaysHint: t(
+        "One number per line: 0 = Sunday, 1 = Monday ... 6 = Saturday. Leave empty for every day.",
+        "Un numero per riga: 0 = domenica, 1 = lunedì ... 6 = sabato. Vuoto significa tutti i giorni.",
+        "Jeden numer w wierszu: 0 = niedziela, 1 = poniedziałek ... 6 = sobota. Puste oznacza każdy dzień.",
+        "Eine Zahl pro Zeile: 0 = Sonntag, 1 = Montag ... 6 = Samstag. Leer bedeutet jeden Tag."
+      ),
+      timing: t("Timing and duration", "Orari e durata", "Godziny i czas trwania", "Zeiten und Dauer"),
+      timingHint: t(
+        "Door-to-door timing shown with the itinerary. Leave empty if the trip has no fixed hours.",
+        "Orari porta a porta mostrati con l'itinerario. Lascia vuoto se il tour non ha orari fissi.",
+        "Godziny od drzwi do drzwi pokazywane z programem. Zostaw puste, jeśli wycieczka nie ma stałych godzin.",
+        "Tür-zu-Tür-Zeiten, angezeigt mit dem Programm. Leer lassen, wenn die Tour keine festen Zeiten hat."
+      ),
+      pickupTime: t("Pickup time", "Ora di prelievo", "Godzina odbioru", "Abholzeit"),
+      returnTime: t("Return time", "Ora di rientro", "Godzina powrotu", "Rückkehrzeit"),
+      totalDuration: t("Total duration (minutes)", "Durata totale (minuti)", "Czas trwania (minuty)", "Gesamtdauer (Minuten)"),
+      policies: t("Policies shown before booking", "Politiche mostrate prima di prenotare", "Zasady pokazywane przed rezerwacją", "Bedingungen vor der Buchung"),
+      policiesHint: t(
+        "Written in the visitor's language. Leave empty until the owner confirms the terms; nothing is invented.",
+        "Scritte nella lingua del visitatore. Lascia vuoto finché il proprietario non conferma le condizioni: nulla viene inventato.",
+        "Napisane w języku odwiedzającego. Zostaw puste, dopóki właściciel nie potwierdzi warunków: nic nie jest wymyślane.",
+        "In der Sprache des Besuchers. Leer lassen, bis der Inhaber die Bedingungen bestätigt; nichts wird erfunden."
+      ),
+      cancellationPolicy: t("Cancellation and refund terms", "Termini di cancellazione e rimborso", "Warunki anulowania i zwrotu", "Stornierungs- und Rückerstattungsbedingungen"),
+      weatherPolicy: t("Bad weather options", "Opzioni in caso di maltempo", "Opcje przy złej pogodzie", "Optionen bei schlechtem Wetter"),
       guideName: t("Guide name", "Nome della guida", "Imię przewodnika", "Name des Guides"),
       guidePhotoUrl: t("Guide photo URL", "URL foto guida", "URL zdjęcia przewodnika", "URL des Guide-Fotos"),
       guideVideoUrl: t(
