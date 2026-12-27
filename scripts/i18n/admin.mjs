@@ -278,6 +278,13 @@ export const admin = {
         "WYMAGANE: co najmniej 10 różnych zdjęć zatwierdzonych przez właściciela. Obecne obrazy to wygenerowane atrapy i przed startem trzeba je zastąpić zdjęciami właściciela. Zdjęcia stockowe i demo się nie liczą.",
         "PFLICHT: mindestens 10 verschiedene, vom Inhaber freigegebene Fotos. Die jetzt hinterlegten Bilder sind generierte Platzhalter und müssen vor dem Start durch eigene Fotos des Inhabers ersetzt werden. Stock- und Demobilder zählen nicht."
       ),
+      photoAltPerLanguage: t("Photo description per language", "Descrizione della foto per lingua", "Opis zdjęcia w każdym języku", "Bildbeschreibung je Sprache"),
+      photoAltHint: t(
+        "Describe what is in the photograph for someone who cannot see it. Do not name a beach, hotel or site unless you are sure where it was taken.",
+        "Descrivi cosa mostra la fotografia per chi non può vederla. Non indicare spiagge, hotel o siti se non sei sicuro del luogo.",
+        "Opisz, co jest na zdjęciu, dla kogoś, kto go nie widzi. Nie podawaj plaży, hotelu ani miejsca, jeśli nie masz pewności.",
+        "Beschreibe, was auf dem Foto zu sehen ist, für jemanden, der es nicht sieht. Nenne keinen Strand, kein Hotel und keinen Ort, wenn du nicht sicher bist."
+      ),
       photoCaptionsPerLanguage: t(
         "Captions per language",
         "Didascalie per lingua",

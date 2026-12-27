@@ -8,9 +8,9 @@ export const home = {
   },
   hero: {
     eyebrow: t("Egypt's Red Sea coast", "La costa del Mar Rosso in Egitto", "Wybrzeże Morza Czerwonego w Egipcie", "Ägyptens Küste am Roten Meer"),
-    title: t("Explore the coast. Find your place.", "Esplora la costa. Trova il tuo posto.", "Poznaj wybrzeże. Znajdź swoje miejsce.", "Entdecke die Küste. Finde deinen Platz."),
+    title: t("Where the desert meets the sea.", "Dove il deserto incontra il mare.", "Tam, gdzie pustynia spotyka morze.", "Wo die Wüste auf das Meer trifft."),
     tripsCta: t("Explore trips", "Esplora i tour", "Zobacz wycieczki", "Touren entdecken"),
-    propertiesCta: t("Browse properties", "Sfoglia i soggiorni", "Przeglądaj noclegi", "Unterkünfte ansehen"),
+    propertiesCta: t("Find a property", "Trova un soggiorno", "Znajdź nocleg", "Unterkunft finden"),
     imageAlt: t("Thatched umbrellas along an empty Red Sea beach", "Ombrelloni di paglia su una spiaggia deserta del Mar Rosso", "Słomiane parasole na pustej plaży nad Morzem Czerwonym", "Strohdächer an einem leeren Strand am Roten Meer"),
     badge: t("Licensed Egyptian operator · Since 2009", "Operatore egiziano autorizzato · Dal 2009", "Licencjonowany operator egipski · od 2009", "Lizenzierter ägyptischer Veranstalter · seit 2009"),
     slide1Title: t("Discover Paradise in Marsa Alam", "Scopri il paradiso di Marsa Alam", "Odkryj raj w Marsa Alam", "Entdecke das Paradies in Marsa Alam"),

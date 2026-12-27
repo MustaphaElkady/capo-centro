@@ -27,6 +27,7 @@ export default async function AdminDestinationsPage({ params }: { params: Promis
     { name: 'description_i18n', label: entity('description'), type: 'i18n-textarea' },
     { name: 'highlights_i18n', label: entity('highlights'), type: 'i18n-list' },
     { name: 'image_url', label: entity('imageUrl'), type: 'url' },
+    { name: 'image_alt_i18n', label: entity('photoAltPerLanguage'), type: 'i18n-text', hint: entity('photoAltHint') },
   ];
 
   return (
