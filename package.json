@@ -12,7 +12,9 @@
     "seed:build": "node scripts/build-seed.mjs",
     "i18n:check": "node scripts/check-i18n.mjs",
     "test": "vitest run",
-    "test:watch": "vitest"
+    "test:watch": "vitest",
+    "smoke": "node scripts/smoke.mjs",
+    "check:copy": "node scripts/check-copy.mjs"
   },
   "dependencies": {
     "@hookform/resolvers": "3.9.0",
