@@ -199,4 +199,4 @@ and is recorded in SECURITY.md rather than half-implemented.
 - **CI workflow** - written, parked at `/workspace/pending/ci.yml`, because the
   GitHub token cannot create files under `.github/workflows` without the `workflow`
   scope.
-- **Automated tests** - none yet; TESTING.md lists what the suite must cover first.
+- **Automated tests** - a Vitest suite now covers pricing, dates, the i18n fallback and the schemas (35 tests, all passing); route-level and browser coverage is still missing and is listed in TESTING.md.
