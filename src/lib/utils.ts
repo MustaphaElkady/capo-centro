@@ -27,10 +27,15 @@ export function itinerary(value: I18nItinerary | null | undefined, locale: Local
   return value[locale] ?? value.en ?? [];
 }
 
-export function money(amount: number, locale: Locale): string {
+/**
+ * Formats an amount in the currency the listing actually stores. The default is
+ * EUR because that is what the catalogue is priced in; pass the row's currency
+ * when it differs.
+ */
+export function money(amount: number, locale: Locale, currency: string = 'EUR'): string {
   return new Intl.NumberFormat(locale, {
     style: 'currency',
-    currency: 'USD',
+    currency: currency || 'EUR',
     maximumFractionDigits: 0,
   }).format(amount);
 }

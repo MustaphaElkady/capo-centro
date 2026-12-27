@@ -23,7 +23,7 @@ export default async function AdminMessagesPage({ params }: { params: Promise<{ 
       <h1 className="font-serif text-2xl font-semibold text-brand-900">{entity('messagesTitle')}</h1>
       <p className="mt-1 text-sm text-slate-600">{entity('messagesSubtitle')}</p>
       <div className="mt-5 space-y-3">
-        {messages.length === 0 && <p className="rounded-2xl bg-white p-6 text-sm text-slate-500">{t('empty')}</p>}
+        {messages.length === 0 && <p className="rounded-2xl bg-white p-6 text-sm text-slate-500">{t('emptyMessages')}</p>}
         {messages.map((message) => (
           <article key={message.id} className="rounded-2xl border border-slate-200 bg-white p-5">
             <div className="flex flex-wrap items-center justify-between gap-2">

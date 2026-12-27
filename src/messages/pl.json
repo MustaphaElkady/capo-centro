@@ -398,7 +398,7 @@
     },
     "login": {
       "title": "Zaloguj się do panelu",
-      "subtitle": "Użyj e-maila i hasła konta administratora utworzonego w Supabase.",
+      "subtitle": "Zaloguj się swoim adresem e-mail i hasłem administratora Capo Centro.",
       "email": "E-mail",
       "password": "Hasło",
       "signIn": "Zaloguj się",
@@ -407,6 +407,7 @@
       "notConfigured": "Supabase nie jest skonfigurowany. Ustaw najpierw zmienne środowiskowe."
     },
     "dashboard": {
+      "pendingBookings": "Oczekuje na potwierdzenie",
       "title": "Pulpit",
       "subtitle": "Wszystko, co przyszło, gdy byłeś na wodzie.",
       "bookings": "Nowe rezerwacje",
@@ -460,7 +461,8 @@
       "slugHint": "Małe litery, cyfry i myślniki. Używany w adresie URL.",
       "destination": "Kierunek",
       "category": "Kategoria",
-      "price": "Cena (USD)",
+      "price": "Cena",
+      "priceHint": "Kwota w walucie ustawionej w Zasadach rezerwacji.",
       "duration": "Czas trwania (dni)",
       "faqCategory": "Grupa",
       "faqStatus": "Status",
@@ -495,7 +497,8 @@
       "listSlug": "Slug",
       "listPrice": "Cena",
       "listUpdated": "Zaktualizowano",
-      "empty": "Jeszcze nic tu nie ma. Dodaj pierwszy.",
+      "empty": "Jeszcze nic tu nie ma.",
+      "emptyMessages": "Brak wiadomości. Wszystko wysłane przez formularz kontaktowy trafia tutaj.",
       "onePerLine": "Jeden element w wierszu",
       "required": "Wymagane",
       "overview": "Przegląd",

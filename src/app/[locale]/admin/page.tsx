@@ -25,7 +25,7 @@ export default async function AdminDashboard({ params }: { params: Promise<{ loc
   const pending = bookings.filter((booking) => booking.status === 'pending').length;
 
   const cards = [
-    { icon: CalendarCheck, label: t('bookings'), value: pending, href: `/${locale}/admin/bookings` },
+    { icon: CalendarCheck, label: t('pendingBookings'), value: pending, href: `/${locale}/admin/bookings` },
     { icon: Map, label: t('trips'), value: trips.length, href: `/${locale}/admin/trips` },
     { icon: Hotel, label: t('hotels'), value: hotels.length, href: `/${locale}/admin/hotels` },
     { icon: FileText, label: t('posts'), value: posts.length, href: `/${locale}/admin/blog` },

@@ -23,7 +23,7 @@ export default async function AdminLayout({
 
   return (
     <div className="min-h-[70vh] bg-slate-50">
-      <div className="border-b border-slate-200 bg-white">
+      <div className="relative z-30 border-b border-slate-200 bg-white">
         <div className="container flex flex-wrap items-center justify-between gap-3 py-4">
           <div>
             <p className="font-serif text-lg font-semibold text-brand-900">{t('title')}</p>

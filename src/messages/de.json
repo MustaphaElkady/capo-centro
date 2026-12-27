@@ -398,7 +398,7 @@
     },
     "login": {
       "title": "Anmeldung zur Verwaltung",
-      "subtitle": "Nutze E-Mail und Passwort des in Supabase angelegten Admin-Kontos.",
+      "subtitle": "Melden Sie sich mit Ihrer Capo Centro Admin-E-Mail und Ihrem Passwort an.",
       "email": "E-Mail",
       "password": "Passwort",
       "signIn": "Anmelden",
@@ -407,6 +407,7 @@
       "notConfigured": "Supabase ist nicht konfiguriert. Bitte zuerst die Umgebungsvariablen setzen."
     },
     "dashboard": {
+      "pendingBookings": "Warten auf Bestätigung",
       "title": "Übersicht",
       "subtitle": "Alles, was eingegangen ist, während du auf dem Wasser warst.",
       "bookings": "Neue Buchungen",
@@ -460,7 +461,8 @@
       "slugHint": "Kleinbuchstaben, Zahlen und Bindestriche. Wird in der URL verwendet.",
       "destination": "Reiseziel",
       "category": "Kategorie",
-      "price": "Preis (USD)",
+      "price": "Preis",
+      "priceHint": "Der Betrag in der Währung, die unter Buchungsregeln gesetzt ist.",
       "duration": "Dauer (Tage)",
       "faqCategory": "Gruppe",
       "faqStatus": "Status",
@@ -495,7 +497,8 @@
       "listSlug": "Slug",
       "listPrice": "Preis",
       "listUpdated": "Aktualisiert",
-      "empty": "Noch nichts vorhanden. Lege den ersten an.",
+      "empty": "Noch nichts vorhanden.",
+      "emptyMessages": "Noch keine Nachrichten. Was über das Kontaktformular kommt, landet hier.",
       "onePerLine": "Ein Eintrag pro Zeile",
       "required": "Pflichtfeld",
       "overview": "Überblick",

@@ -398,7 +398,7 @@
     },
     "login": {
       "title": "Accedi all'area admin",
-      "subtitle": "Usa email e password dell'account admin creato in Supabase.",
+      "subtitle": "Accedi con l'email e la password del tuo account amministratore Capo Centro.",
       "email": "Email",
       "password": "Password",
       "signIn": "Accedi",
@@ -407,6 +407,7 @@
       "notConfigured": "Supabase non è configurato. Imposta prima le variabili d'ambiente."
     },
     "dashboard": {
+      "pendingBookings": "In attesa di conferma",
       "title": "Dashboard",
       "subtitle": "Tutto ciò che è arrivato mentre eri in acqua.",
       "bookings": "Nuove prenotazioni",
@@ -460,7 +461,8 @@
       "slugHint": "Minuscole, numeri e trattini. Usato nell'URL.",
       "destination": "Destinazione",
       "category": "Categoria",
-      "price": "Prezzo (USD)",
+      "price": "Prezzo",
+      "priceHint": "L'importo nella valuta impostata in Regole di prenotazione.",
       "duration": "Durata (giorni)",
       "faqCategory": "Gruppo",
       "faqStatus": "Stato",
@@ -495,7 +497,8 @@
       "listSlug": "Slug",
       "listPrice": "Prezzo",
       "listUpdated": "Aggiornato",
-      "empty": "Ancora niente. Crea il primo.",
+      "empty": "Ancora niente.",
+      "emptyMessages": "Ancora nessun messaggio. Ciò che viene inviato dal modulo contatti arriva qui.",
       "onePerLine": "Un elemento per riga",
       "required": "Obbligatorio",
       "overview": "Panoramica",

@@ -18,7 +18,7 @@ export const admin = {
     },
     login: {
       title: t("Sign in to the admin", "Accedi all'area admin", "Zaloguj się do panelu", "Anmeldung zur Verwaltung"),
-      subtitle: t("Use the email and password of the admin account you created in Supabase.", "Usa email e password dell'account admin creato in Supabase.", "Użyj e-maila i hasła konta administratora utworzonego w Supabase.", "Nutze E-Mail und Passwort des in Supabase angelegten Admin-Kontos."),
+      subtitle: t("Sign in with your Capo Centro admin email and password.", "Accedi con l'email e la password del tuo account amministratore Capo Centro.", "Zaloguj się swoim adresem e-mail i hasłem administratora Capo Centro.", "Melden Sie sich mit Ihrer Capo Centro Admin-E-Mail und Ihrem Passwort an."),
       email: t("Email", "Email", "E-mail", "E-Mail"),
       password: t("Password", "Password", "Hasło", "Passwort"),
       signIn: t("Sign in", "Accedi", "Zaloguj się", "Anmelden"),
@@ -27,6 +27,7 @@ export const admin = {
       notConfigured: t("Supabase is not configured. Set the environment variables first.", "Supabase non è configurato. Imposta prima le variabili d'ambiente.", "Supabase nie jest skonfigurowany. Ustaw najpierw zmienne środowiskowe.", "Supabase ist nicht konfiguriert. Bitte zuerst die Umgebungsvariablen setzen."),
     },
     dashboard: {
+      pendingBookings: t("Awaiting confirmation", "In attesa di conferma", "Oczekuje na potwierdzenie", "Warten auf Bestätigung"),
       title: t("Dashboard", "Dashboard", "Pulpit", "Übersicht"),
       subtitle: t("Everything that came in while you were on the water.", "Tutto ciò che è arrivato mentre eri in acqua.", "Wszystko, co przyszło, gdy byłeś na wodzie.", "Alles, was eingegangen ist, während du auf dem Wasser warst."),
       bookings: t("New bookings", "Nuove prenotazioni", "Nowe rezerwacje", "Neue Buchungen"),
@@ -80,7 +81,13 @@ export const admin = {
       slugHint: t("Lowercase letters, numbers and dashes. Used in the URL.", "Minuscole, numeri e trattini. Usato nell'URL.", "Małe litery, cyfry i myślniki. Używany w adresie URL.", "Kleinbuchstaben, Zahlen und Bindestriche. Wird in der URL verwendet."),
       destination: t("Destination", "Destinazione", "Kierunek", "Reiseziel"),
       category: t("Category", "Categoria", "Kategoria", "Kategorie"),
-      price: t("Price (USD)", "Prezzo (USD)", "Cena (USD)", "Preis (USD)"),
+      price: t("Price", "Prezzo", "Cena", "Preis"),
+      priceHint: t(
+        "The amount in the currency set under Booking rules.",
+        "L'importo nella valuta impostata in Regole di prenotazione.",
+        "Kwota w walucie ustawionej w Zasadach rezerwacji.",
+        "Der Betrag in der Währung, die unter Buchungsregeln gesetzt ist."
+      ),
       duration: t("Duration (days)", "Durata (giorni)", "Czas trwania (dni)", "Dauer (Tage)"),
       faqCategory: t("Group", "Gruppo", "Grupa", "Gruppe"),
       faqStatus: t("Status", "Stato", "Status", "Status"),
@@ -115,7 +122,13 @@ export const admin = {
       listSlug: t("Slug", "Slug", "Slug", "Slug"),
       listPrice: t("Price", "Prezzo", "Cena", "Preis"),
       listUpdated: t("Updated", "Aggiornato", "Zaktualizowano", "Aktualisiert"),
-      empty: t("Nothing here yet. Create the first one.", "Ancora niente. Crea il primo.", "Jeszcze nic tu nie ma. Dodaj pierwszy.", "Noch nichts vorhanden. Lege den ersten an."),
+      empty: t("Nothing here yet.", "Ancora niente.", "Jeszcze nic tu nie ma.", "Noch nichts vorhanden."),
+      emptyMessages: t(
+        "No messages yet. Anything sent through the contact form arrives here.",
+        "Ancora nessun messaggio. Ciò che viene inviato dal modulo contatti arriva qui.",
+        "Brak wiadomości. Wszystko wysłane przez formularz kontaktowy trafia tutaj.",
+        "Noch keine Nachrichten. Was über das Kontaktformular kommt, landet hier."
+      ),
       onePerLine: t("One item per line", "Un elemento per riga", "Jeden element w wierszu", "Ein Eintrag pro Zeile"),
       required: t("This field is required.", "Campo obbligatorio.", "To pole jest wymagane.", "Dieses Feld ist erforderlich."),
       overview: t("Overview", "Panoramica", "Przegląd", "Überblick"),
