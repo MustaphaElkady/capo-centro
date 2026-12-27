@@ -96,17 +96,5 @@ insert into public.blog_posts (id, slug, category, is_featured, title_i18n, exce
 );
 
 -- Guest reviews
-insert into public.reviews (id, trip_id, author_name, rating, comment, locale, created_at) values (
-  '7fea52c5-9c55-52bc-a1d2-058789f98590', '53dc22b1-1aec-53b5-ac45-0e687c8e4503', 'Maria Rossi', 5, 'Un’esperienza indimenticabile. La guida conosceva ogni angolo della barriera e i nostri bambini si sono sentiti al sicuro tutto il tempo.', 'it', '2026-01-10T10:00:00Z'
-);
-insert into public.reviews (id, trip_id, author_name, rating, comment, locale, created_at) values (
-  '6c644e28-b4cb-54b0-a49b-6791c3e25d38', '53dc22b1-1aec-53b5-ac45-0e687c8e4503', 'Daniel Weber', 5, 'Drei perfekt organisierte Tage. Abholung pünktlich, Boot sauber, und wir haben tatsächlich Delfine gesehen.', 'de', '2026-02-11T10:00:00Z'
-);
-insert into public.reviews (id, trip_id, author_name, rating, comment, locale, created_at) values (
-  '6bfff2f9-3428-5949-a7a5-77c3ec580870', '0b7c9819-5afb-536e-a071-2e96431b469a', 'Anna Kowalska', 5, 'Przewodnik egiptolog opowiadał tak, że dzieci słuchały z otwartymi ustami. Program idealnie dopasowany.', 'pl', '2026-03-12T10:00:00Z'
-);
-insert into public.reviews (id, trip_id, author_name, rating, comment, locale, created_at) values (
-  '8c6850ec-ac9e-5d2a-aa0b-7cd18c39274b', '0b7c9819-5afb-536e-a071-2e96431b469a', 'James Carter', 4, 'Excellent guide and a sensible pace. Only note: the felucca was shorter than we expected, but the sunset made up for it.', 'en', '2026-01-13T10:00:00Z'
-);
 
 commit;

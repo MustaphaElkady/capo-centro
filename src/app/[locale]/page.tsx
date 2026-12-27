@@ -106,7 +106,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
               hotel={hotel}
               locale={locale}
               cityLabel={cityName(hotel.destination_id)}
-              labels={{ perNight: hotelsT('perNightShort'), view: common('viewDetails') }}
+              labels={{ perNight: hotelsT('perNightShort'), view: common('viewDetails'), starClass: hotelsT('starClass') }}
             />
           ))}
         </div>
@@ -143,13 +143,15 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
       </Section>
 
       <Section tone="canvas">
-        <SectionHeading title={reviewsT('title')} subtitle={reviewsT('subtitle')} />
+              {reviews.length > 0 && (
+<SectionHeading title={reviewsT('title')} subtitle={reviewsT('subtitle')} />
         <ReviewsCarousel
           reviews={reviews}
           locale={locale}
           labels={{ previous: t('hero.previous'), next: t('hero.next') }}
         />
       </Section>
+      )}
 
       <Section tone="white">
         <SectionHeading title={faq('title')} subtitle={faq('subtitle')} />

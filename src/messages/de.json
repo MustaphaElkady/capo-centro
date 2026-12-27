@@ -258,6 +258,8 @@
     "title": "Unterkünfte",
     "subtitle": "Hotels und Apartments in Marsa Alam, Hurghada und Luxor, mit Preis und Ausstattung.",
     "city": "Stadt",
+    "starClass": "{count} Sterne",
+    "noResultsText": "Keine Unterkunft passt zu diesen Filtern. Ändere einen Filter oder kontaktiere uns — wir sagen dir, was verfügbar ist.",
     "propertyType": "Objekttyp",
     "anyType": "Hotels und Apartments",
     "typeHotel": "Hotels",

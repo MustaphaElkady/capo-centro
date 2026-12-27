@@ -152,6 +152,7 @@ export interface Review {
   rating: number;
   comment: string;
   locale: string;
+  is_published?: boolean;
   created_at: string;
 }
 

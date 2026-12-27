@@ -258,6 +258,8 @@
     "title": "Soggiorni",
     "subtitle": "Hotel e appartamenti a Marsa Alam, Hurghada e Luxor, con il prezzo e quello che offrono.",
     "city": "Città",
+    "starClass": "{count} stelle",
+    "noResultsText": "Nessuna struttura corrisponde a questi filtri. Cambia un filtro oppure contattaci e ti diciamo cosa è disponibile.",
     "propertyType": "Tipo di struttura",
     "anyType": "Hotel e appartamenti",
     "typeHotel": "Hotel",

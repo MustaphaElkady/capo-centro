@@ -109,7 +109,7 @@ export function HotelCard({
   hotel: Hotel;
   locale: Locale;
   cityLabel: string;
-  labels: { perNight: string; view: string };
+  labels: { perNight: string; view: string; starClass: string };
 }) {
   const name = hotel.name_i18n[locale] ?? hotel.name_i18n.en;
   return (
@@ -123,7 +123,7 @@ export function HotelCard({
       <div className="flex flex-1 flex-col p-5">
         <div className="flex items-center gap-2">
           <Stars rating={hotel.stars} />
-          <span className="text-xs text-slate-500">{hotel.stars}/5</span>
+          <span className="text-xs text-slate-500">{labels.starClass.replace('{count}', String(hotel.stars))}</span>
         </div>
         <h3 className="mt-2 font-serif text-subheading font-medium text-brand-900">
           <Link href={`/${locale}/hotels/${hotel.slug}`} className="hover:text-brand-700">{name}</Link>

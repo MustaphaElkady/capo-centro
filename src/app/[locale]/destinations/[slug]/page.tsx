@@ -163,7 +163,7 @@ export default async function DestinationPage({ params }: { params: Promise<{ lo
                 hotel={hotel}
                 locale={locale}
                 cityLabel={name}
-                labels={{ perNight: hotelsT('perNightShort'), view: common('viewDetails') }}
+                labels={{ perNight: hotelsT('perNightShort'), view: common('viewDetails'), starClass: hotelsT('starClass') }}
               />
             ))}
           </div>

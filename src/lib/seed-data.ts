@@ -1727,41 +1727,4 @@ export const seedPosts: BlogPost[] = [
   }
 ];
 
-export const seedReviews: Review[] = [
-  {
-    "id": "7fea52c5-9c55-52bc-a1d2-058789f98590",
-    "trip_id": "53dc22b1-1aec-53b5-ac45-0e687c8e4503",
-    "author_name": "Maria Rossi",
-    "rating": 5,
-    "comment": "Un’esperienza indimenticabile. La guida conosceva ogni angolo della barriera e i nostri bambini si sono sentiti al sicuro tutto il tempo.",
-    "locale": "it",
-    "created_at": "2026-01-10T10:00:00Z"
-  },
-  {
-    "id": "6c644e28-b4cb-54b0-a49b-6791c3e25d38",
-    "trip_id": "53dc22b1-1aec-53b5-ac45-0e687c8e4503",
-    "author_name": "Daniel Weber",
-    "rating": 5,
-    "comment": "Drei perfekt organisierte Tage. Abholung pünktlich, Boot sauber, und wir haben tatsächlich Delfine gesehen.",
-    "locale": "de",
-    "created_at": "2026-02-11T10:00:00Z"
-  },
-  {
-    "id": "6bfff2f9-3428-5949-a7a5-77c3ec580870",
-    "trip_id": "0b7c9819-5afb-536e-a071-2e96431b469a",
-    "author_name": "Anna Kowalska",
-    "rating": 5,
-    "comment": "Przewodnik egiptolog opowiadał tak, że dzieci słuchały z otwartymi ustami. Program idealnie dopasowany.",
-    "locale": "pl",
-    "created_at": "2026-03-12T10:00:00Z"
-  },
-  {
-    "id": "8c6850ec-ac9e-5d2a-aa0b-7cd18c39274b",
-    "trip_id": "0b7c9819-5afb-536e-a071-2e96431b469a",
-    "author_name": "James Carter",
-    "rating": 4,
-    "comment": "Excellent guide and a sensible pace. Only note: the felucca was shorter than we expected, but the sunset made up for it.",
-    "locale": "en",
-    "created_at": "2026-01-13T10:00:00Z"
-  }
-];
+export const seedReviews: Review[] = [];

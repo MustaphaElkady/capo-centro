@@ -355,7 +355,7 @@ export async function getPost(slug: string): Promise<BlogPost | null> {
 }
 
 export async function getReviews(tripId?: string): Promise<Review[]> {
-  const all = isSupabaseConfigured ? await fetchReviews() : seedReviews;
+  const all = isSupabaseConfigured ? await fetchReviews() : seedReviews.filter((review) => review.is_published !== false);
   const rows = tripId ? all.filter((review) => review.trip_id === tripId) : all;
   return [...rows].sort((a, b) => Date.parse(b.created_at) - Date.parse(a.created_at));
 }

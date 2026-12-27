@@ -32,8 +32,5 @@ export const tripsC = [
 ];
 
 export const reviews = [
-  { trip: 'marsa-snorkel-1', author: 'Maria Rossi', rating: 5, locale: 'it', comment: 'Un’esperienza indimenticabile. La guida conosceva ogni angolo della barriera e i nostri bambini si sono sentiti al sicuro tutto il tempo.' },
-  { trip: 'marsa-snorkel-1', author: 'Daniel Weber', rating: 5, locale: 'de', comment: 'Drei perfekt organisierte Tage. Abholung pünktlich, Boot sauber, und wir haben tatsächlich Delfine gesehen.' },
-  { trip: 'luxor-cultural-1', author: 'Anna Kowalska', rating: 5, locale: 'pl', comment: 'Przewodnik egiptolog opowiadał tak, że dzieci słuchały z otwartymi ustami. Program idealnie dopasowany.' },
-  { trip: 'luxor-cultural-1', author: 'James Carter', rating: 4, locale: 'en', comment: 'Excellent guide and a sensible pace. Only note: the felucca was shorter than we expected, but the sunset made up for it.' },
+  /* No demo reviews. A review on the site has to come from a guest. */
 ];
