@@ -5,9 +5,9 @@ import { cn, money } from '@/lib/utils';
 import type { Locale } from '@/i18n/routing';
 import type { Destination, Hotel, Trip } from '@/lib/types';
 
-export function Stars({ rating, className }: { rating: number; className?: string }) {
+export function Stars({ rating, className, label }: { rating: number; className?: string; label?: string }) {
   return (
-    <span className={cn('inline-flex items-center gap-0.5', className)} aria-label={`${rating}/5`}>
+    <span className={cn('inline-flex items-center gap-0.5', className)} aria-label={label ?? `${rating}/5`}>
       {Array.from({ length: 5 }).map((_, index) => (
         <Star
           key={index}
@@ -122,7 +122,7 @@ export function HotelCard({
       </Link>
       <div className="flex flex-1 flex-col p-5">
         <div className="flex items-center gap-2">
-          <Stars rating={hotel.stars} />
+          <Stars rating={hotel.stars} label={labels.starClass.replace('%count', String(hotel.stars))} />
           <span className="text-xs text-slate-500">{labels.starClass.replace('%count', String(hotel.stars))}</span>
         </div>
         <h3 className="mt-2 font-serif text-subheading font-medium text-brand-900">

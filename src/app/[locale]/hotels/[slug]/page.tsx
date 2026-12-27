@@ -63,7 +63,7 @@ export default async function HotelPage({ params }: { params: Promise<{ locale: 
             ]}
           />
           <div className="mt-4 flex flex-wrap items-center gap-3">
-            <Stars rating={hotel.stars} />
+            <Stars rating={hotel.stars} label={t('starClass').replace('%count', String(hotel.stars))} />
             <span className="text-xs text-slate-500">{t('starClass').replace('%count', String(hotel.stars))}</span>
             {destination && (
               <span className="inline-flex items-center gap-1.5 text-xs text-slate-500">
