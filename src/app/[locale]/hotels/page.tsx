@@ -21,7 +21,7 @@ export default async function HotelsPage({
   searchParams,
 }: {
   params: Promise<{ locale: string }>;
-  searchParams: Promise<{ city?: string; price?: string; rating?: string; room?: string }>;
+  searchParams: Promise<{ city?: string; price?: string; rating?: string; room?: string; type?: string }>;
 }) {
   const { locale: raw } = await params;
   const filters = await searchParams;

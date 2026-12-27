@@ -129,6 +129,10 @@
     "previous": "Diapositiva precedente",
     "next": "Diapositiva successiva"
   },
+  "propertiesSection": {
+    "title": "I nostri soggiorni",
+    "subtitle": "Hotel e appartamenti sulla costa, con il prezzo e quello che offrono."
+  },
   "bestSellers": {
     "title": "I nostri tour",
     "subtitle": "Tre tour, con il prezzo, la durata e tutto ciò che è incluso."
@@ -251,9 +255,13 @@
   "hotels": {
     "metaTitle": "Hotel",
     "metaDescription": "Resort sul mare, hotel per subacquei e soggiorni in città a Marsa Alam, Hurghada e Luxor.",
-    "title": "Hotel e alloggi",
-    "subtitle": "Posti dove abbiamo dormito noi, dai dive lodge ai resort cinque stelle.",
+    "title": "Soggiorni",
+    "subtitle": "Hotel e appartamenti a Marsa Alam, Hurghada e Luxor, con il prezzo e quello che offrono.",
     "city": "Città",
+    "propertyType": "Tipo di struttura",
+    "anyType": "Hotel e appartamenti",
+    "typeHotel": "Hotel",
+    "typeApartment": "Appartamenti",
     "pricePerNight": "Prezzo per notte",
     "rating": "Valutazione",
     "roomType": "Tipo di camera",

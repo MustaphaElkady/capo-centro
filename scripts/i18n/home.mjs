@@ -24,6 +24,10 @@ export const home = {
     previous: t("Previous slide", "Diapositiva precedente", "Poprzedni slajd", "Vorherige Folie"),
     next: t("Next slide", "Diapositiva successiva", "Następny slajd", "Nächste Folie"),
   },
+  propertiesSection: {
+    title: t("Our properties", "I nostri soggiorni", "Nasze noclegi", "Unsere Unterkünfte"),
+    subtitle: t("Hotels and apartments on the coast, with the price and what each one offers.", "Hotel e appartamenti sulla costa, con il prezzo e quello che offrono.", "Hotele i apartamenty na wybrzeżu — z ceną i tym, co oferują.", "Hotels und Apartments an der Küste, mit Preis und Ausstattung."),
+  },
   bestSellers: {
     title: t("Our trips", "I nostri tour", "Nasze wycieczki", "Unsere Touren"),
     subtitle: t("Three trips, with the price, the duration and everything included.", "Tre tour, con il prezzo, la durata e tutto ciò che è incluso.", "Trzy wycieczki: cena, czas trwania i wszystko, co w cenie.", "Drei Touren mit Preis, Dauer und allem, was inklusive ist."),

@@ -5,9 +5,9 @@ import { Hero } from '@/components/home/hero';
 import { ReviewsCarousel } from '@/components/home/reviews-carousel';
 import { FaqAccordion } from '@/components/faq-accordion';
 import { Section, SectionHeading } from '@/components/section';
-import { DestinationCard, TripCard } from '@/components/cards';
+import { DestinationCard, HotelCard, TripCard } from '@/components/cards';
 import { NewsletterForm } from '@/components/forms/newsletter-form';
-import { getBestsellerTrips, getDestinations, getReviews, getTripCounts } from '@/lib/data';
+import { getBestsellerTrips, getDestinations, getHotels, getReviews, getTripCounts } from '@/lib/data';
 import { images } from '@/lib/images';
 import { whatsappNumber } from '@/lib/site';
 import { isLocale, type Locale } from '@/i18n/routing';
@@ -31,7 +31,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
   const locale: Locale = isLocale(raw) ? raw : 'en';
   setRequestLocale(locale);
 
-  const [t, common, tripsT, whyUs, reviewsT, faq, newsletter] = await Promise.all([
+  const [t, common, tripsT, whyUs, reviewsT, faq, newsletter, hotelsT] = await Promise.all([
     getTranslations(),
     getTranslations('common'),
     getTranslations('trips'),
@@ -39,14 +39,21 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
     getTranslations('reviews'),
     getTranslations('faq'),
     getTranslations('newsletter'),
+    getTranslations('hotels'),
   ]);
 
-  const [destinations, bestsellers, counts, reviews] = await Promise.all([
+  const [destinations, bestsellers, counts, reviews, properties] = await Promise.all([
     getDestinations(),
     getBestsellerTrips(3),
     getTripCounts(),
     getReviews(),
+    getHotels(),
   ]);
+
+  const cityName = (destinationId: string | null) => {
+    const found = destinations.find((item) => item.id === destinationId);
+    return found ? found.name_i18n[locale] ?? found.name_i18n.en : '';
+  };
 
   const cards = [
     { icon: ShieldCheck, title: whyUs('safety'), text: whyUs('safetyText') },
@@ -85,6 +92,21 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
               locale={locale}
               categoryLabel={tripsT(`categories.${trip.category}`)}
               labels={{ days: common('days'), from: common('startingFrom'), view: common('readMore') }}
+            />
+          ))}
+        </div>
+      </Section>
+
+      <Section tone="white">
+        <SectionHeading title={t('propertiesSection.title')} subtitle={t('propertiesSection.subtitle')} />
+        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+          {properties.slice(0, 3).map((hotel) => (
+            <HotelCard
+              key={hotel.id}
+              hotel={hotel}
+              locale={locale}
+              cityLabel={cityName(hotel.destination_id)}
+              labels={{ perNight: hotelsT('perNightShort'), view: common('viewDetails') }}
             />
           ))}
         </div>

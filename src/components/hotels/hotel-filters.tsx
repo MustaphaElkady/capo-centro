@@ -46,6 +46,14 @@ export function HotelFilters({ cities }: { cities: { value: string; label: strin
       </p>
       <div className="space-y-4">
         <label className="block">
+          <span className="mb-1.5 block text-xs font-medium uppercase tracking-wide text-slate-500">{t('propertyType')}</span>
+          <select value={params.get('type') ?? ''} onChange={(event) => set('type', event.target.value)} className={selectClass}>
+            <option value="">{t('anyType')}</option>
+            <option value="hotel">{t('typeHotel')}</option>
+            <option value="apartment">{t('typeApartment')}</option>
+          </select>
+        </label>
+        <label className="block">
           <span className="mb-1.5 block text-xs font-medium uppercase tracking-wide text-slate-500">{t('city')}</span>
           <select value={params.get('city') ?? ''} onChange={(event) => set('city', event.target.value)} className={selectClass}>
             <option value="">{c('all')}</option>

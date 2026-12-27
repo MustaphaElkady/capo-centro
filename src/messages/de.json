@@ -129,6 +129,10 @@
     "previous": "Vorherige Folie",
     "next": "Nächste Folie"
   },
+  "propertiesSection": {
+    "title": "Unsere Unterkünfte",
+    "subtitle": "Hotels und Apartments an der Küste, mit Preis und Ausstattung."
+  },
   "bestSellers": {
     "title": "Unsere Touren",
     "subtitle": "Drei Touren mit Preis, Dauer und allem, was inklusive ist."
@@ -251,9 +255,13 @@
   "hotels": {
     "metaTitle": "Hotels",
     "metaDescription": "Strandresorts, Tauchhotels und Stadthotels in Marsa Alam, Hurghada und Luxor.",
-    "title": "Hotels & Unterkünfte",
-    "subtitle": "Orte, in denen wir selbst übernachtet haben — von Tauchlodges bis zu Fünf-Sterne-Resorts.",
+    "title": "Unterkünfte",
+    "subtitle": "Hotels und Apartments in Marsa Alam, Hurghada und Luxor, mit Preis und Ausstattung.",
     "city": "Stadt",
+    "propertyType": "Objekttyp",
+    "anyType": "Hotels und Apartments",
+    "typeHotel": "Hotels",
+    "typeApartment": "Apartments",
     "pricePerNight": "Preis pro Nacht",
     "rating": "Bewertung",
     "roomType": "Zimmertyp",

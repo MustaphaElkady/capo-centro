@@ -43,6 +43,8 @@ export interface HotelFilters {
   price?: string;
   rating?: string;
   room?: string;
+  /** Properties journey: hotels and apartments live in one catalogue. */
+  type?: string;
 }
 
 async function db() {
@@ -223,6 +225,7 @@ export async function getHotelsResult(filters: HotelFilters = {}): Promise<DataR
     if (!Number.isNaN(minStars)) query = query.gte('stars', minStars);
   }
   if (filters.room) query = query.contains('room_types', [filters.room]);
+  if (filters.type === 'hotel' || filters.type === 'apartment') query = query.eq('property_type', filters.type);
   const { data, error } = await query;
   if (error) return { ok: false, error: 'query_failed', message: error.message };
   const hotels = (data ?? []) as Hotel[];
@@ -262,6 +265,9 @@ function filterHotels(all: Hotel[], destinations: Destination[], filters: HotelF
   }
   if (filters.room) {
     rows = rows.filter((hotel) => hotel.room_types.includes(filters.room as Hotel['room_types'][number]));
+  }
+  if (filters.type === 'hotel' || filters.type === 'apartment') {
+    rows = rows.filter((hotel) => (hotel.property_type ?? 'hotel') === filters.type);
   }
   return rows;
 }

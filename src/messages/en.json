@@ -129,6 +129,10 @@
     "previous": "Previous slide",
     "next": "Next slide"
   },
+  "propertiesSection": {
+    "title": "Our properties",
+    "subtitle": "Hotels and apartments on the coast, with the price and what each one offers."
+  },
   "bestSellers": {
     "title": "Our trips",
     "subtitle": "Three trips, with the price, the duration and everything included."
@@ -251,9 +255,13 @@
   "hotels": {
     "metaTitle": "Hotels",
     "metaDescription": "Beach resorts, dive hotels and city stays in Marsa Alam, Hurghada and Luxor.",
-    "title": "Hotels & Accommodation",
-    "subtitle": "Places we have slept in ourselves, from dive lodges to five-star resorts.",
+    "title": "Properties",
+    "subtitle": "Hotels and apartments in Marsa Alam, Hurghada and Luxor, with the price and what each one offers.",
     "city": "City",
+    "propertyType": "Property type",
+    "anyType": "Hotels and apartments",
+    "typeHotel": "Hotels",
+    "typeApartment": "Apartments",
     "pricePerNight": "Price per night",
     "rating": "Rating",
     "roomType": "Room Type",

@@ -129,6 +129,10 @@
     "previous": "Poprzedni slajd",
     "next": "Następny slajd"
   },
+  "propertiesSection": {
+    "title": "Nasze noclegi",
+    "subtitle": "Hotele i apartamenty na wybrzeżu — z ceną i tym, co oferują."
+  },
   "bestSellers": {
     "title": "Nasze wycieczki",
     "subtitle": "Trzy wycieczki: cena, czas trwania i wszystko, co w cenie."
@@ -251,9 +255,13 @@
   "hotels": {
     "metaTitle": "Hotele",
     "metaDescription": "Resorty nad plażą, hotele nurkowe i miejskie pobyty w Marsa Alam, Hurghadzie i Luksorze.",
-    "title": "Hotele i noclegi",
-    "subtitle": "Miejsca, w których sami spaliśmy — od baz nurkowych po hotele pięciogwiazdkowe.",
+    "title": "Noclegi",
+    "subtitle": "Hotele i apartamenty w Marsa Alam, Hurghadzie i Luksorze — z ceną i tym, co oferują.",
     "city": "Miasto",
+    "propertyType": "Typ obiektu",
+    "anyType": "Hotele i apartamenty",
+    "typeHotel": "Hotele",
+    "typeApartment": "Apartamenty",
     "pricePerNight": "Cena za noc",
     "rating": "Ocena",
     "roomType": "Typ pokoju",
