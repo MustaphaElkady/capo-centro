@@ -63,10 +63,12 @@ export function Footer({ locale, settings }: { locale: Locale; settings?: Resolv
               <Mail className="mt-0.5 h-4 w-4 shrink-0 text-brand-500" aria-hidden />
               <a href={`mailto:${contact.email}`} className="hover:text-brand-700">{contact.email}</a>
             </li>
-            <li className="flex items-start gap-2">
-              <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-brand-500" aria-hidden />
-              {settings?.address ? <span>{settings.address}</span> : null}
-            </li>
+            {settings?.address ? (
+              <li className="flex items-start gap-2">
+                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-brand-500" aria-hidden />
+                <span>{settings.address}</span>
+              </li>
+            ) : null}
             {settings?.emergencyPhone ? (
               <li className="flex items-start gap-2">
                 <Phone className="mt-0.5 h-4 w-4 shrink-0 text-brand-500" aria-hidden />
