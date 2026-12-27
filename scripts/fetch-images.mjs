@@ -4,6 +4,18 @@
  *   - src/lib/images.ts   (typed map consumed by the app)
  *   - IMAGE_SOURCES.md    (title, author, licence and file page for each image)
  */
+/**
+ * SUPERSEDED. This script used to fill src/lib/images.ts with freely licensed
+ * Wikimedia Commons photographs. The site now ships local illustrations and the
+ * image map is hand-maintained, so running this would put stock photography back
+ * into the pages, including photographs of other countries presented as the
+ * operator's own trips. It exits unless FORCE_IMAGES=1 is set.
+ */
+if (process.env.FORCE_IMAGES !== '1') {
+  console.error('scripts/fetch-images.mjs is superseded: src/lib/images.ts is hand-maintained now.');
+  process.exit(1);
+}
+
 import { writeFileSync } from 'node:fs';
 
 const UA = 'CapoCentroEgyptTravel/1.0 (build script; contact: info@capocentro.com)';

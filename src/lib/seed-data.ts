@@ -71,7 +71,7 @@ export const seedDestinations: Destination[] = [
         "currency": "Ägyptisches Pfund (EGP)"
       }
     },
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Marsa_Alam_R02.jpg/1920px-Marsa_Alam_R02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "/photos/trip-snorkel.svg",
     "created_at": "2026-01-01T00:00:00Z"
   },
   {
@@ -141,7 +141,7 @@ export const seedDestinations: Destination[] = [
         "currency": "Ägyptisches Pfund (EGP)"
       }
     },
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Hurghada_Marina_for_yachts.jpg/1920px-Hurghada_Marina_for_yachts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "/photos/trip-marina.svg",
     "created_at": "2026-01-01T00:00:00Z"
   },
   {
@@ -211,7 +211,7 @@ export const seedDestinations: Destination[] = [
         "currency": "Ägyptisches Pfund (EGP)"
       }
     },
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Karnak_Khonsu_Temple_R01.jpg/1920px-Karnak_Khonsu_Temple_R01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_url": "/photos/trip-temple.svg",
     "created_at": "2026-01-01T00:00:00Z"
   }
 ];
@@ -362,9 +362,9 @@ export const seedTrips: Trip[] = [
       "de": "Täglich, mindestens 2 Gäste. Abholung zwischen 8:00 und 9:00 von jedem Hotel in Marsa Alam."
     },
     "images": [
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Alig_band_snorkelers_egipt1.jpg/1920px-Alig_band_snorkelers_egipt1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Coral_%28Galaxea_fascicularis%29%2C_mar_Rojo%2C_Egipto%2C_2023-04-18%2C_DD_128.jpg/1920px-Coral_%28Galaxea_fascicularis%29%2C_mar_Rojo%2C_Egipto%2C_2023-04-18%2C_DD_128.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Marsa_Alam_R02.jpg/1920px-Marsa_Alam_R02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      "/photos/trip-snorkel.svg",
+      "/photos/trip-reef.svg",
+      "/photos/trip-snorkel.svg"
     ],
     "created_at": "2026-01-01T00:00:00Z"
   },
@@ -533,9 +533,9 @@ export const seedTrips: Trip[] = [
       "de": "Abfahrt jeden Montag und Donnerstag. Nur zertifizierte Taucher (Open Water oder gleichwertig), mindestens 10 geloggte Tauchgänge."
     },
     "images": [
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Akumal_Scuba_Diving_%284317047691%29.jpg/1920px-Akumal_Scuba_Diving_%284317047691%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Coral_%28Galaxea_fascicularis%29%2C_mar_Rojo%2C_Egipto%2C_2023-04-18%2C_DD_128.jpg/1920px-Coral_%28Galaxea_fascicularis%29%2C_mar_Rojo%2C_Egipto%2C_2023-04-18%2C_DD_128.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Hurghada_Marina_for_yachts.jpg/1920px-Hurghada_Marina_for_yachts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      "/photos/trip-reef.svg",
+      "/photos/trip-reef.svg",
+      "/photos/trip-marina.svg"
     ],
     "created_at": "2026-01-01T00:00:00Z"
   },
@@ -724,9 +724,9 @@ export const seedTrips: Trip[] = [
       "de": "Abfahrt jeden Samstag und Dienstag, maximal 12 Gäste. Upgrade ins Winter Palace auf Anfrage."
     },
     "images": [
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Pylons_and_obelisk_Luxor_temple.JPG/1920px-Pylons_and_obelisk_Luxor_temple.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Sunset_in_Luxor-Egypt.jpg/1920px-Sunset_in_Luxor-Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Karnak_Khonsu_Temple_R01.jpg/1920px-Karnak_Khonsu_Temple_R01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      "/photos/trip-temple.svg",
+      "/photos/trip-dune-sunset.svg",
+      "/photos/trip-temple.svg"
     ],
     "created_at": "2026-01-01T00:00:00Z"
   },
@@ -895,9 +895,9 @@ export const seedTrips: Trip[] = [
       "de": "Abfahrt jeden Sonntag. Advanced Open Water oder gleichwertig und 20 geloggte Tauchgänge erforderlich."
     },
     "images": [
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Coral_%28Galaxea_fascicularis%29%2C_mar_Rojo%2C_Egipto%2C_2023-04-18%2C_DD_128.jpg/1920px-Coral_%28Galaxea_fascicularis%29%2C_mar_Rojo%2C_Egipto%2C_2023-04-18%2C_DD_128.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Akumal_Scuba_Diving_%284317047691%29.jpg/1920px-Akumal_Scuba_Diving_%284317047691%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Marsa_Alam_R02.jpg/1920px-Marsa_Alam_R02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      "/photos/trip-reef.svg",
+      "/photos/trip-reef.svg",
+      "/photos/trip-snorkel.svg"
     ],
     "created_at": "2026-01-01T00:00:00Z"
   },
@@ -1026,9 +1026,9 @@ export const seedTrips: Trip[] = [
       "de": "Täglich ab Hurghada Marina, Abfahrt 8:30. Kinder unter 6 Jahren frei."
     },
     "images": [
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Giftun_Soraya01.JPG/1920px-Giftun_Soraya01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Red_Sea_Hurghada_R01.jpg/1920px-Red_Sea_Hurghada_R01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Hurghada_International_Airport_01.JPG/1920px-Hurghada_International_Airport_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      "/photos/trip-beach.svg",
+      "/photos/trip-beach.svg",
+      "/photos/vehicle-bus.svg"
     ],
     "created_at": "2026-01-01T00:00:00Z"
   },
@@ -1157,9 +1157,9 @@ export const seedTrips: Trip[] = [
       "de": "Täglich, maximal 8 Gäste. Start um 6:30, um vor der Hitze im Tal zu sein."
     },
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/a/a4/Valley_of_Tibetan_kings.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Sunset_in_Luxor-Egypt.jpg/1920px-Sunset_in_Luxor-Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Karnak_Khonsu_Temple_R01.jpg/1920px-Karnak_Khonsu_Temple_R01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      "/photos/trip-mountains.svg",
+      "/photos/trip-dune-sunset.svg",
+      "/photos/trip-temple.svg"
     ],
     "created_at": "2026-01-01T00:00:00Z"
   }
@@ -1223,9 +1223,9 @@ export const seedHotels: Hotel[] = [
       ]
     },
     "images": [
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Marriott_pool_-_panoramio.jpg/1920px-Marriott_pool_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Marsa_Alam_R02.jpg/1920px-Marsa_Alam_R02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "https://upload.wikimedia.org/wikipedia/commons/3/34/Luxor%2C_Crocodile_Island%2C_Egypt%2C_Oct_2004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+      "/photos/hotel-pool.svg",
+      "/photos/trip-snorkel.svg",
+      "/photos/trip-beach.svg"
     ],
     "created_at": "2026-01-01T00:00:00Z"
   },
@@ -1278,9 +1278,9 @@ export const seedHotels: Hotel[] = [
       ]
     },
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/3/34/Luxor%2C_Crocodile_Island%2C_Egypt%2C_Oct_2004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Coral_%28Galaxea_fascicularis%29%2C_mar_Rojo%2C_Egipto%2C_2023-04-18%2C_DD_128.jpg/1920px-Coral_%28Galaxea_fascicularis%29%2C_mar_Rojo%2C_Egipto%2C_2023-04-18%2C_DD_128.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Marriott_pool_-_panoramio.jpg/1920px-Marriott_pool_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      "/photos/trip-beach.svg",
+      "/photos/trip-reef.svg",
+      "/photos/hotel-pool.svg"
     ],
     "created_at": "2026-01-01T00:00:00Z"
   },
@@ -1345,9 +1345,9 @@ export const seedHotels: Hotel[] = [
       ]
     },
     "images": [
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Lobby%2C_Royal_Hawaiian_Hotel%2C_Kalakaua_Avenue%2C_Waikiki%2C_Honolulu%2C_HI.jpg/1920px-Lobby%2C_Royal_Hawaiian_Hotel%2C_Kalakaua_Avenue%2C_Waikiki%2C_Honolulu%2C_HI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Red_Sea_Hurghada_R01.jpg/1920px-Red_Sea_Hurghada_R01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Marriott_pool_-_panoramio.jpg/1920px-Marriott_pool_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      "/photos/hotel-lobby.svg",
+      "/photos/trip-beach.svg",
+      "/photos/hotel-pool.svg"
     ],
     "created_at": "2026-01-01T00:00:00Z"
   },
@@ -1400,9 +1400,9 @@ export const seedHotels: Hotel[] = [
       ]
     },
     "images": [
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Hotel-room-renaissance-columbus-ohio.jpg/1920px-Hotel-room-renaissance-columbus-ohio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Hurghada_International_Airport_01.JPG/1920px-Hurghada_International_Airport_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Lobby%2C_Royal_Hawaiian_Hotel%2C_Kalakaua_Avenue%2C_Waikiki%2C_Honolulu%2C_HI.jpg/1920px-Lobby%2C_Royal_Hawaiian_Hotel%2C_Kalakaua_Avenue%2C_Waikiki%2C_Honolulu%2C_HI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      "/photos/vehicle-bus.svg",
+      "/photos/vehicle-bus.svg",
+      "/photos/hotel-lobby.svg"
     ],
     "created_at": "2026-01-01T00:00:00Z"
   },
@@ -1459,9 +1459,9 @@ export const seedHotels: Hotel[] = [
       ]
     },
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/0/04/Luxor%2C_Nile%2C_Sheraton%2C_Egypt%2C_Oct_2004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Karnak_Khonsu_Temple_R01.jpg/1920px-Karnak_Khonsu_Temple_R01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Sunset_in_Luxor-Egypt.jpg/1920px-Sunset_in_Luxor-Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      "/photos/trip-felucca.svg",
+      "/photos/trip-temple.svg",
+      "/photos/trip-dune-sunset.svg"
     ],
     "created_at": "2026-01-01T00:00:00Z"
   },
@@ -1506,9 +1506,9 @@ export const seedHotels: Hotel[] = [
       ]
     },
     "images": [
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Terrace_Plaza_Hotel%2C_E_6th_St_%26_Vine_St%2C_Cincinnati%2C_OH%2C_upper_view.jpg/1920px-Terrace_Plaza_Hotel%2C_E_6th_St_%26_Vine_St%2C_Cincinnati%2C_OH%2C_upper_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Sunset_in_Luxor-Egypt.jpg/1920px-Sunset_in_Luxor-Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Hotel-room-renaissance-columbus-ohio.jpg/1920px-Hotel-room-renaissance-columbus-ohio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      "/photos/hotel-terrace.svg",
+      "/photos/trip-dune-sunset.svg",
+      "/photos/vehicle-bus.svg"
     ],
     "created_at": "2026-01-01T00:00:00Z"
   }
@@ -1537,7 +1537,7 @@ export const seedVehicles: TransferVehicle[] = [
       "pl": "Komfortowa, klimatyzowana limuzyna dla 1–3 pasażerów, z miejscem na bagaż i kierowcą czekającym w hali przylotów.",
       "de": "Eine komfortable, klimatisierte Limousine für ein bis drei Personen, mit Gepäckraum und einem Fahrer, der dich in der Ankunftshalle abholt."
     },
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Bayou_Road_New_Orleans_1950s_Car_June_2021_-_02.jpg/1920px-Bayou_Road_New_Orleans_1950s_Car_June_2021_-_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    "image_url": "/photos/vehicle-car.svg"
   },
   {
     "id": "613f7377-c569-5b17-a49d-2d0ee3b89146",
@@ -1561,7 +1561,7 @@ export const seedVehicles: TransferVehicle[] = [
       "pl": "Przestronny van dla rodzin i małych grup do sześciu osób, z dodatkowym miejscem na bagaż i Wi-Fi na życzenie.",
       "de": "Ein geräumiger Van für Familien und Kleingruppen bis sechs Personen, mit extra Gepäckraum und WLAN auf Wunsch."
     },
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Kushiro_airport01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    "image_url": "/photos/vehicle-bus.svg"
   },
   {
     "id": "ddaa2102-ca0a-55cc-a296-7cbe0817cc41",
@@ -1585,7 +1585,7 @@ export const seedVehicles: TransferVehicle[] = [
       "pl": "14-osobowy minibus dla grup, nurków i dużych rodzin, z przyczepką na torby nurkowe.",
       "de": "Ein Kleinbus mit 14 Sitzen für Reisegruppen, Tauchgruppen und große Familien, mit Anhänger für Tauchtaschen."
     },
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Ganges_Motor_Tours_vehicles_off_Cowes_Place_Road.JPG/1920px-Ganges_Motor_Tours_vehicles_off_Cowes_Place_Road.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    "image_url": "/photos/vehicle-bus.svg"
   }
 ];
 
@@ -1613,7 +1613,7 @@ export const seedPosts: BlogPost[] = [
       "pl": "Marsa Alam to Hurghada sprzed dwudziestu lat: kilka resortów, rafa zaczynająca się przy brzegu i prawie nikt między Tobą a wodą.\n\nOto co polecamy gościom, w kolejności, w jakiej sami byśmy to zrobili.\n\n1. Snorkeling na rafie przyhotelowej o świcie, zanim wstanie wiatr.\n2. Łódź na Satayę i poszukiwanie delfinów.\n3. Pływanie z żółwiami w Ras Hankorab — z dwóch metrów.\n4. Dzień w Dolphin House, ale małą łodzią.\n5. Nurkować na Elphinstone, jeśli masz certyfikat: ściana opada 300 metrów.\n6. Noc na pustyni w Wadi El Gemal i spojrzenie w górę.\n7. Grillowana ryba w porcie Port Ghalib, nie w resorcie.\n8. Kopalnie szmaragdów i rzymskie ruiny Sikait z przewodnikiem.\n9. Nauczyć się freedivingu — woda ma 26°C zimą i 30°C latem.\n10. Przez jedno popołudnie nie robić nic na plaży. Należy Ci się.",
       "de": "Marsa Alam ist das, was Hurghada vor zwanzig Jahren war: eine Handvoll Resorts, ein Riff direkt am Ufer und fast niemand zwischen dir und dem Wasser.\n\nDas empfehlen wir unseren Gästen, in der Reihenfolge, in der wir es selbst tun würden.\n\n1. Schnorcheln am Hausriff bei Sonnenaufgang, bevor der Wind kommt.\n2. Mit dem Boot nach Sataya und nach Delfinen Ausschau halten.\n3. Mit Schildkröten in Ras Hankorab schwimmen — zwei Meter Abstand.\n4. Ein Tag am Dolphin House, aber mit einem kleinen Boot.\n5. Elphinstone tauchen, wenn du zertifiziert bist: Die Wand fällt 300 Meter ab.\n6. Eine Nacht in der Wüste im Wadi El Gemal und nach oben schauen.\n7. Gegrillten Fisch im Hafen von Port Ghalib essen, nicht im Resort.\n8. Die Smaragdminen und römischen Ruinen von Sikait mit einem Guide.\n9. Freediving lernen — das Wasser hat 26 °C im Winter und 30 °C im Sommer.\n10. Einen ganzen Nachmittag am Strand nichts tun. Das hast du dir verdient."
     },
-    "cover_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Green_sea_turtle_near_Marsa_Alam.JPG/1920px-Green_sea_turtle_near_Marsa_Alam.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "cover_image": "/photos/trip-snorkel.svg",
     "published_at": "2026-01-12T09:00:00Z"
   },
   {
@@ -1639,7 +1639,7 @@ export const seedPosts: BlogPost[] = [
       "pl": "Morze Czerwone jest ciepłe, spokojne i wyjątkowo przejrzyste. Latem woda ma 28–30°C, zimą 22–24°C — pianka 3 mm wystarcza przez większość roku, a w sierpniu możesz jej wcale nie chcieć.\n\nWybierz Hurghadę, jeśli chcesz wyboru: restauracje, loty z całej Europy, miejsca nurkowe w godzinę. Wybierz Marsa Alam, jeśli chcesz ciszy i lepszych koralowców. Zrób jedno i drugie w dziesięć dni — to trzy godziny dobrej drogi.\n\nZabierz krem przyjazny rafom, koszulkę UV, własną maskę, jeśli jesteś wybredny, i gotówkę na opłaty parku morskiego. Resztę kupisz na miejscu.",
       "de": "Das Rote Meer ist warm, ruhig und ungewöhnlich klar. Im Sommer hat das Wasser 28–30 °C, im Winter 22–24 °C — ein 3-mm-Shorty reicht fast das ganze Jahr, im August willst du vielleicht gar keinen.\n\nNimm Hurghada, wenn du Auswahl willst: Restaurants, Flüge von überall, Tauchplätze in einer Stunde. Nimm Marsa Alam, wenn du Ruhe und bessere Korallen willst. Mit zehn Tagen geht beides — drei Stunden auf guter Straße.\n\nEinpacken: riffschonende Sonnencreme, ein Rashguard, deine eigene Maske, wenn du wählerisch bist, und Bargeld für die Marinepark-Gebühren. Alles andere kaufst du dort."
     },
-    "cover_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Coral_%28Galaxea_fascicularis%29%2C_mar_Rojo%2C_Egipto%2C_2023-04-18%2C_DD_128.jpg/1920px-Coral_%28Galaxea_fascicularis%29%2C_mar_Rojo%2C_Egipto%2C_2023-04-18%2C_DD_128.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "cover_image": "/photos/trip-reef.svg",
     "published_at": "2026-02-03T09:00:00Z"
   },
   {
@@ -1665,7 +1665,7 @@ export const seedPosts: BlogPost[] = [
       "pl": "Każdy faraon coś do Karnaku dodał. Dlatego wygląda jak miasto, nie świątynia: sala hipostylowa o 134 kolumnach, święte jezioro, sześć pylonów i obeliski pokryte niegdyś elektrum.\n\nIdź na otwarcie. Najpierw sala hipostylowa, póki jest pusta, potem wracaj ku pierwszemu pylonowi, gdy przyjeżdżają autokary. Usiądź na dziesięć minut w cieniu jeziora. Po południu przejedź na zachodni brzeg: Dolina Królów jest chłodniejsza i cichsza po 15:00.",
       "de": "Jeder Pharao hat Karnak erweitert. Deshalb wirkt es wie eine Stadt, nicht wie ein Tempel: eine Hypostylenhalle mit 134 Säulen, ein heiliger See, sechs Pylone und Obelisken, die einst mit Elektrum bedeckt waren.\n\nGeh zur Öffnung. Zuerst in die Hypostylenhalle, solange sie leer ist, dann zurück zum ersten Pylon, wenn die Busse kommen. Setz dich zehn Minuten in den Schatten am See. Nachmittags ans Westufer: Das Tal der Könige ist nach 15 Uhr kühler und ruhiger."
     },
-    "cover_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Sunset_in_Luxor-Egypt.jpg/1920px-Sunset_in_Luxor-Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "cover_image": "/photos/trip-dune-sunset.svg",
     "published_at": "2026-02-21T09:00:00Z"
   },
   {
@@ -1691,7 +1691,7 @@ export const seedPosts: BlogPost[] = [
       "pl": "Północne wybrzeże to kraina all-inclusive: cztery baseny, prywatna plaża, kluby dzieci i dwadzieścia minut od lotniska. Nie będziesz często wychodzić z resortu i nie będziesz musiał.\n\nCentrum jest tańsze, głośniejsze i bliższe prawdziwego życia — marina, targ rybny, kawiarnie z transmisjami meczów. Sahl Hasheesh leży pośrodku: ciszej niż w centrum, mniej niż w resortach na północy, z długim deptakiem na wieczorne spacery. Jeśli nurkujesz codziennie, zamieszkaj przy marinie i odpuść plażę resortu.",
       "de": "Die Nordküste ist das Revier der großen All-inclusives: vier Pools, Privatstrand, Kinderclubs und zwanzig Minuten vom Flughafen. Du wirst das Resort selten verlassen — und es nicht müssen.\n\nDas Zentrum ist günstiger, lauter und näher am echten Leben: Marina, Fischmarkt, Cafés mit Fußball. Sahl Hasheesh liegt dazwischen: ruhiger als das Zentrum, kleiner als die Resorts im Norden, mit langer Promenade für Abendspaziergänge. Wenn du täglich tauchst, wohn am besten an der Marina und lass den Resortstrand aus."
     },
-    "cover_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Hurghada_International_Airport_01.JPG/1920px-Hurghada_International_Airport_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "cover_image": "/photos/vehicle-bus.svg",
     "published_at": "2026-03-08T09:00:00Z"
   },
   {
@@ -1717,7 +1717,7 @@ export const seedPosts: BlogPost[] = [
       "pl": "Dla Morza Czerwonego najlepszy czas to październik–listopad oraz marzec–maj: 26–28°C powietrza, 24–26°C wody i mało wiatru. Lipiec i sierpień są gorące, ale znośne w wodzie; grudzień i styczeń są dość chłodne na kurtkę wieczorem.\n\nDo Luksoru i nad Nil jedź między październikiem a kwietniem. Od czerwca do września zachodni brzeg ma 42°C w południe, a stanowiska pustoszeją nie bez powodu. Jeśli musisz latem: start o 6:00, koniec o 11:00, drzemka po południu jak u miejscowych.",
       "de": "Für das Rote Meer ist Oktober–November und März–Mai ideal: 26–28 °C Luft, 24–26 °C Wasser, kaum Wind. Juli und August sind heiß, aber im Wasser gut auszuhalten; Dezember und Januar sind abends kühl genug für eine Jacke.\n\nFür Luxor und den Nil komm zwischen Oktober und April. Von Juni bis September hat das Westufer mittags 42 °C, und die Stätten leeren sich aus gutem Grund. Wenn es Sommer sein muss: Start um 6 Uhr, Schluss um 11, nachmittags schlafen wie die Einheimischen."
     },
-    "cover_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Sunset_in_Luxor-Egypt.jpg/1920px-Sunset_in_Luxor-Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "cover_image": "/photos/trip-dune-sunset.svg",
     "published_at": "2026-03-27T09:00:00Z"
   }
 ];
