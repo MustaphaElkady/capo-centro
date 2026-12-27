@@ -3,7 +3,7 @@ import { L } from './t-l.mjs';
 export const tripsC = [
   {
     slug: 'hurghada-island-1', destination: 'hurghada', category: 'water-sports', price: 199, duration_days: 2, is_bestseller: false,
-    images: ['trip-island', 'hero-hurghada', 'blog-hurghada'],
+    images: ['trip-photo-beach-1', 'trip-photo-beach-2', 'trip-photo-loungers', 'trip-photo-shade', 'trip-photo-sandbar'],
     title: L('Hurghada Island Hopping', 'Island hopping a Hurghada', 'Wyspy Hurghady', 'Inselhopping in Hurghada'),
     overview: L('Two days on the Giftun islands: white sand, shallow snorkel bays and a seafood lunch on the boat. The easiest Red Sea trip for families.', 'Due giorni alle isole Giftun: sabbia bianca, baie basse per lo snorkeling e pranzo di pesce in barca. Il viaggio più facile per famiglie.', 'Dwa dni na wyspach Giftun: biały piasek, płytkie zatoki do snorkelingu i rybny lunch na łodzi. Najłatwiejsza wycieczka dla rodzin.', 'Zwei Tage auf den Giftun-Inseln: weißer Sand, flache Schnorchelbuchten und ein Fischmittagessen auf dem Boot. Die einfachste Reise für Familien.'),
     included: L(['2 boat days with snorkel stops', 'Seafood lunch and soft drinks on board', 'Hotel pick-up in Hurghada', 'Life jackets for children and adults'], ['2 giorni in barca con soste snorkeling', 'Pranzo di pesce e bibite a bordo', 'Pick-up in hotel a Hurghada', 'Giubbotti salvagente per adulti e bambini'], ['2 dni łodzią z przystankami snorkelowymi', 'Rybny lunch i napoje na pokładzie', 'Odbiór z hotelu w Hurghadzie', 'Kamizelki dla dzieci i dorosłych'], ['2 Bootstage mit Schnorchelstopps', 'Fischmittagessen und Getränke an Bord', 'Hotelabholung in Hurghada', 'Schwimmwesten für Kinder und Erwachsene']),
@@ -17,7 +17,7 @@ export const tripsC = [
   },
   {
     slug: 'luxor-valley-1', destination: 'luxor', category: 'history', price: 249, duration_days: 2, is_bestseller: false,
-    images: ['trip-valley-kings', 'blog-luxor', 'dest-luxor'],
+    images: ['trip-photo-corridor', 'trip-photo-corridor-empty', 'trip-photo-colonnade'],
     title: L('Valley of the Kings Exploration', 'Esplorazione della Valle dei Re', 'Wyprawa do Doliny Królów', 'Expedition ins Tal der Könige'),
     overview: L('Two days on the west bank with an Egyptologist: three royal tombs of your choice, Deir el-Medina and the workers’ village, plus the Valley at first light.', 'Due giorni sulla riva ovest con un egittologo: tre tombe reali a scelta, Deir el-Medina e il villaggio degli operai, più la Valle all’alba.', 'Dwa dni na zachodnim brzegu z egiptologiem: trzy grobowce królewskie do wyboru, Deir el-Medina i wioska rzemieślników, plus Dolina o świcie.', 'Zwei Tage am Westufer mit einem Ägyptologen: drei Königgräber deiner Wahl, Deir el-Medina und das Arbeiterviertel sowie das Tal im ersten Licht.'),
     included: L(['1 night in a west-bank boutique hotel', 'Egyptologist guide for two days', 'Valley of the Kings ticket (3 tombs)', 'Private transport and airport transfers'], ['1 notte in un boutique hotel sulla riva ovest', 'Guida egittologa per due giorni', 'Biglietto Valle dei Re (3 tombe)', 'Trasporto privato e transfer aeroportuali'], ['1 noc w butikowym hotelu na zachodnim brzegu', 'Przewodnik egiptolog na dwa dni', 'Bilet do Doliny Królów (3 grobowce)', 'Prywatny transport i transfery lotniskowe'], ['1 Nacht in einem Boutique-Hotel am Westufer', 'Ägyptologe als Guide für zwei Tage', 'Ticket für das Tal der Könige (3 Gräber)', 'Privater Transport und Flughafentransfers']),

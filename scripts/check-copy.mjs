@@ -29,6 +29,10 @@ const BANNED = [
   'covered daily, 24 hours',
   'price you see is the price you pay',
   'drivers track your flight',
+  'thousands of travellers',
+  'thousands of guests',
+  'chosen by thousands',
+  'most popular tours',
 ];
 
 // Keys whose whole purpose is the settings-driven 24/7 label. They are allowed to

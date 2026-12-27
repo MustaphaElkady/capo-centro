@@ -141,7 +141,7 @@ export const seedDestinations: Destination[] = [
         "currency": "Ägyptisches Pfund (EGP)"
       }
     },
-    "image_url": "/photos/trip-marina.svg",
+    "image_url": "/photos/trip-beach.svg",
     "created_at": "2026-01-01T00:00:00Z"
   },
   {
@@ -211,7 +211,7 @@ export const seedDestinations: Destination[] = [
         "currency": "Ägyptisches Pfund (EGP)"
       }
     },
-    "image_url": "/photos/trip-temple.svg",
+    "image_url": "/photos/trip-felucca.svg",
     "created_at": "2026-01-01T00:00:00Z"
   }
 ];
@@ -362,9 +362,10 @@ export const seedTrips: Trip[] = [
       "de": "Täglich, mindestens 2 Gäste. Abholung zwischen 8:00 und 9:00 von jedem Hotel in Marsa Alam."
     },
     "images": [
-      "/photos/trip-snorkel.svg",
-      "/photos/trip-reef.svg",
-      "/photos/trip-snorkel.svg"
+      "/photos/trips/turtle-swimmer-01.webp",
+      "/photos/trips/turtle-jellyfish-03.webp",
+      "/photos/trips/snorkeler-surface-02.webp",
+      "/photos/trips/beach-huts-heart-10.webp"
     ],
     "created_at": "2026-01-01T00:00:00Z"
   },
@@ -533,9 +534,8 @@ export const seedTrips: Trip[] = [
       "de": "Abfahrt jeden Montag und Donnerstag. Nur zertifizierte Taucher (Open Water oder gleichwertig), mindestens 10 geloggte Tauchgänge."
     },
     "images": [
-      "/photos/trip-reef.svg",
-      "/photos/trip-reef.svg",
-      "/photos/trip-marina.svg"
+      "/photos/trips/turtle-swimmer-01.webp",
+      "/photos/trips/turtle-jellyfish-03.webp"
     ],
     "created_at": "2026-01-01T00:00:00Z"
   },
@@ -724,9 +724,12 @@ export const seedTrips: Trip[] = [
       "de": "Abfahrt jeden Samstag und Dienstag, maximal 12 Gäste. Upgrade ins Winter Palace auf Anfrage."
     },
     "images": [
-      "/photos/trip-temple.svg",
-      "/photos/trip-dune-sunset.svg",
-      "/photos/trip-temple.svg"
+      "/photos/trips/luxor-colonnade-17.webp",
+      "/photos/trips/luxor-columns-18.webp",
+      "/photos/trips/painted-corridor-empty-20.webp",
+      "/photos/trips/painted-corridor-19.webp",
+      "/photos/trips/bazaar-spices-21.webp",
+      "/photos/trips/balloons-air-22.webp"
     ],
     "created_at": "2026-01-01T00:00:00Z"
   },
@@ -895,9 +898,8 @@ export const seedTrips: Trip[] = [
       "de": "Abfahrt jeden Sonntag. Advanced Open Water oder gleichwertig und 20 geloggte Tauchgänge erforderlich."
     },
     "images": [
-      "/photos/trip-reef.svg",
-      "/photos/trip-reef.svg",
-      "/photos/trip-snorkel.svg"
+      "/photos/trips/cove-lagoon-04.webp",
+      "/photos/trips/sandbar-lagoon-05.webp"
     ],
     "created_at": "2026-01-01T00:00:00Z"
   },
@@ -1026,9 +1028,11 @@ export const seedTrips: Trip[] = [
       "de": "Täglich ab Hurghada Marina, Abfahrt 8:30. Kinder unter 6 Jahren frei."
     },
     "images": [
-      "/photos/trip-beach.svg",
-      "/photos/trip-beach.svg",
-      "/photos/vehicle-bus.svg"
+      "/photos/trips/beach-umbrellas-06.webp",
+      "/photos/trips/beach-umbrellas-07.webp",
+      "/photos/trips/beach-loungers-08.webp",
+      "/photos/trips/beach-shade-09.webp",
+      "/photos/trips/sandbar-lagoon-05.webp"
     ],
     "created_at": "2026-01-01T00:00:00Z"
   },
@@ -1157,9 +1161,9 @@ export const seedTrips: Trip[] = [
       "de": "Täglich, maximal 8 Gäste. Start um 6:30, um vor der Hitze im Tal zu sein."
     },
     "images": [
-      "/photos/trip-mountains.svg",
-      "/photos/trip-dune-sunset.svg",
-      "/photos/trip-temple.svg"
+      "/photos/trips/painted-corridor-19.webp",
+      "/photos/trips/painted-corridor-empty-20.webp",
+      "/photos/trips/luxor-colonnade-17.webp"
     ],
     "created_at": "2026-01-01T00:00:00Z"
   }
@@ -1225,7 +1229,7 @@ export const seedHotels: Hotel[] = [
     "images": [
       "/photos/hotel-pool.svg",
       "/photos/trip-snorkel.svg",
-      "/photos/trip-beach.svg"
+      "/photos/hotel-room.svg"
     ],
     "created_at": "2026-01-01T00:00:00Z"
   },
@@ -1278,7 +1282,7 @@ export const seedHotels: Hotel[] = [
       ]
     },
     "images": [
-      "/photos/trip-beach.svg",
+      "/photos/hotel-room.svg",
       "/photos/trip-reef.svg",
       "/photos/hotel-pool.svg"
     ],
@@ -1346,7 +1350,7 @@ export const seedHotels: Hotel[] = [
     },
     "images": [
       "/photos/hotel-lobby.svg",
-      "/photos/trip-beach.svg",
+      "/photos/trip-marina.svg",
       "/photos/hotel-pool.svg"
     ],
     "created_at": "2026-01-01T00:00:00Z"
@@ -1400,8 +1404,8 @@ export const seedHotels: Hotel[] = [
       ]
     },
     "images": [
-      "/photos/vehicle-bus.svg",
-      "/photos/vehicle-bus.svg",
+      "/photos/hotel-room.svg",
+      "/photos/trip-marina.svg",
       "/photos/hotel-lobby.svg"
     ],
     "created_at": "2026-01-01T00:00:00Z"
@@ -1459,9 +1463,9 @@ export const seedHotels: Hotel[] = [
       ]
     },
     "images": [
+      "/photos/hotel-terrace.svg",
       "/photos/trip-felucca.svg",
-      "/photos/trip-temple.svg",
-      "/photos/trip-dune-sunset.svg"
+      "/photos/trip-felucca.svg"
     ],
     "created_at": "2026-01-01T00:00:00Z"
   },
@@ -1506,9 +1510,9 @@ export const seedHotels: Hotel[] = [
       ]
     },
     "images": [
-      "/photos/hotel-terrace.svg",
-      "/photos/trip-dune-sunset.svg",
-      "/photos/vehicle-bus.svg"
+      "/photos/hotel-breakfast.svg",
+      "/photos/trip-temple.svg",
+      "/photos/hotel-room.svg"
     ],
     "created_at": "2026-01-01T00:00:00Z"
   }
@@ -1561,7 +1565,7 @@ export const seedVehicles: TransferVehicle[] = [
       "pl": "Przestronny van dla rodzin i małych grup do sześciu osób, z dodatkowym miejscem na bagaż i Wi-Fi na życzenie.",
       "de": "Ein geräumiger Van für Familien und Kleingruppen bis sechs Personen, mit extra Gepäckraum und WLAN auf Wunsch."
     },
-    "image_url": "/photos/vehicle-bus.svg"
+    "image_url": "/photos/vehicle-van.svg"
   },
   {
     "id": "ddaa2102-ca0a-55cc-a296-7cbe0817cc41",
@@ -1665,7 +1669,7 @@ export const seedPosts: BlogPost[] = [
       "pl": "Każdy faraon coś do Karnaku dodał. Dlatego wygląda jak miasto, nie świątynia: sala hipostylowa o 134 kolumnach, święte jezioro, sześć pylonów i obeliski pokryte niegdyś elektrum.\n\nIdź na otwarcie. Najpierw sala hipostylowa, póki jest pusta, potem wracaj ku pierwszemu pylonowi, gdy przyjeżdżają autokary. Usiądź na dziesięć minut w cieniu jeziora. Po południu przejedź na zachodni brzeg: Dolina Królów jest chłodniejsza i cichsza po 15:00.",
       "de": "Jeder Pharao hat Karnak erweitert. Deshalb wirkt es wie eine Stadt, nicht wie ein Tempel: eine Hypostylenhalle mit 134 Säulen, ein heiliger See, sechs Pylone und Obelisken, die einst mit Elektrum bedeckt waren.\n\nGeh zur Öffnung. Zuerst in die Hypostylenhalle, solange sie leer ist, dann zurück zum ersten Pylon, wenn die Busse kommen. Setz dich zehn Minuten in den Schatten am See. Nachmittags ans Westufer: Das Tal der Könige ist nach 15 Uhr kühler und ruhiger."
     },
-    "cover_image": "/photos/trip-dune-sunset.svg",
+    "cover_image": "/photos/trip-temple.svg",
     "published_at": "2026-02-21T09:00:00Z"
   },
   {
@@ -1691,7 +1695,7 @@ export const seedPosts: BlogPost[] = [
       "pl": "Północne wybrzeże to kraina all-inclusive: cztery baseny, prywatna plaża, kluby dzieci i dwadzieścia minut od lotniska. Nie będziesz często wychodzić z resortu i nie będziesz musiał.\n\nCentrum jest tańsze, głośniejsze i bliższe prawdziwego życia — marina, targ rybny, kawiarnie z transmisjami meczów. Sahl Hasheesh leży pośrodku: ciszej niż w centrum, mniej niż w resortach na północy, z długim deptakiem na wieczorne spacery. Jeśli nurkujesz codziennie, zamieszkaj przy marinie i odpuść plażę resortu.",
       "de": "Die Nordküste ist das Revier der großen All-inclusives: vier Pools, Privatstrand, Kinderclubs und zwanzig Minuten vom Flughafen. Du wirst das Resort selten verlassen — und es nicht müssen.\n\nDas Zentrum ist günstiger, lauter und näher am echten Leben: Marina, Fischmarkt, Cafés mit Fußball. Sahl Hasheesh liegt dazwischen: ruhiger als das Zentrum, kleiner als die Resorts im Norden, mit langer Promenade für Abendspaziergänge. Wenn du täglich tauchst, wohn am besten an der Marina und lass den Resortstrand aus."
     },
-    "cover_image": "/photos/vehicle-bus.svg",
+    "cover_image": "/photos/trip-marina.svg",
     "published_at": "2026-03-08T09:00:00Z"
   },
   {
@@ -1717,7 +1721,7 @@ export const seedPosts: BlogPost[] = [
       "pl": "Dla Morza Czerwonego najlepszy czas to październik–listopad oraz marzec–maj: 26–28°C powietrza, 24–26°C wody i mało wiatru. Lipiec i sierpień są gorące, ale znośne w wodzie; grudzień i styczeń są dość chłodne na kurtkę wieczorem.\n\nDo Luksoru i nad Nil jedź między październikiem a kwietniem. Od czerwca do września zachodni brzeg ma 42°C w południe, a stanowiska pustoszeją nie bez powodu. Jeśli musisz latem: start o 6:00, koniec o 11:00, drzemka po południu jak u miejscowych.",
       "de": "Für das Rote Meer ist Oktober–November und März–Mai ideal: 26–28 °C Luft, 24–26 °C Wasser, kaum Wind. Juli und August sind heiß, aber im Wasser gut auszuhalten; Dezember und Januar sind abends kühl genug für eine Jacke.\n\nFür Luxor und den Nil komm zwischen Oktober und April. Von Juni bis September hat das Westufer mittags 42 °C, und die Stätten leeren sich aus gutem Grund. Wenn es Sommer sein muss: Start um 6 Uhr, Schluss um 11, nachmittags schlafen wie die Einheimischen."
     },
-    "cover_image": "/photos/trip-dune-sunset.svg",
+    "cover_image": "/photos/trip-felucca.svg",
     "published_at": "2026-03-27T09:00:00Z"
   }
 ];

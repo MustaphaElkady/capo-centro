@@ -26,7 +26,7 @@ export const home = {
   },
   bestSellers: {
     title: t("Best-Selling Trips", "I tour più venduti", "Najpopularniejsze wycieczki", "Beliebteste Touren"),
-    subtitle: t("Our most popular tours, chosen by thousands of travellers.", "I nostri tour più amati, scelti da migliaia di viaggiatori.", "Nasze najpopularniejsze wycieczki, wybierane przez tysiące podróżnych.", "Unsere beliebtesten Touren — von Tausenden Reisenden gewählt."),
+    subtitle: t("Three trips, with the price, the duration and everything included.", "Tre tour, con il prezzo, la durata e tutto ciò che è incluso.", "Trzy wycieczki: cena, czas trwania i wszystko, co w cenie.", "Drei Touren mit Preis, Dauer und allem, was inklusive ist."),
   },
   destinationsSection: {
     title: t("Browse by Destination", "Scegli per destinazione", "Przeglądaj według kierunku", "Nach Reiseziel stöbern"),

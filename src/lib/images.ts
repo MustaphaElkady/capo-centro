@@ -11,6 +11,24 @@
 // back into the site.
 
 export const images = {
+  /* The owner's own photographs, bundled with the site. Swap a value here (or in
+     the trip's images field) to move the gallery to Supabase Storage later. */
+  'trip-photo-turtle-swimmer': '/photos/trips/turtle-swimmer-01.webp',
+  'trip-photo-turtle-jellyfish': '/photos/trips/turtle-jellyfish-03.webp',
+  'trip-photo-snorkeler': '/photos/trips/snorkeler-surface-02.webp',
+  'trip-photo-beach-huts': '/photos/trips/beach-huts-heart-10.webp',
+  'trip-photo-cove': '/photos/trips/cove-lagoon-04.webp',
+  'trip-photo-sandbar': '/photos/trips/sandbar-lagoon-05.webp',
+  'trip-photo-beach-1': '/photos/trips/beach-umbrellas-06.webp',
+  'trip-photo-beach-2': '/photos/trips/beach-umbrellas-07.webp',
+  'trip-photo-loungers': '/photos/trips/beach-loungers-08.webp',
+  'trip-photo-shade': '/photos/trips/beach-shade-09.webp',
+  'trip-photo-colonnade': '/photos/trips/luxor-colonnade-17.webp',
+  'trip-photo-columns': '/photos/trips/luxor-columns-18.webp',
+  'trip-photo-corridor': '/photos/trips/painted-corridor-19.webp',
+  'trip-photo-corridor-empty': '/photos/trips/painted-corridor-empty-20.webp',
+  'trip-photo-bazaar': '/photos/trips/bazaar-spices-21.webp',
+  'trip-photo-balloons': '/photos/trips/balloons-air-22.webp',
   'hero-marsa-alam': '/photos/trip-reef.svg',
   'hero-hurghada': '/photos/trip-marina.svg',
   'hero-luxor': '/photos/trip-temple.svg',
