@@ -1,6 +1,8 @@
 import { getTranslations } from 'next-intl/server';
 import { MapPin, Plane, ShieldCheck } from 'lucide-react';
 import { GuideMedia } from '@/components/trips/guide-media';
+import { text } from '@/lib/utils';
+import type { Locale } from '@/i18n/routing';
 import type { Guide, Trip } from '@/lib/types';
 
 const clean = (value?: string | null) => value?.trim() ?? '';
@@ -14,7 +16,7 @@ const clean = (value?: string | null) => value?.trim() ?? '';
  * filled and returns nothing at all when none of them are, so an untouched trip
  * page is exactly the page it was before.
  */
-export async function TripTrust({ trip, guide }: { trip: Trip; guide?: Guide | null }) {
+export async function TripTrust({ trip, guide, locale }: { trip: Trip; guide?: Guide | null; locale: Locale }) {
   const t = await getTranslations('trips');
 
   // The guides table is the single source for who meets the guest. When a guide is
@@ -31,6 +33,10 @@ export async function TripTrust({ trip, guide }: { trip: Trip; guide?: Guide | n
     ? (linkedGuide?.languages?.length ? linkedGuide.languages.join(', ') : '')
     : clean(trip.guide_languages);
   const guideNote = clean(trip.guide_note);
+  // Generated stand-in portraits say so in the alt text, in the reader's language.
+  const guideAlt = guideLinked
+    ? text(linkedGuide?.photo_alt_i18n ?? null, locale) || guideName || t('trust.guidePhotoAlt')
+    : guideName || t('trust.guidePhotoAlt');
 
   const meetingName = clean(trip.meeting_point_name);
   const meetingPhoto = clean(trip.meeting_point_photo_url);
@@ -61,7 +67,7 @@ export async function TripTrust({ trip, guide }: { trip: Trip; guide?: Guide | n
                   <GuideMedia
                     videoUrl={guideVideo}
                     photoUrl={guidePhoto}
-                    alt={guideName || t('trust.guidePhotoAlt')}
+                    alt={guideAlt}
                     playLabel={t('trust.playVideo')}
                   />
                 </div>

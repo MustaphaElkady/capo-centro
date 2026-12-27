@@ -1231,10 +1231,37 @@ export const seedHotels: Hotel[] = [
       ]
     },
     "images": [
-      "/photos/hotel-pool.svg",
-      "/photos/trip-snorkel.svg",
-      "/photos/hotel-room.svg"
+      "/photos/hotels/marsa-resort-1-exterior.webp",
+      "/photos/hotels/marsa-resort-1-room.webp",
+      "/photos/hotels/marsa-resort-1-pool.webp"
     ],
+    "images_alt": [
+      "Illustrative image, not a photograph of the property: low-rise beachfront resort with palms and sunbeds above a turquoise reef",
+      "Illustrative image, not a photograph of the property: bright room with a wooden bed and a window onto the sea",
+      "Illustrative image, not a photograph of the property: beachfront pool terrace with loungers and the reef beyond"
+    ],
+    "images_alt_i18n": {
+      "en": [
+        "Illustrative image, not a photograph of the property: low-rise beachfront resort with palms and sunbeds above a turquoise reef",
+        "Illustrative image, not a photograph of the property: bright room with a wooden bed and a window onto the sea",
+        "Illustrative image, not a photograph of the property: beachfront pool terrace with loungers and the reef beyond"
+      ],
+      "it": [
+        "Immagine illustrativa, non una fotografia della struttura: resort basso sulla spiaggia con palme e lettini sopra la barriera turchese",
+        "Immagine illustrativa, non una fotografia della struttura: camera luminosa con letto in legno e finestra sul mare",
+        "Immagine illustrativa, non una fotografia della struttura: terrazza con piscina fronte mare, lettini e la barriera oltre"
+      ],
+      "pl": [
+        "Obraz ilustracyjny, nie zdjęcie obiektu: niski resort nad plażą z palmami i leżakami nad turkusową rafą",
+        "Obraz ilustracyjny, nie zdjęcie obiektu: jasny pokój z drewnianym łóżkiem i oknem na morze",
+        "Obraz ilustracyjny, nie zdjęcie obiektu: taras z basenem przy plaży, leżaki i rafa w tle"
+      ],
+      "de": [
+        "Illustratives Bild, kein Foto der Unterkunft: niedrige Strandresort-Anlage mit Palmen und Liegen über einem türkisfarbenen Riff",
+        "Illustratives Bild, kein Foto der Unterkunft: helles Zimmer mit Holzbett und Blick aufs Meer",
+        "Illustratives Bild, kein Foto der Unterkunft: Poolterrasse am Strand mit Liegen und dem Riff dahinter"
+      ]
+    },
     "created_at": "2026-01-01T00:00:00Z"
   },
   {
@@ -1286,10 +1313,37 @@ export const seedHotels: Hotel[] = [
       ]
     },
     "images": [
-      "/photos/hotel-room.svg",
-      "/photos/trip-reef.svg",
-      "/photos/hotel-pool.svg"
+      "/photos/hotels/marsa-diving-hotel-exterior.webp",
+      "/photos/hotels/marsa-diving-hotel-room.webp",
+      "/photos/hotels/marsa-diving-hotel-courtyard.webp"
     ],
+    "images_alt": [
+      "Illustrative image, not a photograph of the property: whitewashed dive hotel with a courtyard and desert hills behind",
+      "Illustrative image, not a photograph of the property: simple twin room with dive bags by the door",
+      "Illustrative image, not a photograph of the property: dive centre courtyard with rinse tanks and hanging wetsuits"
+    ],
+    "images_alt_i18n": {
+      "en": [
+        "Illustrative image, not a photograph of the property: whitewashed dive hotel with a courtyard and desert hills behind",
+        "Illustrative image, not a photograph of the property: simple twin room with dive bags by the door",
+        "Illustrative image, not a photograph of the property: dive centre courtyard with rinse tanks and hanging wetsuits"
+      ],
+      "it": [
+        "Immagine illustrativa, non una fotografia della struttura: hotel per subacquei imbiancato con cortile e colline desertiche dietro",
+        "Immagine illustrativa, non una fotografia della struttura: camera doppia semplice con borse da sub davanti alla porta",
+        "Immagine illustrativa, non una fotografia della struttura: cortile del centro immersioni con vasche di risciacquo e mute appese"
+      ],
+      "pl": [
+        "Obraz ilustracyjny, nie zdjęcie obiektu: bielony hotel nurkowy z dziedzińcem i pustynnymi wzgórzami w tle",
+        "Obraz ilustracyjny, nie zdjęcie obiektu: prosty pokój dwuosobowy z torbami nurkowymi przy drzwiach",
+        "Obraz ilustracyjny, nie zdjęcie obiektu: dziedziniec centrum nurkowego ze zbiornikami do płukania i piankami"
+      ],
+      "de": [
+        "Illustratives Bild, kein Foto der Unterkunft: weiß getünchtes Tauchhotel mit Innenhof und Wüstenhügeln dahinter",
+        "Illustratives Bild, kein Foto der Unterkunft: einfaches Zweibettzimmer mit Tauchtaschen an der Tür",
+        "Illustratives Bild, kein Foto der Unterkunft: Innenhof des Tauchzentrums mit Spülbecken und hängenden Neoprenanzügen"
+      ]
+    },
     "created_at": "2026-01-01T00:00:00Z"
   },
   {
@@ -1353,10 +1407,37 @@ export const seedHotels: Hotel[] = [
       ]
     },
     "images": [
-      "/photos/hotel-lobby.svg",
-      "/photos/trip-marina.svg",
-      "/photos/hotel-pool.svg"
+      "/photos/hotels/hurghada-grand-palace-exterior.webp",
+      "/photos/hotels/hurghada-grand-palace-room.webp",
+      "/photos/hotels/hurghada-grand-palace-pool.webp"
     ],
+    "images_alt": [
+      "Illustrative image, not a photograph of the property: large resort facade with arcades, palms and a garden path",
+      "Illustrative image, not a photograph of the property: spacious room with a balcony open to pools and palms",
+      "Illustrative image, not a photograph of the property: one of the resort pools with parasols and a pool bar"
+    ],
+    "images_alt_i18n": {
+      "en": [
+        "Illustrative image, not a photograph of the property: large resort facade with arcades, palms and a garden path",
+        "Illustrative image, not a photograph of the property: spacious room with a balcony open to pools and palms",
+        "Illustrative image, not a photograph of the property: one of the resort pools with parasols and a pool bar"
+      ],
+      "it": [
+        "Immagine illustrativa, non una fotografia della struttura: grande facciata del resort con archi, palme e vialetto nel giardino",
+        "Immagine illustrativa, non una fotografia della struttura: camera spaziosa con balcone aperto su piscine e palme",
+        "Immagine illustrativa, non una fotografia della struttura: una delle piscine del resort con ombrelloni e pool bar"
+      ],
+      "pl": [
+        "Obraz ilustracyjny, nie zdjęcie obiektu: duża fasada resortu z arkadami, palmami i ogrodową alejką",
+        "Obraz ilustracyjny, nie zdjęcie obiektu: przestronny pokój z balkonem otwartym na baseny i palmy",
+        "Obraz ilustracyjny, nie zdjęcie obiektu: jeden z basenów resortu z parasolami i barem"
+      ],
+      "de": [
+        "Illustratives Bild, kein Foto der Unterkunft: große Resortfassade mit Arkaden, Palmen und Gartenweg",
+        "Illustratives Bild, kein Foto der Unterkunft: geräumiges Zimmer mit Balkon zu Pools und Palmen",
+        "Illustratives Bild, kein Foto der Unterkunft: einer der Resortpools mit Sonnenschirmen und Poolbar"
+      ]
+    },
     "created_at": "2026-01-01T00:00:00Z"
   },
   {
@@ -1408,10 +1489,37 @@ export const seedHotels: Hotel[] = [
       ]
     },
     "images": [
-      "/photos/hotel-room.svg",
-      "/photos/trip-marina.svg",
-      "/photos/hotel-lobby.svg"
+      "/photos/hotels/hurghada-city-center-exterior.webp",
+      "/photos/hotels/hurghada-city-center-room.webp",
+      "/photos/hotels/hurghada-city-center-rooftop.webp"
     ],
+    "images_alt": [
+      "Illustrative image, not a photograph of the property: city hotel entrance on a quiet street near the marina",
+      "Illustrative image, not a photograph of the property: compact modern room with a desk and marina rooftops",
+      "Illustrative image, not a photograph of the property: small rooftop pool with loungers above the town"
+    ],
+    "images_alt_i18n": {
+      "en": [
+        "Illustrative image, not a photograph of the property: city hotel entrance on a quiet street near the marina",
+        "Illustrative image, not a photograph of the property: compact modern room with a desk and marina rooftops",
+        "Illustrative image, not a photograph of the property: small rooftop pool with loungers above the town"
+      ],
+      "it": [
+        "Immagine illustrativa, non una fotografia della struttura: ingresso di un hotel cittadino in una via tranquilla vicino al marina",
+        "Immagine illustrativa, non una fotografia della struttura: camera moderna compatta con scrivania e tetti del marina",
+        "Immagine illustrativa, non una fotografia della struttura: piccola piscina sul tetto con lettini sopra la città"
+      ],
+      "pl": [
+        "Obraz ilustracyjny, nie zdjęcie obiektu: wejście do hotelu miejskiego przy spokojnej ulicy blisko mariny",
+        "Obraz ilustracyjny, nie zdjęcie obiektu: kompaktowy nowoczesny pokój z biurkiem i dachami mariny",
+        "Obraz ilustracyjny, nie zdjęcie obiektu: mały basen na dachu z leżakami nad miastem"
+      ],
+      "de": [
+        "Illustratives Bild, kein Foto der Unterkunft: Eingang eines Stadthotels in einer ruhigen Straße nahe dem Yachthafen",
+        "Illustratives Bild, kein Foto der Unterkunft: kompaktes modernes Zimmer mit Schreibtisch und Dächern des Yachthafens",
+        "Illustratives Bild, kein Foto der Unterkunft: kleiner Dachpool mit Liegen über der Stadt"
+      ]
+    },
     "created_at": "2026-01-01T00:00:00Z"
   },
   {
@@ -1467,10 +1575,37 @@ export const seedHotels: Hotel[] = [
       ]
     },
     "images": [
-      "/photos/hotel-terrace.svg",
-      "/photos/trip-felucca.svg",
-      "/photos/trip-felucca.svg"
+      "/photos/hotels/luxor-temple-view-exterior.webp",
+      "/photos/hotels/luxor-temple-view-room.webp",
+      "/photos/hotels/luxor-temple-view-garden.webp"
     ],
+    "images_alt": [
+      "Illustrative image, not a photograph of the property: small hotel with a garden and a felucca on the Nile behind",
+      "Illustrative image, not a photograph of the property: room window looking onto temple columns across the river",
+      "Illustrative image, not a photograph of the property: garden breakfast terrace with set tables under trees"
+    ],
+    "images_alt_i18n": {
+      "en": [
+        "Illustrative image, not a photograph of the property: small hotel with a garden and a felucca on the Nile behind",
+        "Illustrative image, not a photograph of the property: room window looking onto temple columns across the river",
+        "Illustrative image, not a photograph of the property: garden breakfast terrace with set tables under trees"
+      ],
+      "it": [
+        "Immagine illustrativa, non una fotografia della struttura: piccolo hotel con giardino e una feluca sul Nilo dietro",
+        "Immagine illustrativa, non una fotografia della struttura: finestra della camera verso le colonne del tempio oltre il fiume",
+        "Immagine illustrativa, non una fotografia della struttura: terrazza della colazione in giardino con tavoli apparecchiati sotto gli alberi"
+      ],
+      "pl": [
+        "Obraz ilustracyjny, nie zdjęcie obiektu: mały hotel z ogrodem i feluką na Nilu w tle",
+        "Obraz ilustracyjny, nie zdjęcie obiektu: okno pokoju z widokiem na kolumny świątyni za rzeką",
+        "Obraz ilustracyjny, nie zdjęcie obiektu: ogrodowy taras śniadaniowy z nakrytymi stolikami pod drzewami"
+      ],
+      "de": [
+        "Illustratives Bild, kein Foto der Unterkunft: kleines Hotel mit Garten und einer Feluke auf dem Nil dahinter",
+        "Illustratives Bild, kein Foto der Unterkunft: Zimmerfenster mit Blick auf Tempelsäulen jenseits des Flusses",
+        "Illustratives Bild, kein Foto der Unterkunft: Gartenfrühstücksterrasse mit gedeckten Tischen unter Bäumen"
+      ]
+    },
     "created_at": "2026-01-01T00:00:00Z"
   },
   {
@@ -1514,10 +1649,37 @@ export const seedHotels: Hotel[] = [
       ]
     },
     "images": [
-      "/photos/hotel-breakfast.svg",
-      "/photos/trip-temple.svg",
-      "/photos/hotel-room.svg"
+      "/photos/hotels/luxor-budget-inn-exterior.webp",
+      "/photos/hotels/luxor-budget-inn-room.webp",
+      "/photos/hotels/luxor-budget-inn-courtyard.webp"
     ],
+    "images_alt": [
+      "Illustrative image, not a photograph of the property: small guesthouse with blue shutters and a bicycle by the door",
+      "Illustrative image, not a photograph of the property: plain twin room with a ceiling fan and tiled floor",
+      "Illustrative image, not a photograph of the property: small courtyard with a tea table and wicker chairs"
+    ],
+    "images_alt_i18n": {
+      "en": [
+        "Illustrative image, not a photograph of the property: small guesthouse with blue shutters and a bicycle by the door",
+        "Illustrative image, not a photograph of the property: plain twin room with a ceiling fan and tiled floor",
+        "Illustrative image, not a photograph of the property: small courtyard with a tea table and wicker chairs"
+      ],
+      "it": [
+        "Immagine illustrativa, non una fotografia della struttura: piccola pensione con persiane blu e una bicicletta davanti alla porta",
+        "Immagine illustrativa, non una fotografia della struttura: camera doppia semplice con ventilatore a soffitto e pavimento piastrellato",
+        "Immagine illustrativa, non una fotografia della struttura: piccolo cortile con tavolino da tè e sedie in vimini"
+      ],
+      "pl": [
+        "Obraz ilustracyjny, nie zdjęcie obiektu: mały pensjonat z niebieskimi okiennicami i rowerem przy drzwiach",
+        "Obraz ilustracyjny, nie zdjęcie obiektu: prosty pokój dwuosobowy z wentylatorem sufitowym i kafelkami",
+        "Obraz ilustracyjny, nie zdjęcie obiektu: mały dziedziniec ze stolikiem do herbaty i wiklinowymi krzesłami"
+      ],
+      "de": [
+        "Illustratives Bild, kein Foto der Unterkunft: kleine Pension mit blauen Fensterläden und einem Fahrrad an der Tür",
+        "Illustratives Bild, kein Foto der Unterkunft: schlichtes Zweibettzimmer mit Deckenventilator und Fliesenboden",
+        "Illustratives Bild, kein Foto der Unterkunft: kleiner Innenhof mit Teetisch und Korbstühlen"
+      ]
+    },
     "created_at": "2026-01-01T00:00:00Z"
   }
 ];

@@ -134,7 +134,7 @@ export default async function TripPage({
               }}
             />
 
-            <TripTrust trip={trip} guide={tripGuide} />
+            <TripTrust trip={trip} guide={tripGuide} locale={locale} />
             <TripTerms trip={trip} locale={locale} />
 
             <section>

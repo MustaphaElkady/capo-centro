@@ -215,6 +215,7 @@ export interface Guide {
   id: string;
   name: string;
   photo_url: string | null;
+  photo_alt_i18n?: I18nText | null;
   languages: string[];
   /** Names and portraits are shown only when the owner confirms permission. */
   permission_granted: boolean;
