@@ -105,3 +105,29 @@ npm run build          # production build, typecheck and lint included
 Install with `npm ci --no-audit --no-fund` in a shallow directory. The Vercel build
 remains the verification of record for what actually ships, because it builds the
 real deployment; the local commands are what catch a problem before the push.
+
+## Browser tests, 2026-12-27
+
+Playwright runs against the deployed site rather than a local server, because the
+thing worth testing is the real build with its CSP, its middleware and its data.
+Five tests, all passing against production (10.6 s):
+
+| Test | What it proves |
+| --- | --- |
+| Home and language switch | one `h1`, and `/it` really serves `lang="it"` |
+| Trip gallery | opens on click, moves with ArrowRight, closes on Escape |
+| Booking form | an empty submit surfaces an announced error, not a silent failure |
+| Admin gate | an anonymous visitor is sent to `/admin/login` |
+| Unknown path | the response is a real 404 and the branded page renders |
+
+The gallery test is also the proof that React hydrates under the new
+Content-Security-Policy: opening the dialog is a click handler, so a blocked script
+would fail it.
+
+```
+npx playwright install chromium   # once
+npm run test:e2e                  # PLAYWRIGHT_BASE_URL to point elsewhere
+```
+
+Playwright is a devDependency and its browser download is cached in the sandbox, so
+this runs in a shallow clone the same way the unit tests do.
