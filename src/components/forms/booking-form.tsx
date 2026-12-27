@@ -10,6 +10,7 @@ import { Button } from '@/components/ui/button';
 import { Input, Label, Select, Textarea, FieldError } from '@/components/ui/field';
 import { useToast } from '@/components/ui/toast';
 import { createBooking } from '@/actions/public';
+import { isDateAllowed } from '@/lib/pricing';
 import type { BookingType } from '@/lib/types';
 
 const schema = bookingSchema
@@ -39,6 +40,8 @@ export function BookingForm({
   vehicles = [],
   defaultVehicle,
   mode = 'trip',
+  operatingWeekdays,
+  blockedDates = [],
 }: {
   bookingType: BookingType;
   itemId?: string | null;
@@ -47,6 +50,9 @@ export function BookingForm({
   vehicles?: { value: string; label: string; price: number }[];
   defaultVehicle?: string;
   mode?: 'trip' | 'hotel' | 'transfer';
+  /** Brief item 16: the trip's weekly pattern, so an unavailable date is caught here too. */
+  operatingWeekdays?: number[] | null;
+  blockedDates?: string[];
 }) {
   const t = useTranslations('forms');
   const { push } = useToast();
@@ -62,6 +68,7 @@ export function BookingForm({
     register,
     handleSubmit,
     reset,
+    setError,
     formState: { errors, isSubmitting },
   } = useForm<FormValues>({
     resolver: zodResolver(schema),
@@ -73,6 +80,12 @@ export function BookingForm({
   });
 
   async function onSubmit(values: FormValues) {
+    // The server rechecks this; catching it here saves the visitor a round trip.
+    if (mode === 'trip' && !isDateAllowed(values.checkIn, operatingWeekdays, blockedDates)) {
+      setError('checkIn', { type: 'manual', message: t('dateUnavailable') });
+      return;
+    }
+
     const vehicle = vehicles.find((item) => item.value === values.vehicleType);
     const result = await createBooking({
       bookingType,
@@ -171,7 +184,13 @@ export function BookingForm({
         <div>
           <Label htmlFor="checkIn">{mode === 'hotel' ? t('checkIn') : t('preferredDate')}</Label>
           <Input id="checkIn" type="date" min={todayIso} aria-invalid={!!errors.checkIn} aria-describedby={errors.checkIn ? 'checkIn-error' : undefined} {...register('checkIn')} />
-          {errors.checkIn && <p id="checkIn-error"><FieldError>{`${mode === 'hotel' ? t('checkIn') : t('preferredDate')}: ${t('required')}`}</FieldError></p>}
+          {errors.checkIn && (
+            <p id="checkIn-error">
+              <FieldError>
+                {errors.checkIn.message ?? `${mode === 'hotel' ? t('checkIn') : t('preferredDate')}: ${t('required')}`}
+              </FieldError>
+            </p>
+          )}
         </div>
       </div>
 

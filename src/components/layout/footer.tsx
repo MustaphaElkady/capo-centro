@@ -67,7 +67,7 @@ export function Footer({ locale }: { locale: Locale }) {
 
       <div className="border-t border-cream/15">
         <div className="mx-auto flex max-w-container flex-col items-center justify-between gap-2 px-6 py-5 text-small text-brand-200 sm:flex-row lg:px-8">
-          <p>© {new Date().getFullYear()} Egypt Travel Experience. {t('rights')}</p>
+          <p>© {new Date().getFullYear()} Capo Centro. {t('rights')}</p>
           <p>Capo Centro · Red Sea, Egypt</p>
         </div>
       </div>

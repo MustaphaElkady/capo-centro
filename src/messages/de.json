@@ -1,7 +1,7 @@
 {
   "brand": {
     "name": "Capo Centro",
-    "full": "Egypt Travel Experience",
+    "full": "Capo Centro",
     "tagline": "Premium-Touren an das Rote Meer und den Nil"
   },
   "nav": {
@@ -93,6 +93,7 @@
     "selectOption": "Bitte wählen",
     "optional": "optional",
     "successTitle": "Anfrage erhalten",
+    "dateUnavailable": "Dieses Datum ist für diese Tour nicht verfügbar. Bitte wählen Sie einen anderen Tag.",
     "bookingSuccess": "Danke! Deine Buchungsanfrage ist eingegangen. Unser Team meldet sich innerhalb weniger Stunden mit Bestätigung und Zahlungsdetails.",
     "contactSuccess": "Danke für deine Nachricht. Wir antworten in der Regel innerhalb eines Werktags.",
     "errorTitle": "Senden fehlgeschlagen",
@@ -100,8 +101,8 @@
     "guestsRange": "Zwischen 1 und 10 Gästen"
   },
   "meta": {
-    "siteName": "Egypt Travel Experience",
-    "title": "Egypt Travel Experience | Touren am Roten Meer und Nil",
+    "siteName": "Capo Centro",
+    "title": "Capo Centro | Touren am Roten Meer und Nil",
     "description": "Schnorchel-, Tauch- und Kulturreisen in Kleingruppen in Marsa Alam, Hurghada und Luxor mit lizenzierten ägyptischen Guides."
   },
   "hero": {

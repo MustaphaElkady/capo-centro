@@ -33,7 +33,7 @@ const destId = Object.fromEntries(destinations.map((d) => [d.slug, uuid(`destina
 const tripId = Object.fromEntries(trips.map((t) => [t.slug, uuid(`trip:${t.slug}`)]));
 
 const lines = [];
-lines.push('-- Seed data for Egypt Travel Experience (Capo Centro).');
+lines.push('-- Seed data for Capo Centro.');
 lines.push('-- Every *_i18n column carries en, it, pl and de.');
 lines.push('begin;');
 lines.push('');

@@ -50,6 +50,26 @@ export function isTripAvailableOn(trip: Trip, isoDate: string, blockedDates: str
   return true;
 }
 
+/**
+ * The same rule the server applies, exposed for the form so the visitor sees the
+ * problem before submitting. The server still rechecks; this is a courtesy, not
+ * the decision.
+ */
+export function isDateAllowed(
+  isoDate: string,
+  operatingWeekdays?: number[] | null,
+  blockedDates: string[] = [],
+  today: string = cairoToday()
+): boolean {
+  if (!isValidIsoDate(isoDate)) return false;
+  if (isoDate < today) return false;
+  if (blockedDates.includes(isoDate)) return false;
+  if (Array.isArray(operatingWeekdays) && operatingWeekdays.length > 0) {
+    return operatingWeekdays.includes(weekdayOf(isoDate));
+  }
+  return true;
+}
+
 export interface QuoteInput {
   adults: number;
   children?: number;

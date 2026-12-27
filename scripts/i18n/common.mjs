@@ -3,7 +3,7 @@ import { t } from './t.mjs';
 export const common = {
   brand: {
     name: t("Capo Centro", "Capo Centro", "Capo Centro", "Capo Centro"),
-    full: t("Egypt Travel Experience", "Egypt Travel Experience", "Egypt Travel Experience", "Egypt Travel Experience"),
+    full: t("Capo Centro", "Capo Centro", "Capo Centro", "Capo Centro"),
     tagline: t("Premium tours to the Red Sea and the Nile", "Tour premium sul Mar Rosso e sul Nilo", "Wycieczki premium nad Morze Czerwone i Nil", "Premium-Touren an das Rote Meer und den Nil"),
   },
   nav: {
@@ -95,6 +95,12 @@ export const common = {
     selectOption: t("Please select", "Seleziona", "Wybierz", "Bitte wählen"),
     optional: t("optional", "facoltativo", "opcjonalnie", "optional"),
     successTitle: t("Request received", "Richiesta ricevuta", "Zgłoszenie przyjęte", "Anfrage erhalten"),
+    dateUnavailable: t(
+      "That date is not available for this trip. Please pick another day.",
+      "Questa data non è disponibile per questo tour. Scegli un altro giorno.",
+      "Ten termin nie jest dostępny dla tej wycieczki. Wybierz inny dzień.",
+      "Dieses Datum ist für diese Tour nicht verfügbar. Bitte wählen Sie einen anderen Tag."
+    ),
     bookingSuccess: t("Thank you! Your booking request is in. Our team replies within a few hours with confirmation and payment details.", "Grazie! La tua richiesta di prenotazione è arrivata. Il nostro team risponde entro poche ore con conferma e dettagli di pagamento.", "Dziękujemy! Twoja rezerwacja została przyjęta. Nasz zespół odpowie w ciągu kilku godzin z potwierdzeniem i danymi do płatności.", "Danke! Deine Buchungsanfrage ist eingegangen. Unser Team meldet sich innerhalb weniger Stunden mit Bestätigung und Zahlungsdetails."),
     contactSuccess: t("Thanks for writing to us. We usually answer within one business day.", "Grazie per averci scritto. Di solito rispondiamo entro un giorno lavorativo.", "Dziękujemy za wiadomość. Zwykle odpowiadamy w ciągu jednego dnia roboczego.", "Danke für deine Nachricht. Wir antworten in der Regel innerhalb eines Werktags."),
     errorTitle: t("Could not send", "Invio non riuscito", "Nie udało się wysłać", "Senden fehlgeschlagen"),

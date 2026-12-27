@@ -50,9 +50,16 @@ export const contact = {
  * admin area, which overrides these defaults once a settings row exists.
  */
 export const company = {
+  /** Owner-confirmed official English name, used for the brand, the title and the footer. */
   brandName: 'Capo Centro',
   legalNameEn: 'Capo Centro',
+  /**
+   * Arabic name. The owner confirmed this spelling as the Arabic form of the
+   * brand; the registered Arabic legal name is still awaiting his confirmation,
+   * so treat it as a brand translation, not a registered company name.
+   */
   legalNameAr: 'كابو سنترو',
+  legalNameArStatus: 'awaiting-owner-confirmation' as const,
 };
 
 /** WhatsApp prefill: the listing the visitor is looking at, and the date. */

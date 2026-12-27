@@ -1,7 +1,7 @@
 {
   "brand": {
     "name": "Capo Centro",
-    "full": "Egypt Travel Experience",
+    "full": "Capo Centro",
     "tagline": "Wycieczki premium nad Morze Czerwone i Nil"
   },
   "nav": {
@@ -93,6 +93,7 @@
     "selectOption": "Wybierz",
     "optional": "opcjonalnie",
     "successTitle": "Zgłoszenie przyjęte",
+    "dateUnavailable": "Ten termin nie jest dostępny dla tej wycieczki. Wybierz inny dzień.",
     "bookingSuccess": "Dziękujemy! Twoja rezerwacja została przyjęta. Nasz zespół odpowie w ciągu kilku godzin z potwierdzeniem i danymi do płatności.",
     "contactSuccess": "Dziękujemy za wiadomość. Zwykle odpowiadamy w ciągu jednego dnia roboczego.",
     "errorTitle": "Nie udało się wysłać",
@@ -100,8 +101,8 @@
     "guestsRange": "Od 1 do 10 gości"
   },
   "meta": {
-    "siteName": "Egypt Travel Experience",
-    "title": "Egypt Travel Experience | Wycieczki nad Morze Czerwone i Nil",
+    "siteName": "Capo Centro",
+    "title": "Capo Centro | Wycieczki nad Morze Czerwone i Nil",
     "description": "Snorkeling, nurkowanie i wycieczki kulturowe w małych grupach w Marsa Alam, Hurghadzie i Luksorze z licencjonowanymi przewodnikami."
   },
   "hero": {

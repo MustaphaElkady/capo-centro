@@ -9,7 +9,7 @@ import { BookingForm } from '@/components/forms/booking-form';
 import { Stars } from '@/components/cards';
 import { TripTrust } from '@/components/trips/trip-trust';
 import { TripTerms } from '@/components/trips/trip-terms';
-import { getDestinationById, getRelatedTrips, getReviews, getTrip } from '@/lib/data';
+import { getDestinationById, getRelatedTrips, getReviews, getTrip, getTripBlockedDates } from '@/lib/data';
 import { isLocale, type Locale } from '@/i18n/routing';
 import { list, money, shortDate, text, whatsappLink } from '@/lib/utils';
 import { whatsappNumber } from '@/lib/site';
@@ -54,6 +54,7 @@ export default async function TripPage({
     getRelatedTrips(trip.destination_id, trip.slug, 3),
   ]);
 
+  const blockedDates = await getTripBlockedDates(trip.id);
   const title = text(trip.title_i18n, locale);
   const itinerary = (trip.itinerary_i18n[locale] ?? trip.itinerary_i18n.en) ?? [];
   const included = list(trip.included_i18n, locale);
@@ -185,7 +186,14 @@ export default async function TripPage({
               <div className="mt-5">
                 <h3 className="font-serif text-lg font-semibold text-brand-900">{t('bookingTitle')}</h3>
                 <p className="mb-4 mt-1 text-xs text-slate-500">{t('bookingSubtitle')}</p>
-                <BookingForm bookingType="trip" itemId={trip.id} itemTitle={title} mode="trip" />
+                <BookingForm
+                  bookingType="trip"
+                  itemId={trip.id}
+                  itemTitle={title}
+                  mode="trip"
+                  operatingWeekdays={trip.operating_weekdays ?? null}
+                  blockedDates={blockedDates}
+                />
               </div>
               <a
                 href={whatsappLink(whatsappNumber, `${title} — ${trip.duration_days} ${common('days')} — ${money(trip.price, locale)}`)}

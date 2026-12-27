@@ -57,14 +57,16 @@ a pass.
 
 ## Medium
 
-### M1 Committed `.env.production` points at the real project with a dead key | documented
+### M1 Committed `.env.production` pointed at the real project with a dead key | fixed
 
 `.env.production` is committed with the production Supabase URL and a
-publishable key that the auth endpoint rejects with "Invalid API key". A fresh
-clone therefore builds against the real project URL with a key that fails, and
-the app silently falls back to seed content. Production is unaffected because
-Vercel's environment variables take precedence. Publishable keys are public by
-design, so this is not a secret leak; it is a misleading local setup.
+publishable key that the auth endpoint rejects with "Invalid API key", so a
+fresh clone built against the real project URL with a key that fails and the app
+silently fell back to seed content. Production was unaffected because Vercel's
+environment variables take precedence.
+
+Fixed: the file is removed from the repository and gitignored, and the variable
+names it carried are documented in DEPLOYMENT.md without values.
 
 ### M2 Admin lists read whole tables | open
 

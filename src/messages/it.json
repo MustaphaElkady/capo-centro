@@ -1,7 +1,7 @@
 {
   "brand": {
     "name": "Capo Centro",
-    "full": "Egypt Travel Experience",
+    "full": "Capo Centro",
     "tagline": "Tour premium sul Mar Rosso e sul Nilo"
   },
   "nav": {
@@ -93,6 +93,7 @@
     "selectOption": "Seleziona",
     "optional": "facoltativo",
     "successTitle": "Richiesta ricevuta",
+    "dateUnavailable": "Questa data non è disponibile per questo tour. Scegli un altro giorno.",
     "bookingSuccess": "Grazie! La tua richiesta di prenotazione è arrivata. Il nostro team risponde entro poche ore con conferma e dettagli di pagamento.",
     "contactSuccess": "Grazie per averci scritto. Di solito rispondiamo entro un giorno lavorativo.",
     "errorTitle": "Invio non riuscito",
@@ -100,8 +101,8 @@
     "guestsRange": "Da 1 a 10 ospiti"
   },
   "meta": {
-    "siteName": "Egypt Travel Experience",
-    "title": "Egypt Travel Experience | Tour Mar Rosso e Nilo",
+    "siteName": "Capo Centro",
+    "title": "Capo Centro | Tour Mar Rosso e Nilo",
     "description": "Tour di snorkeling, immersioni e cultura in piccoli gruppi a Marsa Alam, Hurghada e Luxor con guide egiziane autorizzate."
   },
   "hero": {

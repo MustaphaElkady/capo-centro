@@ -421,3 +421,20 @@ export async function getAdminVehicles(): Promise<TransferVehicle[]> {
 export async function getAdminPosts(): Promise<BlogPost[]> {
   return getPosts();
 }
+
+/**
+ * Brief item 16: dates a trip cannot run. Returns an empty list when the
+ * database is not configured or the trip has no exceptions, so callers never
+ * have to special-case the demo mode.
+ */
+export async function getTripBlockedDates(tripId: string): Promise<string[]> {
+  if (!isSupabaseConfigured) return [];
+  const supabase = await createClient();
+  if (!supabase) return [];
+  const { data, error } = await supabase
+    .from('trip_blocked_dates')
+    .select('date')
+    .eq('trip_id', tripId);
+  if (error || !data) return [];
+  return data.map((row: { date: string }) => row.date).sort();
+}
