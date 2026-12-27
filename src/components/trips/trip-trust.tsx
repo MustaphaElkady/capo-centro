@@ -17,13 +17,19 @@ const clean = (value?: string | null) => value?.trim() ?? '';
 export async function TripTrust({ trip, guide }: { trip: Trip; guide?: Guide | null }) {
   const t = await getTranslations('trips');
 
-  // A linked guide wins over the free-text fields, but only when the owner has
-  // confirmed permission to publish the name and portrait.
-  const linkedGuide = guide && guide.permission_granted ? guide : null;
-  const guideName = clean(linkedGuide?.name) || clean(trip.guide_name);
-  const guidePhoto = clean(linkedGuide?.photo_url) || clean(trip.guide_photo_url);
+  // The guides table is the single source for who meets the guest. When a guide is
+  // linked, the trip's free-text name, portrait and languages are ignored: they are a
+  // legacy fallback for trips that have no linked record. A linked guide whose owner
+  // has not confirmed permission publishes no name and no portrait at all, so the
+  // fallback can never be used to show someone who did not agree to be shown.
+  const guideLinked = Boolean(trip.guide_id);
+  const linkedGuide = guideLinked && guide?.permission_granted ? guide : null;
+  const guideName = guideLinked ? clean(linkedGuide?.name) : clean(trip.guide_name);
+  const guidePhoto = guideLinked ? clean(linkedGuide?.photo_url) : clean(trip.guide_photo_url);
   const guideVideo = clean(trip.guide_video_url);
-  const guideLanguages = (linkedGuide?.languages?.length ? linkedGuide.languages.join(', ') : '') || clean(trip.guide_languages);
+  const guideLanguages = guideLinked
+    ? (linkedGuide?.languages?.length ? linkedGuide.languages.join(', ') : '')
+    : clean(trip.guide_languages);
   const guideNote = clean(trip.guide_note);
 
   const meetingName = clean(trip.meeting_point_name);

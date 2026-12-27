@@ -238,6 +238,12 @@ export const admin = {
         "Powiąż przewodnika i kierowcę z listy przewodników. Imię i zdjęcie są publikowane tylko po zaznaczeniu zgody.",
         "Verknüpfen Sie einen Guide und einen Fahrer aus der Guide-Liste. Name und Foto werden nur veröffentlicht, wenn das Einverständnis gesetzt ist."
       ),
+      guideFallbackHint: t(
+        "Only for trips with no guide linked. Once a guide is linked above, the guides list is the single source for the name, photo and languages and this field is ignored.",
+        "Solo per i tour senza guida collegata. Quando una guida è collegata, l'elenco guide è l'unica fonte per nome, foto e lingue e questo campo viene ignorato.",
+        "Tylko dla wycieczek bez powiązanego przewodnika. Po powiązaniu przewodnika lista przewodników jest jedynym źródłem imienia, zdjęcia i języków, a to pole jest ignorowane.",
+        "Nur für Touren ohne verknüpften Guide. Sobald ein Guide verknüpft ist, ist die Guide-Liste die einzige Quelle für Name, Foto und Sprachen; dieses Feld wird ignoriert."
+      ),
       linkedGuide: t("Guide", "Guida", "Przewodnik", "Guide"),
       linkedDriver: t("Driver", "Autista", "Kierowca", "Fahrer"),
       none: t("Not set", "Non impostato", "Nie ustawiono", "Nicht festgelegt"),

@@ -553,6 +553,7 @@
       "photosHint": "Almeno 10 foto distinte approvate dal proprietario. Le immagini stock e demo non contano.",
       "people": "Persone di questo tour",
       "peopleHint": "Collega una guida e un autista dall'elenco guide. Nome e foto sono pubblicati solo se la casella del permesso è spuntata.",
+      "guideFallbackHint": "Solo per i tour senza guida collegata. Quando una guida è collegata, l'elenco guide è l'unica fonte per nome, foto e lingue e questo campo viene ignorato.",
       "linkedGuide": "Guida",
       "linkedDriver": "Autista",
       "none": "Non impostato",

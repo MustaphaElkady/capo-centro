@@ -553,6 +553,7 @@
       "photosHint": "Co najmniej 10 różnych zdjęć zatwierdzonych przez właściciela. Zdjęcia stockowe i demo się nie liczą.",
       "people": "Osoby na tej wycieczce",
       "peopleHint": "Powiąż przewodnika i kierowcę z listy przewodników. Imię i zdjęcie są publikowane tylko po zaznaczeniu zgody.",
+      "guideFallbackHint": "Tylko dla wycieczek bez powiązanego przewodnika. Po powiązaniu przewodnika lista przewodników jest jedynym źródłem imienia, zdjęcia i języków, a to pole jest ignorowane.",
       "linkedGuide": "Przewodnik",
       "linkedDriver": "Kierowca",
       "none": "Nie ustawiono",
