@@ -110,6 +110,59 @@ export const admin = {
       excluded: t("Excluded", "Escluso", "Nie w cenie", "Nicht inklusive"),
       itinerary: t("Itinerary", "Itinerario", "Program", "Programm"),
       departureInfo: t("Departure info", "Info partenza", "Informacje o wyjeździe", "Abreise-Infos"),
+      trustSection: t(
+        "Trust block: who meets the guest",
+        "Blocco fiducia: chi accoglie l'ospite",
+        "Blok zaufania: kto wita gościa",
+        "Vertrauensblock: wer den Gast empfängt"
+      ),
+      trustHint: t(
+        "All optional. Anything left empty is simply not shown on the trip page.",
+        "Tutti facoltativi. Ciò che resta vuoto non compare nella pagina del tour.",
+        "Wszystkie opcjonalne. Puste pola nie pojawiają się na stronie wycieczki.",
+        "Alle Felder optional. Was leer bleibt, wird auf der Tourenseite nicht angezeigt."
+      ),
+      guideName: t("Guide name", "Nome della guida", "Imię przewodnika", "Name des Guides"),
+      guidePhotoUrl: t("Guide photo URL", "URL foto guida", "URL zdjęcia przewodnika", "URL des Guide-Fotos"),
+      guideVideoUrl: t(
+        "Welcome video URL (mp4 file or YouTube link)",
+        "URL video di benvenuto (file mp4 o link YouTube)",
+        "URL wideo powitalnego (plik mp4 lub link YouTube)",
+        "URL des Begrüßungsvideos (mp4-Datei oder YouTube-Link)"
+      ),
+      guideLanguages: t("Languages spoken", "Lingue parlate", "Języki, w których mówi", "Gesprochene Sprachen"),
+      guideNote: t("One line from you", "Una riga scritta da te", "Jedno zdanie od Ciebie", "Ein Satz von dir"),
+      meetingPointName: t(
+        "Meeting point name",
+        "Nome del punto di incontro",
+        "Nazwa miejsca spotkania",
+        "Name des Treffpunkts"
+      ),
+      meetingPointPhotoUrl: t(
+        "Meeting point photo URL",
+        "URL foto del punto di incontro",
+        "URL zdjęcia miejsca spotkania",
+        "URL des Treffpunkt-Fotos"
+      ),
+      meetingMapUrl: t("Google Maps link", "Link Google Maps", "Link do Map Google", "Google-Maps-Link"),
+      meetingPointNote: t(
+        "How to find you there",
+        "Come trovarti",
+        "Jak Cię znaleźć",
+        "Wie man dich dort findet"
+      ),
+      lateArrivalNote: t(
+        "What happens if the flight is late",
+        "Cosa succede se il volo è in ritardo",
+        "Co się dzieje, gdy lot jest opóźniony",
+        "Was passiert, wenn der Flug Verspätung hat"
+      ),
+      guaranteeText: t(
+        "Guarantee text",
+        "Testo della garanzia",
+        "Treść gwarancji",
+        "Text der Garantie"
+      ),
       highlights: t("Highlights", "Punti forti", "Atuty", "Höhepunkte"),
       quickFacts: t("Quick facts", "Info rapide", "Szybkie fakty", "Kurzinfos"),
       amenities: t("Amenities", "Servizi", "Udogodnienia", "Ausstattung"),

@@ -48,6 +48,18 @@ export default async function AdminTripsPage({ params }: { params: Promise<{ loc
     { name: 'itinerary_i18n', label: entity('itinerary'), type: 'itinerary' },
     { name: 'departure_info_i18n', label: entity('departureInfo'), type: 'i18n-textarea' },
     { name: 'images', label: entity('images'), type: 'images' },
+    { name: 'trust-heading', label: entity('trustSection'), type: 'heading', hint: entity('trustHint') },
+    { name: 'guide_name', label: entity('guideName'), type: 'text' },
+    { name: 'guide_photo_url', label: entity('guidePhotoUrl'), type: 'url' },
+    { name: 'guide_video_url', label: entity('guideVideoUrl'), type: 'url' },
+    { name: 'guide_languages', label: entity('guideLanguages'), type: 'text' },
+    { name: 'guide_note', label: entity('guideNote'), type: 'textarea' },
+    { name: 'meeting_point_name', label: entity('meetingPointName'), type: 'text' },
+    { name: 'meeting_point_photo_url', label: entity('meetingPointPhotoUrl'), type: 'url' },
+    { name: 'meeting_map_url', label: entity('meetingMapUrl'), type: 'url' },
+    { name: 'meeting_point_note', label: entity('meetingPointNote'), type: 'textarea' },
+    { name: 'late_arrival_note', label: entity('lateArrivalNote'), type: 'textarea' },
+    { name: 'guarantee_text', label: entity('guaranteeText'), type: 'textarea' },
   ];
 
   return (
@@ -71,6 +83,17 @@ export default async function AdminTripsPage({ params }: { params: Promise<{ loc
         itinerary_i18n: empty([]),
         departure_info_i18n: empty(''),
         images: [],
+        guide_name: '',
+        guide_photo_url: '',
+        guide_video_url: '',
+        guide_languages: '',
+        guide_note: '',
+        meeting_point_name: '',
+        meeting_point_photo_url: '',
+        meeting_map_url: '',
+        meeting_point_note: '',
+        late_arrival_note: '',
+        guarantee_text: '',
       }}
     />
   );

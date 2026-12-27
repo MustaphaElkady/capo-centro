@@ -36,6 +36,39 @@ export const pages = {
     bookingTitle: t("Book your place", "Prenota il tuo posto", "Zarezerwuj miejsce", "Platz buchen"),
     bookingSubtitle: t("No prepayment now. We confirm availability first.", "Nessun pagamento anticipato. Prima confermiamo la disponibilità.", "Bez przedpłaty. Najpierw potwierdzamy dostępność.", "Keine Vorauszahlung. Wir bestätigen zuerst die Verfügbarkeit."),
     tripFacts: t("Trip facts", "Dettagli del tour", "Szczegóły wycieczki", "Reisedetails"),
+    trust: {
+      title: t("Who you will meet", "Chi incontrerai", "Kogo spotkasz", "Wen du triffst"),
+      subtitle: t(
+        "The person who answers your message is the person who meets you at the airport.",
+        "Chi risponde al tuo messaggio è la persona che ti accoglie in aeroporto.",
+        "Osoba, która odpowiada na Twoją wiadomość, wita Cię na lotnisku.",
+        "Wer dir antwortet, empfängt dich auch am Flughafen."
+      ),
+      guideLabel: t("Your guide", "La tua guida", "Twój przewodnik", "Dein Guide"),
+      speaks: t("Speaks", "Parla", "Mówi", "Spricht"),
+      playVideo: t(
+        "Play the welcome video",
+        "Riproduci il video di benvenuto",
+        "Odtwórz wideo powitalne",
+        "Begrüßungsvideo abspielen"
+      ),
+      guidePhotoAlt: t("Your guide", "La tua guida", "Twój przewodnik", "Dein Guide"),
+      meetingPoint: t("Where we meet you", "Dove ti incontriamo", "Gdzie się spotykamy", "Wo wir dich treffen"),
+      meetingPointPhotoAlt: t("The meeting point", "Il punto di incontro", "Miejsce spotkania", "Der Treffpunkt"),
+      openInMaps: t("Open in Maps", "Apri in Maps", "Otwórz w Mapach", "In Maps öffnen"),
+      lateArrival: t(
+        "If your flight is late",
+        "Se il volo è in ritardo",
+        "Jeśli lot jest opóźniony",
+        "Wenn dein Flug Verspätung hat"
+      ),
+      guarantee: t(
+        "Our written guarantee",
+        "La nostra garanzia scritta",
+        "Nasza pisemna gwarancja",
+        "Unsere schriftliche Garantie"
+      ),
+    },
   },
   hotels: {
     metaTitle: t("Hotels", "Hotel", "Hotele", "Hotels"),

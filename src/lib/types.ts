@@ -37,6 +37,22 @@ export interface Trip {
   itinerary_i18n: I18nItinerary;
   departure_info_i18n: I18nText;
   images: string[];
+  /**
+   * Trust block. Every field is optional and nullable: the section renders only
+   * what is filled in, and a trip with none of them set looks exactly as it did
+   * before the block existed.
+   */
+  guide_name?: string | null;
+  guide_photo_url?: string | null;
+  guide_video_url?: string | null;
+  guide_languages?: string | null;
+  guide_note?: string | null;
+  meeting_point_name?: string | null;
+  meeting_point_photo_url?: string | null;
+  meeting_map_url?: string | null;
+  meeting_point_note?: string | null;
+  late_arrival_note?: string | null;
+  guarantee_text?: string | null;
   created_at: string;
 }
 

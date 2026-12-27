@@ -18,6 +18,7 @@ export type FieldDef =
   | { name: string; label: string; type: 'select' | 'multiselect'; options: { value: string; label: string }[] }
   | { name: string; label: string; type: 'checkbox' }
   | { name: string; label: string; type: 'list' | 'images' }
+  | { name: string; label: string; type: 'heading'; hint?: string }
   | { name: string; label: string; type: 'i18n-text' | 'i18n-textarea' | 'i18n-list' | 'itinerary' };
 
 type Draft = Record<string, unknown>;
@@ -175,6 +176,13 @@ export function Collection({
             <div className="space-y-5">
               {fields.map((field) => (
                 <div key={field.name}>
+                  {field.type === 'heading' ? (
+                    <div className="border-t border-slate-200 pt-4">
+                      <h3 className="font-serif text-lg font-semibold text-brand-900">{field.label}</h3>
+                      {field.hint ? <p className="mt-1 text-xs leading-5 text-slate-500">{field.hint}</p> : null}
+                    </div>
+                  ) : (
+                    <>
                   <Label>{field.label}</Label>
                   {field.type === 'text' && (
                     <Input value={(draft[field.name] as string) ?? ''} onChange={(event) => set(field.name, event.target.value)} />
@@ -327,6 +335,8 @@ export function Collection({
                         );
                       })}
                     </div>
+                  )}
+                    </>
                   )}
                 </div>
               ))}

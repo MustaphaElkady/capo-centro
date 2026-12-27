@@ -45,6 +45,18 @@ create table if not exists public.trips (
   itinerary_i18n jsonb not null default '{}'::jsonb,
   departure_info_i18n jsonb not null default '{}'::jsonb,
   images text[] not null default '{}',
+  -- Trust block (optional): who meets the guest, where, and the written guarantee.
+  guide_name text,
+  guide_photo_url text,
+  guide_video_url text,
+  guide_languages text,
+  guide_note text,
+  meeting_point_name text,
+  meeting_point_photo_url text,
+  meeting_map_url text,
+  meeting_point_note text,
+  late_arrival_note text,
+  guarantee_text text,
   created_at timestamptz not null default now()
 );
 

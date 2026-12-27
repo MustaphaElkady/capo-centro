@@ -7,6 +7,7 @@ import { Breadcrumbs } from '@/components/layout/breadcrumbs';
 import { FaqAccordion } from '@/components/faq-accordion';
 import { BookingForm } from '@/components/forms/booking-form';
 import { Stars } from '@/components/cards';
+import { TripTrust } from '@/components/trips/trip-trust';
 import { getDestinationById, getRelatedTrips, getReviews, getTrip } from '@/lib/data';
 import { isLocale, type Locale } from '@/i18n/routing';
 import { list, money, shortDate, text, whatsappLink } from '@/lib/utils';
@@ -101,6 +102,8 @@ export default async function TripPage({
                 </div>
               ))}
             </div>
+
+            <TripTrust trip={trip} />
 
             <section>
               <h2 className="font-serif text-2xl font-semibold text-brand-900">{t('overview')}</h2>

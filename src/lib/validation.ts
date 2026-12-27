@@ -65,6 +65,35 @@ export const loginSchema = z.object({
   password: z.string().min(6),
 });
 
+/**
+ * Optional text columns: an empty string from the admin form is stored as NULL so
+ * "not filled in" is one value in the database and not two.
+ */
+const blankToNull = (value: unknown) => {
+  if (typeof value === 'string') {
+    const trimmed = value.trim();
+    return trimmed === '' ? null : trimmed;
+  }
+  return value;
+};
+
+const optionalText = (max: number) =>
+  z.preprocess(blankToNull, z.string().max(max).nullable().optional());
+
+const optionalLink = (max = 500) =>
+  z.preprocess(
+    blankToNull,
+    z
+      .string()
+      .max(max)
+      .refine(
+        (value) => /^https?:\/\//i.test(value) || value.startsWith('/'),
+        'Must be a full link starting with https:// (or a path starting with /)'
+      )
+      .nullable()
+      .optional()
+  );
+
 export const tripSchema = z.object({
   id: z.string().uuid().optional(),
   slug: z.string().regex(/^[a-z0-9-]+$/).min(2).max(80),
@@ -80,6 +109,18 @@ export const tripSchema = z.object({
   itinerary_i18n: z.record(z.array(z.object({ day: z.coerce.number(), title: z.string(), description: z.string() }))),
   departure_info_i18n: z.record(z.string()),
   images: z.array(z.string()),
+  // Trust block. All optional, all nullable.
+  guide_name: optionalText(120),
+  guide_photo_url: optionalLink(),
+  guide_video_url: optionalLink(),
+  guide_languages: optionalText(160),
+  guide_note: optionalText(280),
+  meeting_point_name: optionalText(160),
+  meeting_point_photo_url: optionalLink(),
+  meeting_map_url: optionalLink(),
+  meeting_point_note: optionalText(400),
+  late_arrival_note: optionalText(400),
+  guarantee_text: optionalText(280),
 });
 
 export const hotelSchema = z.object({
