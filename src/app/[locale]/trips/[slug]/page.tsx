@@ -13,7 +13,7 @@ import { TripTerms } from '@/components/trips/trip-terms';
 import { getDestinationById, getPublishedGuides, getRelatedTrips, getReviews, getTrip, getTripBlockedDates } from '@/lib/data';
 import { isLocale, type Locale } from '@/i18n/routing';
 import { captionsFor, list, money, shortDate, text, whatsappLink } from '@/lib/utils';
-import { whatsappNumber } from '@/lib/site';
+import { getSiteUrl, whatsappNumber } from '@/lib/site';
 import { localizedAlternates } from '@/lib/seo';
 
 export const dynamic = 'force-dynamic';
@@ -60,6 +60,27 @@ export default async function TripPage({
     getPublishedGuides(),
   ]);
   const tripGuide = trip.guide_id ? publishedGuides.find((item) => item.id === trip.guide_id) ?? null : null;
+  const tripJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'TouristTrip',
+    name: text(trip.title_i18n, locale),
+    description: text(trip.overview_i18n, locale).slice(0, 300),
+    url: `${getSiteUrl()}/${locale}/trips/${trip.slug}`,
+    image: (trip.images ?? []).map((image) => `${getSiteUrl()}${image}`).slice(0, 3),
+    touristType: 'Small group',
+    // No aggregateRating and no availability claim: neither is held in the data.
+    ...(trip.price
+      ? {
+          offers: {
+            '@type': 'Offer',
+            price: trip.price,
+            priceCurrency: trip.currency || 'EUR',
+            url: `${getSiteUrl()}/${locale}/trips/${trip.slug}`,
+          },
+        }
+      : {}),
+  };
+
   const title = text(trip.title_i18n, locale);
   const itinerary = (trip.itinerary_i18n[locale] ?? trip.itinerary_i18n.en) ?? [];
   const included = list(trip.included_i18n, locale);
@@ -67,6 +88,7 @@ export default async function TripPage({
 
   return (
     <div className="bg-canvas pb-16">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(tripJsonLd) }} />
       <div className="border-b border-slate-200 bg-white">
         <div className="container py-8">
           <Breadcrumbs
@@ -241,6 +263,27 @@ function TripCardLite({
   categoryLabel: string;
   readMore: string;
 }) {
+  const tripJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'TouristTrip',
+    name: text(trip.title_i18n, locale),
+    description: text(trip.overview_i18n, locale).slice(0, 300),
+    url: `${getSiteUrl()}/${locale}/trips/${trip.slug}`,
+    image: (trip.images ?? []).map((image) => `${getSiteUrl()}${image}`).slice(0, 3),
+    touristType: 'Small group',
+    // No aggregateRating and no availability claim: neither is held in the data.
+    ...(trip.price
+      ? {
+          offers: {
+            '@type': 'Offer',
+            price: trip.price,
+            priceCurrency: trip.currency || 'EUR',
+            url: `${getSiteUrl()}/${locale}/trips/${trip.slug}`,
+          },
+        }
+      : {}),
+  };
+
   const title = text(trip.title_i18n, locale);
   return (
     <a href={`/${locale}/trips/${trip.slug}`} className="group block overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-card">

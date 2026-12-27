@@ -42,6 +42,14 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       siteName: t('siteName'),
       locale: active,
       type: 'website',
+      // A raster image: social platforms do not render SVG previews.
+      images: [{ url: `${siteUrl}/photos/og-card.png`, width: 1200, height: 630, alt: t('siteName') }],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: t('title'),
+      description: t('description'),
+      images: [`${siteUrl}/photos/og-card.png`],
     },
   };
 }
@@ -58,11 +66,32 @@ export default async function LocaleLayout({
   setRequestLocale(locale);
 
   const active: Locale = locale;
-  const [messages, settings] = await Promise.all([getMessages(), getSiteSettings()]);
+  const siteUrl = getSiteUrl();
+  const [messages, settings, meta] = await Promise.all([
+    getMessages(),
+    getSiteSettings(),
+    getTranslations({ locale: active, namespace: 'meta' }),
+  ]);
 
   return (
     <html lang={active} dir="ltr" className={`${inter.variable} ${fraunces.variable}`}>
       <body className="font-sans">
+        <script
+          type="application/ld+json"
+          // Only facts the site actually holds: name, URL, and the contact details the
+          // owner has filled in. No address, licence or rating is invented.
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              '@context': 'https://schema.org',
+              '@type': 'TravelAgency',
+              name: meta('siteName'),
+              url: siteUrl,
+              areaServed: 'Egypt',
+              ...(settings?.contactEmail ? { email: settings.contactEmail } : {}),
+              ...(settings?.whatsapp ? { telephone: settings.whatsapp } : {}),
+            }),
+          }}
+        />
         <NextIntlClientProvider messages={messages} locale={active}>
           <ToastProvider>
             <div className="flex min-h-screen flex-col">

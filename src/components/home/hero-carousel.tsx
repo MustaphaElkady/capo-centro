@@ -71,7 +71,17 @@ export function HeroCarousel({
           <div className="absolute inset-0 bg-brand-900/30 bg-gradient-to-r from-brand-900/85 via-brand-900/55 to-brand-900/15 rtl:bg-gradient-to-l" />
           <div className="container relative flex h-full flex-col justify-center">
             <div className="max-w-xl text-white">
-              <h1 className="font-serif text-[44px] font-medium leading-[48px] tracking-[-0.020em] text-cream md:text-display-xl md:leading-[58px]">{slide.title}</h1>
+              {index === 0 ? (
+                <h1 className="font-serif text-[44px] font-medium leading-[48px] tracking-[-0.020em] text-cream md:text-display-xl md:leading-[58px]">
+                  {slide.title}
+                </h1>
+              ) : (
+                // One h1 per page: the other slides stay visually identical but are not
+                // headings, so a screen reader and a crawler see a single document title.
+                <p className="font-serif text-[44px] font-medium leading-[48px] tracking-[-0.020em] text-cream md:text-display-xl md:leading-[58px]">
+                  {slide.title}
+                </p>
+              )}
               <p className="mt-4 max-w-lg text-lead text-cream/90">{slide.text}</p>
               <div className="mt-8 flex flex-wrap items-center gap-3">
                 <Link
