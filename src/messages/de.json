@@ -66,7 +66,7 @@
     "privacy": "Datenschutz",
     "terms": "Buchungsbedingungen",
     "rights": "Alle Rechte vorbehalten.",
-    "hours": "Support rund um die Uhr",
+    "hours": "Erreiche uns über WhatsApp",
     "address": "Corniche Road, Hurghada, Rotes Meer, Ägypten"
   },
   "forms": {
@@ -97,8 +97,8 @@
     "optional": "optional",
     "successTitle": "Anfrage erhalten",
     "dateUnavailable": "Dieses Datum ist für diese Tour nicht verfügbar. Bitte wählen Sie einen anderen Tag.",
-    "bookingSuccess": "Danke! Deine Buchungsanfrage ist eingegangen. Unser Team meldet sich innerhalb weniger Stunden mit Bestätigung und Zahlungsdetails.",
-    "contactSuccess": "Danke für deine Nachricht. Wir antworten in der Regel innerhalb eines Werktags.",
+    "bookingSuccess": "Danke! Deine Buchungsanfrage ist eingegangen. Wir melden uns mit Bestätigung und Zahlungsdetails.",
+    "contactSuccess": "Danke für deine Nachricht. Wir antworten so bald wie möglich.",
     "errorTitle": "Senden fehlgeschlagen",
     "errorText": "Die Anfrage konnte nicht gesendet werden. Bitte Verbindung prüfen und erneut versuchen oder uns per WhatsApp schreiben.",
     "guestsRange": "Zwischen 1 und 10 Gästen"
@@ -106,7 +106,7 @@
   "meta": {
     "siteName": "Capo Centro",
     "title": "Capo Centro | Touren am Roten Meer und Nil",
-    "description": "Schnorchel-, Tauch- und Kulturreisen in Kleingruppen in Marsa Alam, Hurghada und Luxor mit lizenzierten ägyptischen Guides."
+    "description": "Schnorchel-, Tauch- und Kulturreisen in Kleingruppen in Marsa Alam, Hurghada und Luxor mit einheimischen ägyptischen Guides."
   },
   "hero": {
     "badge": "Lizenzierter ägyptischer Veranstalter · seit 2009",
@@ -133,18 +133,17 @@
     "title": "Warum bei uns buchen",
     "subtitle": "Der Unterschied liegt in den Details, um die du dich nie kümmern musst.",
     "safety": "Sicherheit zuerst",
-    "safetyText": "Lizenzierte Boote, versicherter Transport und eine 24/7-Notfallnummer auf jeder Reise.",
-    "guides": "Lizenzierte Guides",
-    "guidesText": "Ägyptologen und PADI-Instruktoren — keine Freelancer, die am Tag selbst gesucht werden.",
-    "payment": "Sichere Zahlung",
-    "paymentText": "Karte, Überweisung oder PayPal. Du zahlst eine Anzahlung, den Rest bei Ankunft.",
-    "support": "24/7-Support",
+    "safetyText": "Kleine Gruppen und ein lokales Team, das du vor und während der Reise über WhatsApp erreichst.",
+    "guides": "Derselbe Guide von Anfang bis Ende",
+    "guidesText": "Wer auf deine erste Nachricht antwortet, empfängt dich auch und ist am Reisetag für dich erreichbar.",
+    "payment": "Klare Zahlungsbedingungen",
+    "paymentText": "Jede Reise zeigt Zahlungsmethoden, Anzahlung und Fälligkeit des Restbetrags, bevor du eine Anfrage sendest.",
+    "support": "Support über WhatsApp",
     "supportText": "Ein echter Mensch auf WhatsApp — vor, während und nach der Reise."
   },
   "reviews": {
     "title": "Was unsere Gäste sagen",
-    "subtitle": "Verifizierte Bewertungen von Reisenden, die direkt bei uns gebucht haben.",
-    "verified": "Verifizierte Buchung"
+    "subtitle": "Was Gäste nach der Reise mit uns sagen."
   },
   "faq": {
     "title": "Häufige Fragen",
@@ -156,7 +155,7 @@
     "q3": "Sind die Touren für Familien geeignet?",
     "a3": "Ja. Kinder ab 6 Jahren können schnorcheln, und die Luxor-Routen sind auch für Großeltern entspannt. Nenne uns beim Buchen die Alter — wir sorgen für Schwimmwesten, Kindersitze und ein ruhigeres Tempo.",
     "q4": "Brauche ich eine Kranken- oder Reiseversicherung?",
-    "a4": "Eine Reiseversicherung wird dringend empfohlen und ist zum Tauchen verpflichtend. Unsere Boote und Fahrzeuge sind versichert, das deckt aber keine medizinischen Kosten. Wir nennen dir gern eine Police, die Rotes-Meer-Tauchen einschließt."
+    "a4": "Eine Reiseversicherung wird dringend empfohlen und ist zum Tauchen verpflichtend. Prüfe, ob deine Police Tauchen im Roten Meer abdeckt, und frag uns, worauf du achten solltest."
   },
   "newsletter": {
     "title": "Das Rote Meer in deinem Postfach",
@@ -296,19 +295,19 @@
       "marsa-alam": "Flughafen Marsa Alam",
       "luxor": "Flughafen Luxor"
     },
-    "airportNote": "Alle drei Flughäfen werden täglich rund um die Uhr bedient.",
+    "airportNote": "Transfers von den Flughäfen Hurghada, Marsa Alam und Luxor. Frag uns nach den Zeiten, die zu deinem Flug passen.",
     "fleet": "Unsere Flotte",
     "upTo": "Bis zu {count} Personen",
     "oneWay": "einfache Fahrt",
     "bookTransfer": "Transfer buchen",
     "bookTransferSubtitle": "Sende die Details — wir antworten mit Fahrername und Abholzeit.",
     "whyTitle": "Warum mit uns",
-    "reliable": "Schnell & zuverlässig",
-    "reliableText": "Fahrer verfolgen deinen Flug und warten bei Verspätung.",
-    "pricing": "Faire Preise",
-    "pricingText": "Der angezeigte Preis ist der Endpreis, inklusive Maut und Parken.",
-    "availability": "Rund um die Uhr",
-    "availabilityText": "Nachtankünfte und frühe Abflüge kosten gleich viel.",
+    "reliable": "Flugzeiten",
+    "reliableText": "Sende uns deine Flugnummer — wir planen die Abholung nach der Ankunftszeit, die du uns nennst.",
+    "pricing": "Klare Preise",
+    "pricingText": "Der Transferpreis steht vor dem Absenden der Anfrage.",
+    "availability": "Späte Ankünfte",
+    "availabilityText": "Nenne uns deine Ankunftszeit — wir richten die Abholung danach.",
     "vehicle": "Fahrzeug"
   },
   "destinations": {
@@ -357,11 +356,11 @@
     "whatsapp": "WhatsApp",
     "address": "Büro",
     "hours": "Öffnungszeiten",
-    "hoursValue": "Mo–Sa 9:00–18:00 · Support 24/7",
+    "hoursValue": "Schreib uns auf WhatsApp",
     "formTitle": "Schreib uns",
     "formSubtitle": "Nenne Daten, Gruppengröße und was du sehen willst. Wir antworten mit einem Plan.",
     "messagePlaceholder": "Wir sind zwei Erwachsene und ein Kind und denken an die letzte Aprilwoche…",
-    "responseTime": "Durchschnittliche Antwortzeit: 3 Stunden"
+    "responseTime": "Wir antworten auf WhatsApp."
   },
   "faqPage": {
     "moreQuestions": "Weitere Fragen, die uns gestellt werden",
@@ -530,7 +529,7 @@
       "uploadError": "Upload fehlgeschlagen. Prüfe den Media-Bucket und die Supabase-Schlüssel.",
       "storageHint": "Uploads landen im öffentlichen Bucket `media` in Supabase Storage.",
       "localized": "Übersetzungen",
-      "localizedHint": "Jede Sprache ist Pflicht — die Website fällt nie auf Englisch zurück.",
+      "localizedHint": "Fülle jede Sprache aus, die erscheinen soll. Eine leere Sprache fällt für Besucher, die sie wählen, auf Englisch zurück.",
       "listTitle": "Titel",
       "listSlug": "Slug",
       "listPrice": "Preis",

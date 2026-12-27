@@ -183,7 +183,7 @@ export const admin = {
       uploadError: t("Upload failed. Check the media bucket and your Supabase keys.", "Caricamento non riuscito. Controlla il bucket media e le chiavi Supabase.", "Wgrywanie nie powiodło się. Sprawdź bucket mediów i klucze Supabase.", "Upload fehlgeschlagen. Prüfe den Media-Bucket und die Supabase-Schlüssel."),
       storageHint: t("Uploads go to the public `media` bucket in Supabase Storage.", "I caricamenti vanno nel bucket pubblico `media` di Supabase Storage.", "Pliki trafiają do publicznego bucketu `media` w Supabase Storage.", "Uploads landen im öffentlichen Bucket `media` in Supabase Storage."),
       localized: t("Translations", "Traduzioni", "Tłumaczenia", "Übersetzungen"),
-      localizedHint: t("Every language is required — the site never falls back to English.", "Ogni lingua è obbligatoria: il sito non ripiega mai sull'inglese.", "Każdy język jest wymagany — strona nie cofa się do angielskiego.", "Jede Sprache ist Pflicht — die Website fällt nie auf Englisch zurück."),
+      localizedHint: t("Fill every language you want shown. A language you leave blank falls back to English for visitors who choose it.", "Compila ogni lingua che vuoi mostrare. Una lingua lasciata vuota ripiega sull'inglese per chi la sceglie.", "Wypełnij każdy język, który ma być widoczny. Pusty język zastępowany jest angielskim dla osób, które go wybiorą.", "Fülle jede Sprache aus, die erscheinen soll. Eine leere Sprache fällt für Besucher, die sie wählen, auf Englisch zurück."),
       listTitle: t("Title", "Titolo", "Tytuł", "Titel"),
       listSlug: t("Slug", "Slug", "Slug", "Slug"),
       listPrice: t("Price", "Prezzo", "Cena", "Preis"),

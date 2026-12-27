@@ -153,7 +153,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
         <ReviewsCarousel
           reviews={reviews}
           locale={locale}
-          labels={{ verified: reviewsT('verified'), previous: t('hero.previous'), next: t('hero.next') }}
+          labels={{ previous: t('hero.previous'), next: t('hero.next') }}
         />
       </Section>
 

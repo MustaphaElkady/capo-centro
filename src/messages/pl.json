@@ -66,7 +66,7 @@
     "privacy": "Polityka prywatności",
     "terms": "Warunki rezerwacji",
     "rights": "Wszelkie prawa zastrzeżone.",
-    "hours": "Wsparcie 24/7",
+    "hours": "Napisz na WhatsAppie",
     "address": "Corniche Road, Hurghada, Morze Czerwone, Egipt"
   },
   "forms": {
@@ -97,8 +97,8 @@
     "optional": "opcjonalnie",
     "successTitle": "Zgłoszenie przyjęte",
     "dateUnavailable": "Ten termin nie jest dostępny dla tej wycieczki. Wybierz inny dzień.",
-    "bookingSuccess": "Dziękujemy! Twoja rezerwacja została przyjęta. Nasz zespół odpowie w ciągu kilku godzin z potwierdzeniem i danymi do płatności.",
-    "contactSuccess": "Dziękujemy za wiadomość. Zwykle odpowiadamy w ciągu jednego dnia roboczego.",
+    "bookingSuccess": "Dziękujemy! Twoja rezerwacja została przyjęta. Odpowiemy z potwierdzeniem i danymi do płatności.",
+    "contactSuccess": "Dziękujemy za wiadomość. Odpowiemy tak szybko, jak to możliwe.",
     "errorTitle": "Nie udało się wysłać",
     "errorText": "Nie udało się wysłać zgłoszenia. Sprawdź połączenie i spróbuj ponownie lub napisz na WhatsApp.",
     "guestsRange": "Od 1 do 10 gości"
@@ -106,7 +106,7 @@
   "meta": {
     "siteName": "Capo Centro",
     "title": "Capo Centro | Wycieczki nad Morze Czerwone i Nil",
-    "description": "Snorkeling, nurkowanie i wycieczki kulturowe w małych grupach w Marsa Alam, Hurghadzie i Luksorze z licencjonowanymi przewodnikami."
+    "description": "Snorkeling, nurkowanie i wycieczki kulturowe w małych grupach w Marsa Alam, Hurghadzie i Luksorze z lokalnymi egipskimi przewodnikami."
   },
   "hero": {
     "badge": "Licencjonowany operator egipski · od 2009",
@@ -133,18 +133,17 @@
     "title": "Dlaczego warto rezerwować u nas",
     "subtitle": "Różnica tkwi w szczegółach, o które nie musisz się martwić.",
     "safety": "Bezpieczeństwo przede wszystkim",
-    "safetyText": "Licencjonowane łodzie, ubezpieczony transport i całodobowa linia alarmowa na każdej wycieczce.",
-    "guides": "Licencjonowani przewodnicy",
-    "guidesText": "Przewodnicy egiptolodzy i instruktorzy PADI, a nie freelancerzy szukani w dniu wycieczki.",
-    "payment": "Bezpieczna płatność",
-    "paymentText": "Karta, przelew lub PayPal. Płacisz zaliczkę, resztę na miejscu.",
-    "support": "Wsparcie 24/7",
+    "safetyText": "Małe grupy i lokalny zespół dostępny na WhatsAppie przed wycieczką i w jej trakcie.",
+    "guides": "Ten sam przewodnik przez cały czas",
+    "guidesText": "Osoba, która odpowiada na Twoją pierwszą wiadomość, wita Cię na miejscu i odbiera wiadomości w dniu wycieczki.",
+    "payment": "Jasne warunki płatności",
+    "paymentText": "Każda strona wycieczki pokazuje metody płatności, zaliczkę i termin salda, zanim wyślesz zapytanie.",
+    "support": "Wsparcie na WhatsAppie",
     "supportText": "Prawdziwy człowiek na WhatsApp przed, w trakcie i po wycieczce."
   },
   "reviews": {
     "title": "Co mówią nasi goście",
-    "subtitle": "Zweryfikowane opinie podróżnych, którzy zarezerwowali bezpośrednio u nas.",
-    "verified": "Potwierdzona rezerwacja"
+    "subtitle": "Co mówią goście po podróży z nami."
   },
   "faq": {
     "title": "Najczęściej zadawane pytania",
@@ -156,7 +155,7 @@
     "q3": "Czy wycieczki są odpowiednie dla rodzin?",
     "a3": "Tak. Dzieci od 6 lat mogą snorklować, a trasy w Luksorze są spokojne również dla dziadków. Podaj nam wiek przy rezerwacji — przygotujemy kamizelki, foteliki i wolniejsze tempo.",
     "q4": "Czy potrzebuję ubezpieczenia zdrowotnego lub podróżnego?",
-    "a4": "Ubezpieczenie podróżne jest bardzo zalecane i obowiązkowe przy nurkowaniu. Nasze łodzie i pojazdy są ubezpieczone, ale to nie pokrywa Twoich kosztów leczenia. Wskażemy polisę obejmującą nurkowanie w Morzu Czerwonym."
+    "a4": "Ubezpieczenie podróżne jest bardzo zalecane i obowiązkowe przy nurkowaniu. Sprawdź, czy Twoja polisa obejmuje nurkowanie w Morzu Czerwonym, i zapytaj nas, na co zwrócić uwagę."
   },
   "newsletter": {
     "title": "Morze Czerwone w Twojej skrzynce",
@@ -296,19 +295,19 @@
       "marsa-alam": "Lotnisko Marsa Alam",
       "luxor": "Lotnisko Luksor"
     },
-    "airportNote": "Wszystkie trzy lotniska obsługujemy codziennie, całodobowo.",
+    "airportNote": "Transfery z lotnisk Hurghada, Marsa Alam i Luksor. Zapytaj o godziny dopasowane do Twojego lotu.",
     "fleet": "Nasza flota",
     "upTo": "Do {count} pasażerów",
     "oneWay": "w jedną stronę",
     "bookTransfer": "Zarezerwuj transfer",
     "bookTransferSubtitle": "Wyślij szczegóły — odpowiemy nazwiskiem kierowcy i godziną odbioru.",
     "whyTitle": "Dlaczego z nami",
-    "reliable": "Szybko i pewnie",
-    "reliableText": "Kierowcy śledzą Twój lot i czekają, jeśli wyląduje później.",
-    "pricing": "Konkurencyjne ceny",
-    "pricingText": "Cena, którą widzisz, jest ceną, którą płacisz — z opłatami i parkingiem.",
-    "availability": "Dostępność 24/7",
-    "availabilityText": "Przyloty nocne i wczesne odloty kosztują tyle samo.",
+    "reliable": "Godziny lotów",
+    "reliableText": "Wyślij numer lotu — zaplanujemy odbiór według podanej przez Ciebie godziny przylotu.",
+    "pricing": "Jasne ceny",
+    "pricingText": "Cena transferu jest widoczna, zanim wyślesz zapytanie.",
+    "availability": "Późne przyloty",
+    "availabilityText": "Podaj godzinę przylotu — dopasujemy do niej odbiór.",
     "vehicle": "Pojazd"
   },
   "destinations": {
@@ -357,11 +356,11 @@
     "whatsapp": "WhatsApp",
     "address": "Biuro",
     "hours": "Godziny otwarcia",
-    "hoursValue": "pon.–sob. 9:00–18:00 · wsparcie 24/7",
+    "hoursValue": "Napisz do nas na WhatsAppie",
     "formTitle": "Napisz do nas",
     "formSubtitle": "Podaj daty, liczbę osób i co chcesz zobaczyć. Odpowiemy planem.",
     "messagePlaceholder": "Jesteśmy we dwoje z dzieckiem, myślimy o ostatnim tygodniu kwietnia…",
-    "responseTime": "Średni czas odpowiedzi: 3 godziny"
+    "responseTime": "Odpowiadamy na WhatsAppie."
   },
   "faqPage": {
     "moreQuestions": "Inne pytania, które dostajemy",
@@ -530,7 +529,7 @@
       "uploadError": "Wgrywanie nie powiodło się. Sprawdź bucket mediów i klucze Supabase.",
       "storageHint": "Pliki trafiają do publicznego bucketu `media` w Supabase Storage.",
       "localized": "Tłumaczenia",
-      "localizedHint": "Każdy język jest wymagany — strona nie cofa się do angielskiego.",
+      "localizedHint": "Wypełnij każdy język, który ma być widoczny. Pusty język zastępowany jest angielskim dla osób, które go wybiorą.",
       "listTitle": "Tytuł",
       "listSlug": "Slug",
       "listPrice": "Cena",

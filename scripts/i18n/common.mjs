@@ -68,7 +68,7 @@ export const common = {
     privacy: t("Privacy Policy", "Privacy", "Polityka prywatności", "Datenschutz"),
     terms: t("Booking Terms", "Condizioni di prenotazione", "Warunki rezerwacji", "Buchungsbedingungen"),
     rights: t("All rights reserved.", "Tutti i diritti riservati.", "Wszelkie prawa zastrzeżone.", "Alle Rechte vorbehalten."),
-    hours: t("Support available 24/7", "Assistenza 24/7", "Wsparcie 24/7", "Support rund um die Uhr"),
+    hours: t("Reach us on WhatsApp", "Scrivici su WhatsApp", "Napisz na WhatsAppie", "Erreiche uns über WhatsApp"),
     address: t("Corniche Road, Hurghada, Red Sea, Egypt", "Corniche Road, Hurghada, Mar Rosso, Egitto", "Corniche Road, Hurghada, Morze Czerwone, Egipt", "Corniche Road, Hurghada, Rotes Meer, Ägypten"),
   },
   forms: {
@@ -111,8 +111,8 @@ export const common = {
       "Ten termin nie jest dostępny dla tej wycieczki. Wybierz inny dzień.",
       "Dieses Datum ist für diese Tour nicht verfügbar. Bitte wählen Sie einen anderen Tag."
     ),
-    bookingSuccess: t("Thank you! Your booking request is in. Our team replies within a few hours with confirmation and payment details.", "Grazie! La tua richiesta di prenotazione è arrivata. Il nostro team risponde entro poche ore con conferma e dettagli di pagamento.", "Dziękujemy! Twoja rezerwacja została przyjęta. Nasz zespół odpowie w ciągu kilku godzin z potwierdzeniem i danymi do płatności.", "Danke! Deine Buchungsanfrage ist eingegangen. Unser Team meldet sich innerhalb weniger Stunden mit Bestätigung und Zahlungsdetails."),
-    contactSuccess: t("Thanks for writing to us. We usually answer within one business day.", "Grazie per averci scritto. Di solito rispondiamo entro un giorno lavorativo.", "Dziękujemy za wiadomość. Zwykle odpowiadamy w ciągu jednego dnia roboczego.", "Danke für deine Nachricht. Wir antworten in der Regel innerhalb eines Werktags."),
+    bookingSuccess: t("Thank you! Your booking request is in. We will reply with confirmation and payment details.", "Grazie! La tua richiesta di prenotazione è arrivata. Ti risponderemo con conferma e dettagli di pagamento.", "Dziękujemy! Twoja rezerwacja została przyjęta. Odpowiemy z potwierdzeniem i danymi do płatności.", "Danke! Deine Buchungsanfrage ist eingegangen. Wir melden uns mit Bestätigung und Zahlungsdetails."),
+    contactSuccess: t("Thanks for writing to us. We will answer as soon as we can.", "Grazie per averci scritto. Risponderemo il prima possibile.", "Dziękujemy za wiadomość. Odpowiemy tak szybko, jak to możliwe.", "Danke für deine Nachricht. Wir antworten so bald wie möglich."),
     errorTitle: t("Could not send", "Invio non riuscito", "Nie udało się wysłać", "Senden fehlgeschlagen"),
     errorText: t("The request did not go through. Please check your connection and try again, or message us on WhatsApp.", "La richiesta non è andata a buon fine. Controlla la connessione e riprova, oppure scrivici su WhatsApp.", "Nie udało się wysłać zgłoszenia. Sprawdź połączenie i spróbuj ponownie lub napisz na WhatsApp.", "Die Anfrage konnte nicht gesendet werden. Bitte Verbindung prüfen und erneut versuchen oder uns per WhatsApp schreiben."),
     guestsRange: t("Between 1 and 10 guests", "Da 1 a 10 ospiti", "Od 1 do 10 gości", "Zwischen 1 und 10 Gästen"),

@@ -14,7 +14,7 @@ export function ReviewsCarousel({
 }: {
   reviews: Review[];
   locale: Locale;
-  labels: { verified: string; previous: string; next: string };
+  labels: { previous: string; next: string };
 }) {
   const [index, setIndex] = useState(0);
   if (reviews.length === 0) return null;
@@ -34,7 +34,6 @@ export function ReviewsCarousel({
               <div className="flex items-center justify-between">
                 <div>
                   <p className="font-semibold text-brand-900">{review.author_name}</p>
-                  <p className="text-xs text-slate-500">{labels.verified}</p>
                 </div>
                 <Stars rating={review.rating} />
               </div>

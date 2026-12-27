@@ -66,7 +66,7 @@
     "privacy": "Privacy",
     "terms": "Condizioni di prenotazione",
     "rights": "Tutti i diritti riservati.",
-    "hours": "Assistenza 24/7",
+    "hours": "Scrivici su WhatsApp",
     "address": "Corniche Road, Hurghada, Mar Rosso, Egitto"
   },
   "forms": {
@@ -97,8 +97,8 @@
     "optional": "facoltativo",
     "successTitle": "Richiesta ricevuta",
     "dateUnavailable": "Questa data non è disponibile per questo tour. Scegli un altro giorno.",
-    "bookingSuccess": "Grazie! La tua richiesta di prenotazione è arrivata. Il nostro team risponde entro poche ore con conferma e dettagli di pagamento.",
-    "contactSuccess": "Grazie per averci scritto. Di solito rispondiamo entro un giorno lavorativo.",
+    "bookingSuccess": "Grazie! La tua richiesta di prenotazione è arrivata. Ti risponderemo con conferma e dettagli di pagamento.",
+    "contactSuccess": "Grazie per averci scritto. Risponderemo il prima possibile.",
     "errorTitle": "Invio non riuscito",
     "errorText": "La richiesta non è andata a buon fine. Controlla la connessione e riprova, oppure scrivici su WhatsApp.",
     "guestsRange": "Da 1 a 10 ospiti"
@@ -106,7 +106,7 @@
   "meta": {
     "siteName": "Capo Centro",
     "title": "Capo Centro | Tour Mar Rosso e Nilo",
-    "description": "Tour di snorkeling, immersioni e cultura in piccoli gruppi a Marsa Alam, Hurghada e Luxor con guide egiziane autorizzate."
+    "description": "Tour di snorkeling, immersioni e cultura in piccoli gruppi a Marsa Alam, Hurghada e Luxor con guide egiziane locali."
   },
   "hero": {
     "badge": "Operatore egiziano autorizzato · Dal 2009",
@@ -133,18 +133,17 @@
     "title": "Perché prenotare con noi",
     "subtitle": "La differenza sta nei dettagli di cui non devi preoccuparti.",
     "safety": "Prima la sicurezza",
-    "safetyText": "Barche autorizzate, trasporti assicurati e linea di emergenza 24/7 in ogni viaggio.",
-    "guides": "Guide autorizzate",
-    "guidesText": "Guide egittologi e istruttori PADI, non freelancer reclutati sul momento.",
-    "payment": "Pagamento sicuro",
-    "paymentText": "Carta, bonifico o PayPal. Paghi un acconto e il saldo all'arrivo.",
-    "support": "Assistenza 24/7",
+    "safetyText": "Gruppi piccoli e un team locale raggiungibile su WhatsApp prima e durante il viaggio.",
+    "guides": "La stessa guida dall'inizio alla fine",
+    "guidesText": "Chi risponde al tuo primo messaggio è la persona che ti accoglie e quella a cui scrivi il giorno stesso.",
+    "payment": "Condizioni di pagamento chiare",
+    "paymentText": "Ogni pagina tour mostra i metodi di pagamento, l'acconto e la data del saldo prima che tu invii la richiesta.",
+    "support": "Assistenza su WhatsApp",
     "supportText": "Una persona reale su WhatsApp prima, durante e dopo il viaggio."
   },
   "reviews": {
     "title": "Cosa dicono i nostri ospiti",
-    "subtitle": "Recensioni verificate di viaggiatori che hanno prenotato direttamente con noi.",
-    "verified": "Prenotazione verificata"
+    "subtitle": "Cosa dicono gli ospiti dopo aver viaggiato con noi."
   },
   "faq": {
     "title": "Domande frequenti",
@@ -156,7 +155,7 @@
     "q3": "I tour sono adatti alle famiglie?",
     "a3": "Sì. I bambini dai 6 anni possono fare snorkeling e gli itinerari di Luxor sono tranquilli anche per i nonni. Indicaci le età in fase di prenotazione: prepariamo giubbotti, seggiolini e ritmi più lenti.",
     "q4": "Serve un'assicurazione sanitaria o di viaggio?",
-    "a4": "L'assicurazione di viaggio è fortemente consigliata e obbligatoria per le immersioni. Le nostre barche e i veicoli sono assicurati, ma questo non copre le spese mediche. Possiamo indicarti una polizza che copre le immersioni nel Mar Rosso."
+    "a4": "L'assicurazione di viaggio è fortemente consigliata e obbligatoria per le immersioni. Verifica che la tua polizza copra le immersioni nel Mar Rosso e chiedici cosa controllare."
   },
   "newsletter": {
     "title": "Il Mar Rosso nella tua inbox",
@@ -296,19 +295,19 @@
       "marsa-alam": "Aeroporto di Marsa Alam",
       "luxor": "Aeroporto di Luxor"
     },
-    "airportNote": "Tutti e tre gli aeroporti sono coperti ogni giorno, 24 ore su 24.",
+    "airportNote": "Trasferimenti dagli aeroporti di Hurghada, Marsa Alam e Luxor. Chiedici gli orari adatti al tuo volo.",
     "fleet": "La nostra flotta",
     "upTo": "Fino a {count} passeggeri",
     "oneWay": "sola andata",
     "bookTransfer": "Prenota il transfer",
     "bookTransferSubtitle": "Invia i dettagli: rispondiamo con nome dell'autista e orario di ritiro.",
     "whyTitle": "Perché viaggiare con noi",
-    "reliable": "Veloce e affidabile",
-    "reliableText": "Gli autisti seguono il tuo volo e aspettano se atterra in ritardo.",
-    "pricing": "Prezzi competitivi",
-    "pricingText": "Il prezzo che vedi è quello che paghi, pedaggi e parcheggio inclusi.",
-    "availability": "Disponibilità 24/7",
-    "availabilityText": "Arrivi notturni e partenze all'alba hanno lo stesso prezzo.",
+    "reliable": "Orari dei voli",
+    "reliableText": "Inviami il numero del volo: organizziamo il ritiro in base all'orario di arrivo che ci indichi.",
+    "pricing": "Prezzi chiari",
+    "pricingText": "Il prezzo del trasferimento è indicato prima che tu invii la richiesta.",
+    "availability": "Arrivi a tarda ora",
+    "availabilityText": "Dicci a che ora atterri e organizziamo il ritiro di conseguenza.",
     "vehicle": "Veicolo"
   },
   "destinations": {
@@ -357,11 +356,11 @@
     "whatsapp": "WhatsApp",
     "address": "Ufficio",
     "hours": "Orari",
-    "hoursValue": "Lun–Sab 9:00–18:00 · assistenza 24/7",
+    "hoursValue": "Scrivici su WhatsApp",
     "formTitle": "Scrivici",
     "formSubtitle": "Dicci date, numero di persone e cosa vuoi vedere. Rispondiamo con un programma.",
     "messagePlaceholder": "Siamo due adulti e un bambino, pensiamo all'ultima settimana di aprile…",
-    "responseTime": "Tempo medio di risposta: 3 ore"
+    "responseTime": "Rispondiamo su WhatsApp."
   },
   "faqPage": {
     "moreQuestions": "Altre domande che ci fanno",
@@ -530,7 +529,7 @@
       "uploadError": "Caricamento non riuscito. Controlla il bucket media e le chiavi Supabase.",
       "storageHint": "I caricamenti vanno nel bucket pubblico `media` di Supabase Storage.",
       "localized": "Traduzioni",
-      "localizedHint": "Ogni lingua è obbligatoria: il sito non ripiega mai sull'inglese.",
+      "localizedHint": "Compila ogni lingua che vuoi mostrare. Una lingua lasciata vuota ripiega sull'inglese per chi la sceglie.",
       "listTitle": "Titolo",
       "listSlug": "Slug",
       "listPrice": "Prezzo",
