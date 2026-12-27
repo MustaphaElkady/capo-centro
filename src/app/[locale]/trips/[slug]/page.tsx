@@ -104,11 +104,11 @@ export default async function TripPage({
               captions={trip.images_alt ?? null}
               title={title}
               labels={{
-                open: t('galleryOpen'),
+                open: t('galleryOpen', { count: trip.images?.length ?? 0 }),
                 close: t('galleryClose'),
                 next: t('galleryNext'),
                 previous: t('galleryPrevious'),
-                counter: (index: number, total: number) => t('galleryCounter', { index, total }),
+                counterTemplate: t('galleryCounter', { index: '{index}', total: '{total}' }),
               }}
             />
 

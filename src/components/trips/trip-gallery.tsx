@@ -22,7 +22,8 @@ export function TripGallery({
   images: string[];
   captions?: (string | null)[] | null;
   title: string;
-  labels: { open: string; close: string; next: string; previous: string; counter: (index: number, total: number) => string };
+  /** Plain strings only: a function cannot cross the server/client boundary. */
+  labels: { open: string; close: string; next: string; previous: string; counterTemplate: string };
 }) {
   const photos = images.filter(Boolean);
   const [open, setOpen] = useState(false);
@@ -87,7 +88,7 @@ export function TripGallery({
           className="absolute bottom-3 end-3 inline-flex items-center gap-2 rounded-full bg-white/95 px-4 py-2 text-xs font-semibold text-brand-900 shadow-sm backdrop-blur transition hover:bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-600"
         >
           <Images className="h-4 w-4" aria-hidden />
-          {labels.open.replace('{count}', String(photos.length))}
+          {labels.open}
         </button>
       </div>
 
@@ -117,7 +118,7 @@ export function TripGallery({
         >
           <div className="flex items-center justify-between gap-4">
             <p className="text-sm font-medium text-white/80">
-              {labels.counter(index + 1, photos.length)}
+              {labels.counterTemplate.replace('{index}', String(index + 1)).replace('{total}', String(photos.length))}
             </p>
             <button
               ref={closeRef}
