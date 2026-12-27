@@ -98,6 +98,8 @@
     "successTitle": "Richiesta ricevuta",
     "dateUnavailable": "Questa data non è disponibile per questo tour. Scegli un altro giorno.",
     "bookingSuccess": "Grazie! La tua richiesta di prenotazione è arrivata. Ti risponderemo con conferma e dettagli di pagamento.",
+    "capacityError": "Quella partenza è al completo per le date scelte. Invia la richiesta e ti proporremo l'alternativa più vicina.",
+    "rateLimitError": "Troppe richieste da questa connessione. Riprova tra poco.",
     "contactSuccess": "Grazie per averci scritto. Risponderemo il prima possibile.",
     "errorTitle": "Invio non riuscito",
     "errorText": "La richiesta non è andata a buon fine. Controlla la connessione e riprova, oppure scrivici su WhatsApp.",

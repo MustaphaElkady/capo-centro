@@ -98,6 +98,8 @@
     "successTitle": "Anfrage erhalten",
     "dateUnavailable": "Dieses Datum ist für diese Tour nicht verfügbar. Bitte wählen Sie einen anderen Tag.",
     "bookingSuccess": "Danke! Deine Buchungsanfrage ist eingegangen. Wir melden uns mit Bestätigung und Zahlungsdetails.",
+    "capacityError": "Diese Abfahrt ist für die gewählten Daten ausgebucht. Sende die Anfrage, wir schlagen die nächstmögliche Alternative vor.",
+    "rateLimitError": "Zu viele Anfragen von dieser Verbindung. Bitte versuche es gleich noch einmal.",
     "contactSuccess": "Danke für deine Nachricht. Wir antworten so bald wie möglich.",
     "errorTitle": "Senden fehlgeschlagen",
     "errorText": "Die Anfrage konnte nicht gesendet werden. Bitte Verbindung prüfen und erneut versuchen oder uns per WhatsApp schreiben.",

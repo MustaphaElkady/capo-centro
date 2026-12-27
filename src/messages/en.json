@@ -98,6 +98,8 @@
     "successTitle": "Request received",
     "dateUnavailable": "That date is not available for this trip. Please pick another day.",
     "bookingSuccess": "Thank you! Your booking request is in. We will reply with confirmation and payment details.",
+    "capacityError": "That departure is full for the dates you chose. Send the request and we will offer the nearest alternative.",
+    "rateLimitError": "Too many requests from this connection. Please try again in a little while.",
     "contactSuccess": "Thanks for writing to us. We will answer as soon as we can.",
     "errorTitle": "Could not send",
     "errorText": "The request did not go through. Please check your connection and try again, or message us on WhatsApp.",

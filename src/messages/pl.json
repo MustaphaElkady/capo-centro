@@ -98,6 +98,8 @@
     "successTitle": "Zgłoszenie przyjęte",
     "dateUnavailable": "Ten termin nie jest dostępny dla tej wycieczki. Wybierz inny dzień.",
     "bookingSuccess": "Dziękujemy! Twoja rezerwacja została przyjęta. Odpowiemy z potwierdzeniem i danymi do płatności.",
+    "capacityError": "Ten termin jest pełny w wybranych terminach. Wyślij zapytanie, a zaproponujemy najbliższy możliwy termin.",
+    "rateLimitError": "Zbyt wiele zgłoszeń z tego połączenia. Spróbuj ponownie za chwilę.",
     "contactSuccess": "Dziękujemy za wiadomość. Odpowiemy tak szybko, jak to możliwe.",
     "errorTitle": "Nie udało się wysłać",
     "errorText": "Nie udało się wysłać zgłoszenia. Sprawdź połączenie i spróbuj ponownie lub napisz na WhatsApp.",

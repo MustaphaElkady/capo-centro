@@ -112,6 +112,18 @@ export const common = {
       "Dieses Datum ist für diese Tour nicht verfügbar. Bitte wählen Sie einen anderen Tag."
     ),
     bookingSuccess: t("Thank you! Your booking request is in. We will reply with confirmation and payment details.", "Grazie! La tua richiesta di prenotazione è arrivata. Ti risponderemo con conferma e dettagli di pagamento.", "Dziękujemy! Twoja rezerwacja została przyjęta. Odpowiemy z potwierdzeniem i danymi do płatności.", "Danke! Deine Buchungsanfrage ist eingegangen. Wir melden uns mit Bestätigung und Zahlungsdetails."),
+    capacityError: t(
+      "That departure is full for the dates you chose. Send the request and we will offer the nearest alternative.",
+      "Quella partenza è al completo per le date scelte. Invia la richiesta e ti proporremo l'alternativa più vicina.",
+      "Ten termin jest pełny w wybranych terminach. Wyślij zapytanie, a zaproponujemy najbliższy możliwy termin.",
+      "Diese Abfahrt ist für die gewählten Daten ausgebucht. Sende die Anfrage, wir schlagen die nächstmögliche Alternative vor."
+    ),
+    rateLimitError: t(
+      "Too many requests from this connection. Please try again in a little while.",
+      "Troppe richieste da questa connessione. Riprova tra poco.",
+      "Zbyt wiele zgłoszeń z tego połączenia. Spróbuj ponownie za chwilę.",
+      "Zu viele Anfragen von dieser Verbindung. Bitte versuche es gleich noch einmal."
+    ),
     contactSuccess: t("Thanks for writing to us. We will answer as soon as we can.", "Grazie per averci scritto. Risponderemo il prima possibile.", "Dziękujemy za wiadomość. Odpowiemy tak szybko, jak to możliwe.", "Danke für deine Nachricht. Wir antworten so bald wie möglich."),
     errorTitle: t("Could not send", "Invio non riuscito", "Nie udało się wysłać", "Senden fehlgeschlagen"),
     errorText: t("The request did not go through. Please check your connection and try again, or message us on WhatsApp.", "La richiesta non è andata a buon fine. Controlla la connessione e riprova, oppure scrivici su WhatsApp.", "Nie udało się wysłać zgłoszenia. Sprawdź połączenie i spróbuj ponownie lub napisz na WhatsApp.", "Die Anfrage konnte nicht gesendet werden. Bitte Verbindung prüfen und erneut versuchen oder uns per WhatsApp schreiben."),

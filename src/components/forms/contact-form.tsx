@@ -39,6 +39,8 @@ export function ContactForm() {
       push(t('successTitle'), 'success');
     } else if (result.error === 'unconfigured') {
       push(t('errorTitle') + ' — Supabase is not configured (demo mode).', 'error');
+    } else if (result.error === 'rate_limited') {
+      push(t('rateLimitError'), 'error');
     } else {
       push(t('errorText'), 'error');
     }

@@ -108,6 +108,10 @@ export function BookingForm({
       push(t('successTitle'), 'success');
     } else if (result.error === 'unconfigured') {
       push(t('errorTitle') + ' — Supabase is not configured (demo mode).', 'error');
+    } else if (result.error === 'capacity') {
+      push(t('capacityError'), 'error');
+    } else if (result.error === 'rate_limited') {
+      push(t('rateLimitError'), 'error');
     } else {
       push(t('errorText'), 'error');
     }
