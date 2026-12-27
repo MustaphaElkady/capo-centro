@@ -5,7 +5,7 @@ import type { SupabaseClient } from '@supabase/supabase-js';
 import { createClient } from '@/lib/supabase/server';
 import { getAdminUser } from '@/lib/admin-guard';
 import { createAdminClient } from '@/lib/supabase/admin';
-import { faqSchema, hotelSchema, postSchema, tripSchema, vehicleSchema } from '@/lib/validation';
+import { faqSchema, hotelSchema, postSchema, settingsSchema, tripSchema, vehicleSchema } from '@/lib/validation';
 import type { BookingStatus } from '@/lib/types';
 
 export type { EntityTable };
@@ -74,6 +74,28 @@ export async function updateBookingStatus(id: string, status: BookingStatus): Pr
     const { error } = await supabase.from('bookings').update({ status }).eq('id', id);
     if (error) return { ok: false, error: error.message };
     revalidatePath('/[locale]/admin', 'layout');
+    return { ok: true };
+  } catch (error) {
+    return { ok: false, error: error instanceof Error ? error.message : 'Unknown error' };
+  }
+}
+
+/**
+ * Brief items 1, 2, 4 and 5. One row, id = 1. Empty fields are stored as null so
+ * "not supplied" stays one value, and the site keeps hiding anything null.
+ */
+export async function saveSettings(input: unknown): Promise<AdminResult> {
+  try {
+    const supabase = await requireAdmin();
+    const parsed = settingsSchema.safeParse(input);
+    if (!parsed.success) {
+      return { ok: false, error: parsed.error.issues[0]?.message ?? 'Invalid data' };
+    }
+    const { error } = await supabase
+      .from('site_settings')
+      .upsert({ id: 1, ...parsed.data, updated_at: new Date().toISOString() }, { onConflict: 'id' });
+    if (error) return { ok: false, error: error.message };
+    revalidatePath('/[locale]', 'layout');
     return { ok: true };
   } catch (error) {
     return { ok: false, error: error instanceof Error ? error.message : 'Unknown error' };

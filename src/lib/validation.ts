@@ -238,3 +238,19 @@ export const faqSchema = z.object({
   status: z.enum(['draft', 'approved']),
   source: z.enum(['whatsapp', 'manual']),
 });
+
+/** Brief items 1, 2, 4 and 5: the company facts only the owner can supply. */
+export const settingsSchema = z.object({
+  legal_name_en: optionalText(160),
+  legal_name_ar: optionalText(160),
+  license_number: optionalText(80),
+  emergency_phone: optionalText(40),
+  emergency_24_7: z.coerce.boolean().optional(),
+  contact_email: z.preprocess(
+    blankToNull,
+    z.string().email().max(160).nullable().optional()
+  ),
+  whatsapp: optionalText(40),
+});
+
+export type SettingsInput = z.infer<typeof settingsSchema>;

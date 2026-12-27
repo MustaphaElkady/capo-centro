@@ -55,6 +55,8 @@
     "daysCount": "{count, plural, one {# Tag} other {# Tage}}"
   },
   "footer": {
+    "emergency247": "24/7",
+    "license": "Tourismuslizenz",
     "about": "Lizenzierter ägyptischer Reiseveranstalter mit Sitz in Hurghada: Kleingruppenreisen, Tauchwochen und Nilrouten zwischen Rotem Meer und Oberägypten.",
     "quickLinks": "Schnellzugriff",
     "support": "Hilfe",
@@ -393,8 +395,26 @@
       "messages": "Nachrichten",
       "newsletter": "Abonnenten",
       "faq": "FAQ",
+      "settings": "Einstellungen",
       "backToSite": "Zur Website",
       "signOut": "Abmelden"
+    },
+    "settings": {
+      "title": "Firmendaten",
+      "subtitle": "Was Sie hier eingeben, erscheint auf der Website. Leere Felder bleiben verborgen: Lizenznummer, Notrufnummer und E-Mail werden nie erfunden.",
+      "legalNameEn": "Offizieller Name (Englisch)",
+      "legalNameAr": "Offizieller Name (Arabisch)",
+      "legalNameArHint": "Wird von rechts nach links angezeigt. Bestätigen Sie die eingetragene Form mit Ihren Unterlagen.",
+      "licenseNumber": "Lizenznummer des Tourismusministeriums",
+      "licenseHint": "Leer lassen, bis die geprüfte Nummer vorliegt. Sie erscheint im Footer und auf der Kontaktseite.",
+      "emergencyPhone": "Notrufnummer",
+      "emergency247": "Diese Nummer ist rund um die Uhr besetzt",
+      "emergencyHint": "Erscheint als Direktwahl auf der Kontaktseite. Das 24/7-Label nur mit gesetztem Haken.",
+      "contactEmail": "Kontakt-E-Mail",
+      "whatsapp": "WhatsApp-Nummer",
+      "save": "Speichern",
+      "saving": "Wird gespeichert...",
+      "saved": "Gespeichert"
     },
     "login": {
       "title": "Anmeldung zur Verwaltung",

@@ -55,6 +55,8 @@
     "daysCount": "{count, plural, one {# giorno} other {# giorni}}"
   },
   "footer": {
+    "emergency247": "24/7",
+    "license": "Licenza turistica",
     "about": "Tour operator egiziano con licenza, con sede a Hurghada: viaggi in piccoli gruppi, settimane subacquee e itinerari sul Nilo tra Mar Rosso e Alto Egitto.",
     "quickLinks": "Link rapidi",
     "support": "Assistenza",
@@ -393,8 +395,26 @@
       "messages": "Messaggi",
       "newsletter": "Iscritti",
       "faq": "FAQ",
+      "settings": "Impostazioni",
       "backToSite": "Torna al sito",
       "signOut": "Esci"
+    },
+    "settings": {
+      "title": "Dati aziendali",
+      "subtitle": "Ciò che inserisci qui compare sul sito. Ciò che resta vuoto resta nascosto: nessun numero di licenza, linea di emergenza o email viene inventato.",
+      "legalNameEn": "Ragione sociale (inglese)",
+      "legalNameAr": "Ragione sociale (arabo)",
+      "legalNameArHint": "Mostrato da destra a sinistra. Conferma la forma registrata con i documenti.",
+      "licenseNumber": "Numero di licenza del Ministero del Turismo",
+      "licenseHint": "Lascia vuoto finché non hai il numero verificato. Compare nel footer e nella pagina contatti.",
+      "emergencyPhone": "Numero di emergenza",
+      "emergency247": "Questa linea è attiva 24/7",
+      "emergencyHint": "Mostrato come chiamata rapida nella pagina contatti. L'etichetta 24/7 appare solo se la casella è spuntata.",
+      "contactEmail": "Email di contatto",
+      "whatsapp": "Numero WhatsApp",
+      "save": "Salva",
+      "saving": "Salvataggio...",
+      "saved": "Salvato"
     },
     "login": {
       "title": "Accedi all'area admin",

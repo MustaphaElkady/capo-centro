@@ -4,8 +4,9 @@ import Image from 'next/image';
 import { Facebook, Instagram, Mail, MapPin, Phone } from 'lucide-react';
 import { contact } from '@/lib/site';
 import type { Locale } from '@/i18n/routing';
+import type { ResolvedSettings } from '@/lib/settings';
 
-export function Footer({ locale }: { locale: Locale }) {
+export function Footer({ locale, settings }: { locale: Locale; settings?: ResolvedSettings }) {
   const t = useTranslations('footer');
   const nav = useTranslations('nav');
 
@@ -60,6 +61,15 @@ export function Footer({ locale }: { locale: Locale }) {
               <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-brand-500" aria-hidden />
               <span>{t('address')}</span>
             </li>
+            {settings?.emergencyPhone ? (
+              <li className="flex items-start gap-2">
+                <Phone className="mt-0.5 h-4 w-4 shrink-0 text-brand-500" aria-hidden />
+                <a href={`tel:${settings.emergencyPhone.replace(/\s/g, '')}`} dir="ltr" className="hover:text-brand-700">
+                  {settings.emergencyPhone}
+                  {settings.emergency247 ? ` · ${t('emergency247')}` : ''}
+                </a>
+              </li>
+            ) : null}
           </ul>
           <p className="mt-4 text-small text-brand-200">{t('hours')}</p>
         </div>
@@ -68,7 +78,10 @@ export function Footer({ locale }: { locale: Locale }) {
       <div className="border-t border-cream/15">
         <div className="mx-auto flex max-w-container flex-col items-center justify-between gap-2 px-6 py-5 text-small text-brand-200 sm:flex-row lg:px-8">
           <p>© {new Date().getFullYear()} Capo Centro. {t('rights')}</p>
-          <p>Capo Centro · Red Sea, Egypt</p>
+          <p>
+            Capo Centro · Red Sea, Egypt
+            {settings?.licenseNumber ? ` · ${t('license')} ${settings.licenseNumber}` : ''}
+          </p>
         </div>
       </div>
     </footer>

@@ -57,6 +57,8 @@ export const common = {
     daysCount: t("{count, plural, one {# day} other {# days}}", "{count, plural, one {# giorno} other {# giorni}}", "{count, plural, one {# dzień} few {# dni} many {# dni} other {# dnia}}", "{count, plural, one {# Tag} other {# Tage}}"),
   },
   footer: {
+    emergency247: t("24/7", "24/7", "24/7", "24/7"),
+    license: t("Tourism license", "Licenza turistica", "Licencja turystyczna", "Tourismuslizenz"),
     about: t("Licensed Egyptian tour operator based in Hurghada, running small-group trips, dive weeks and Nile itineraries across the Red Sea and Upper Egypt.", "Tour operator egiziano con licenza, con sede a Hurghada: viaggi in piccoli gruppi, settimane subacquee e itinerari sul Nilo tra Mar Rosso e Alto Egitto.", "Licencjonowany egipski touroperator z siedzibą w Hurghadzie: wycieczki w małych grupach, tygodnie nurkowe i rejsy po Nilu od Morza Czerwonego po Górny Egipt.", "Lizenzierter ägyptischer Reiseveranstalter mit Sitz in Hurghada: Kleingruppenreisen, Tauchwochen und Nilrouten zwischen Rotem Meer und Oberägypten."),
     quickLinks: t("Quick Links", "Link rapidi", "Szybkie linki", "Schnellzugriff"),
     support: t("Support", "Assistenza", "Pomoc", "Hilfe"),

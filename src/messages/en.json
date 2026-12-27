@@ -55,6 +55,8 @@
     "daysCount": "{count, plural, one {# day} other {# days}}"
   },
   "footer": {
+    "emergency247": "24/7",
+    "license": "Tourism license",
     "about": "Licensed Egyptian tour operator based in Hurghada, running small-group trips, dive weeks and Nile itineraries across the Red Sea and Upper Egypt.",
     "quickLinks": "Quick Links",
     "support": "Support",
@@ -393,8 +395,26 @@
       "messages": "Messages",
       "newsletter": "Subscribers",
       "faq": "FAQ",
+      "settings": "Settings",
       "backToSite": "Back to site",
       "signOut": "Sign out"
+    },
+    "settings": {
+      "title": "Company details",
+      "subtitle": "What you type here appears on the site. Anything left empty stays hidden: no license number, emergency line or email is ever invented.",
+      "legalNameEn": "Official name (English)",
+      "legalNameAr": "Official name (Arabic)",
+      "legalNameArHint": "Shown right-to-left. Confirm the registered form with your registration papers.",
+      "licenseNumber": "Ministry of Tourism license number",
+      "licenseHint": "Leave empty until you have the verified number. It is shown in the footer and on the contact page.",
+      "emergencyPhone": "Emergency number",
+      "emergency247": "This line is answered 24/7",
+      "emergencyHint": "Shown as tap-to-call on the contact page. The 24/7 label only appears when the box is ticked.",
+      "contactEmail": "Contact email",
+      "whatsapp": "WhatsApp number",
+      "save": "Save",
+      "saving": "Saving...",
+      "saved": "Saved"
     },
     "login": {
       "title": "Sign in to the admin",

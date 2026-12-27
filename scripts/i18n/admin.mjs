@@ -13,8 +13,46 @@ export const admin = {
       messages: t("Messages", "Messaggi", "Wiadomości", "Nachrichten"),
       newsletter: t("Subscribers", "Iscritti", "Subskrybenci", "Abonnenten"),
       faq: t("FAQ", "FAQ", "FAQ", "FAQ"),
+      settings: t("Settings", "Impostazioni", "Ustawienia", "Einstellungen"),
       backToSite: t("Back to site", "Torna al sito", "Powrót na stronę", "Zur Website"),
       signOut: t("Sign out", "Esci", "Wyloguj", "Abmelden"),
+    },
+    settings: {
+      title: t("Company details", "Dati aziendali", "Dane firmy", "Firmendaten"),
+      subtitle: t(
+        "What you type here appears on the site. Anything left empty stays hidden: no license number, emergency line or email is ever invented.",
+        "Ciò che inserisci qui compare sul sito. Ciò che resta vuoto resta nascosto: nessun numero di licenza, linea di emergenza o email viene inventato.",
+        "To, co tu wpiszesz, pojawia się na stronie. Puste pola pozostają ukryte: żaden numer licencji, linia alarmowa ani e-mail nie są wymyślane.",
+        "Was Sie hier eingeben, erscheint auf der Website. Leere Felder bleiben verborgen: Lizenznummer, Notrufnummer und E-Mail werden nie erfunden."
+      ),
+      legalNameEn: t("Official name (English)", "Ragione sociale (inglese)", "Nazwa oficjalna (angielski)", "Offizieller Name (Englisch)"),
+      legalNameAr: t("Official name (Arabic)", "Ragione sociale (arabo)", "Nazwa oficjalna (arabski)", "Offizieller Name (Arabisch)"),
+      legalNameArHint: t(
+        "Shown right-to-left. Confirm the registered form with your registration papers.",
+        "Mostrato da destra a sinistra. Conferma la forma registrata con i documenti.",
+        "Wyświetlana od prawej do lewej. Potwierdź formę z dokumentów rejestrowych.",
+        "Wird von rechts nach links angezeigt. Bestätigen Sie die eingetragene Form mit Ihren Unterlagen."
+      ),
+      licenseNumber: t("Ministry of Tourism license number", "Numero di licenza del Ministero del Turismo", "Numer licencji Ministerstwa Turystyki", "Lizenznummer des Tourismusministeriums"),
+      licenseHint: t(
+        "Leave empty until you have the verified number. It is shown in the footer and on the contact page.",
+        "Lascia vuoto finché non hai il numero verificato. Compare nel footer e nella pagina contatti.",
+        "Zostaw puste, dopóki nie masz potwierdzonego numeru. Pojawia się w stopce i na stronie kontaktu.",
+        "Leer lassen, bis die geprüfte Nummer vorliegt. Sie erscheint im Footer und auf der Kontaktseite."
+      ),
+      emergencyPhone: t("Emergency number", "Numero di emergenza", "Numer alarmowy", "Notrufnummer"),
+      emergency247: t("This line is answered 24/7", "Questa linea è attiva 24/7", "Ta linia jest czynna 24/7", "Diese Nummer ist rund um die Uhr besetzt"),
+      emergencyHint: t(
+        "Shown as tap-to-call on the contact page. The 24/7 label only appears when the box is ticked.",
+        "Mostrato come chiamata rapida nella pagina contatti. L'etichetta 24/7 appare solo se la casella è spuntata.",
+        "Pokazywany jako szybkie połączenie na stronie kontaktu. Etykieta 24/7 pojawia się tylko po zaznaczeniu.",
+        "Erscheint als Direktwahl auf der Kontaktseite. Das 24/7-Label nur mit gesetztem Haken."
+      ),
+      contactEmail: t("Contact email", "Email di contatto", "E-mail kontaktowy", "Kontakt-E-Mail"),
+      whatsapp: t("WhatsApp number", "Numero WhatsApp", "Numer WhatsApp", "WhatsApp-Nummer"),
+      save: t("Save", "Salva", "Zapisz", "Speichern"),
+      saving: t("Saving...", "Salvataggio...", "Zapisywanie...", "Wird gespeichert..."),
+      saved: t("Saved", "Salvato", "Zapisano", "Gespeichert"),
     },
     login: {
       title: t("Sign in to the admin", "Accedi all'area admin", "Zaloguj się do panelu", "Anmeldung zur Verwaltung"),

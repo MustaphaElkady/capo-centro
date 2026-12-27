@@ -6,6 +6,7 @@ import { Fraunces, Inter } from 'next/font/google';
 import { routing, isLocale, type Locale } from '@/i18n/routing';
 import { Header } from '@/components/layout/header';
 import { Footer } from '@/components/layout/footer';
+import { getSiteSettings } from '@/lib/settings';
 import { WhatsAppButton } from '@/components/layout/whatsapp-button';
 import { ToastProvider } from '@/components/ui/toast';
 import { getSiteUrl } from '@/lib/site';
@@ -57,7 +58,7 @@ export default async function LocaleLayout({
   setRequestLocale(locale);
 
   const active: Locale = locale;
-  const messages = await getMessages();
+  const [messages, settings] = await Promise.all([getMessages(), getSiteSettings()]);
 
   return (
     <html lang={active} dir="ltr" className={`${inter.variable} ${fraunces.variable}`}>
@@ -73,7 +74,7 @@ export default async function LocaleLayout({
               </a>
               <Header locale={active} />
               <main id="main-content" className="flex-1" tabIndex={-1}>{children}</main>
-              <Footer locale={active} />
+              <Footer locale={active} settings={settings} />
             </div>
             <WhatsAppButton locale={active} />
           </ToastProvider>

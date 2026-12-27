@@ -55,6 +55,8 @@
     "daysCount": "{count, plural, one {# dzień} few {# dni} many {# dni} other {# dnia}}"
   },
   "footer": {
+    "emergency247": "24/7",
+    "license": "Licencja turystyczna",
     "about": "Licencjonowany egipski touroperator z siedzibą w Hurghadzie: wycieczki w małych grupach, tygodnie nurkowe i rejsy po Nilu od Morza Czerwonego po Górny Egipt.",
     "quickLinks": "Szybkie linki",
     "support": "Pomoc",
@@ -393,8 +395,26 @@
       "messages": "Wiadomości",
       "newsletter": "Subskrybenci",
       "faq": "FAQ",
+      "settings": "Ustawienia",
       "backToSite": "Powrót na stronę",
       "signOut": "Wyloguj"
+    },
+    "settings": {
+      "title": "Dane firmy",
+      "subtitle": "To, co tu wpiszesz, pojawia się na stronie. Puste pola pozostają ukryte: żaden numer licencji, linia alarmowa ani e-mail nie są wymyślane.",
+      "legalNameEn": "Nazwa oficjalna (angielski)",
+      "legalNameAr": "Nazwa oficjalna (arabski)",
+      "legalNameArHint": "Wyświetlana od prawej do lewej. Potwierdź formę z dokumentów rejestrowych.",
+      "licenseNumber": "Numer licencji Ministerstwa Turystyki",
+      "licenseHint": "Zostaw puste, dopóki nie masz potwierdzonego numeru. Pojawia się w stopce i na stronie kontaktu.",
+      "emergencyPhone": "Numer alarmowy",
+      "emergency247": "Ta linia jest czynna 24/7",
+      "emergencyHint": "Pokazywany jako szybkie połączenie na stronie kontaktu. Etykieta 24/7 pojawia się tylko po zaznaczeniu.",
+      "contactEmail": "E-mail kontaktowy",
+      "whatsapp": "Numer WhatsApp",
+      "save": "Zapisz",
+      "saving": "Zapisywanie...",
+      "saved": "Zapisano"
     },
     "login": {
       "title": "Zaloguj się do panelu",

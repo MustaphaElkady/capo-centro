@@ -5,7 +5,7 @@ import { usePathname } from 'next/navigation';
 import { useTranslations } from 'next-intl';
 import { cn } from '@/lib/utils';
 
-const ITEMS = ['bookings', 'trips', 'hotels', 'transfers', 'blog', 'faq', 'messages', 'newsletter'] as const;
+const ITEMS = ['bookings', 'trips', 'hotels', 'transfers', 'blog', 'faq', 'messages', 'newsletter', 'settings'] as const;
 
 export function AdminNav({ locale }: { locale: string }) {
   const t = useTranslations('admin.nav');
