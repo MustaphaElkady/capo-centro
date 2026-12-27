@@ -4,6 +4,7 @@ import { createClient } from '@/lib/supabase/server';
 import { isSupabaseConfigured } from '@/lib/supabase/config';
 import { notify } from '@/lib/email';
 import { validatedBookingSchema, contactSchema, newsletterSchema } from '@/lib/validation';
+import { quoteFor } from '@/lib/pricing';
 
 export type ActionResult =
   | { ok: true }
@@ -18,6 +19,33 @@ export async function createBooking(input: unknown): Promise<ActionResult> {
   if (!supabase) return { ok: false, error: 'unconfigured' };
 
   const data = parsed.data;
+
+  /**
+   * Brief items 10 and 16: the price and the date are decided here, on the
+   * server. A browser can send any number it likes; only this value is stored.
+   * If the trip has rules configured and the request breaks them, nothing is
+   * written.
+   */
+  let quoteTotal: number | null = null;
+  let depositAmount: number | null = null;
+  let currency: string | null = null;
+
+  if (data.bookingType === 'trip' && data.itemId) {
+    const { data: trip } = await supabase.from('trips').select('*').eq('id', data.itemId).maybeSingle();
+    if (trip) {
+      const { data: blockedRows } = await supabase
+        .from('trip_blocked_dates')
+        .select('date')
+        .eq('trip_id', data.itemId);
+      const blocked = (blockedRows ?? []).map((row: { date: string }) => row.date);
+      const quote = quoteFor(trip, { adults: data.guests, date: data.checkIn }, blocked);
+      if (!quote.ok) return { ok: false, error: 'validation' };
+      quoteTotal = quote.total;
+      depositAmount = quote.dueNow;
+      currency = quote.currency;
+    }
+  }
+
   const { error } = await supabase.from('bookings').insert({
     booking_type: data.bookingType,
     item_id: data.itemId ?? null,
@@ -30,6 +58,9 @@ export async function createBooking(input: unknown): Promise<ActionResult> {
     check_out: data.checkOut || null,
     airport: data.airport || null,
     special_requests: data.specialRequests || null,
+    quote_total: quoteTotal,
+    deposit_amount: depositAmount,
+    currency,
   });
 
   if (error) {
