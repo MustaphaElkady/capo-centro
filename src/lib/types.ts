@@ -204,6 +204,7 @@ export interface SiteSettings {
   emergency_24_7: boolean;
   contact_email: string | null;
   whatsapp: string | null;
+  phone: string | null;
   updated_at: string;
 }
 
