@@ -64,8 +64,65 @@ for (const page of PAGES) {
   }
 }
 
+
+// Content checks that a status code cannot express.
+const CONTENT = [
+  {
+    path: '/en/trips/marsa-snorkel-1',
+    name: 'trip page: hreflang alternates, structured data, captioned gallery',
+    test: (body) => [
+      ['hreflang alternates', (body.match(/hreflang="/gi) || []).length >= 4],
+      ['TouristTrip structured data', body.includes('TouristTrip')],
+      ['gallery captions as alt text', /alt="Illustration/.test(body)],
+    ],
+  },
+  {
+    path: '/de',
+    name: 'German home is German, not the English fallback',
+    test: (body) => [['German lang attribute', body.includes('lang="de"')]],
+  },
+  {
+    path: '/robots.txt',
+    name: 'robots.txt points at the sitemap',
+    test: (body) => [['sitemap reference', body.toLowerCase().includes('sitemap')]],
+  },
+  {
+    path: '/sitemap.xml',
+    name: 'sitemap lists trips in every locale',
+    test: (body) => [
+      ['trip urls', body.includes('/trips/')],
+      ['locale alternates', body.includes('/it/trips/')],
+    ],
+  },
+  {
+    path: '/en',
+    name: 'home: no third-party photo host, one h1',
+    test: (body) => [
+      ['no wikimedia image', !body.includes('wikimedia')],
+      ['single h1', (body.match(/<h1/g) || []).length === 1],
+    ],
+  },
+];
+
+for (const check of CONTENT) {
+  try {
+    const response = await fetch(BASE + check.path);
+    const body = await response.text();
+    const failed = check.test(body).filter(([, pass]) => !pass).map(([name]) => name);
+    if (failed.length) {
+      failures += 1;
+      console.error(`FAIL ${check.path}: ${failed.join('; ')}`);
+    } else {
+      console.log(`ok   ${check.path} (${check.name})`);
+    }
+  } catch (error) {
+    failures += 1;
+    console.error(`FAIL ${check.path}: ${error instanceof Error ? error.message : error}`);
+  }
+}
+
 if (failures) {
   console.error(`\nsmoke test failed: ${failures} of ${PAGES.length} checks`);
   process.exit(1);
 }
-console.log(`\nsmoke test passed: ${PAGES.length} checks against ${BASE}`);
+console.log(`\nsmoke test passed: ${PAGES.length + CONTENT.length} checks against ${BASE}`);
