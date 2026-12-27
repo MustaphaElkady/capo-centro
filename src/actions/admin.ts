@@ -3,6 +3,7 @@
 import { revalidatePath } from 'next/cache';
 import type { SupabaseClient } from '@supabase/supabase-js';
 import { createClient } from '@/lib/supabase/server';
+import { getAdminUser } from '@/lib/admin-guard';
 import { createAdminClient } from '@/lib/supabase/admin';
 import { hotelSchema, postSchema, tripSchema, vehicleSchema } from '@/lib/validation';
 import type { BookingStatus } from '@/lib/types';
@@ -16,9 +17,8 @@ import type { EntityTable } from '@/lib/entities';
 async function requireAdmin(): Promise<SupabaseClient> {
   const supabase = await createClient();
   if (!supabase) throw new Error('Supabase is not configured');
-  const {
-    data: { user },
-  } = await supabase.auth.getUser();
+  // Membership in public.admins decides, not the presence of a session.
+  const user = await getAdminUser();
   if (!user) throw new Error('Unauthorized');
   return createAdminClient() ?? supabase;
 }

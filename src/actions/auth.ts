@@ -15,6 +15,18 @@ export async function signIn(locale: string, input: unknown): Promise<{ ok: bool
   const { error } = await supabase.auth.signInWithPassword(parsed.data);
   if (error) return { ok: false };
 
+  // A valid password is not enough: the account must also be in public.admins.
+  // A non-admin session is closed again straight away.
+  const {
+    data: { user },
+  } = await supabase.auth.getUser();
+  if (!user) return { ok: false };
+  const { data: isAdmin } = await supabase.rpc('is_admin', { check_user_id: user.id });
+  if (isAdmin !== true) {
+    await supabase.auth.signOut();
+    return { ok: false };
+  }
+
   redirect(`/${locale}/admin`);
 }
 
