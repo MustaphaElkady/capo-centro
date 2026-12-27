@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Illustration of the meeting point with a location pin">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dfeaf0"/>
+      <stop offset="1" stop-color="#f3ece1"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4d9aa8"/>
+      <stop offset="1" stop-color="#2f7181"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#sky)"/>
+  <circle cx="980" cy="170" r="86" fill="#f0d8a8"/>
+  <rect y="470" width="1200" height="330" fill="url(#sea)"/>
+  <path d="M0 470h1200v26H0z" fill="#ffffff" opacity="0.35"/>
+  <path d="M120 560h300l-40 44H160z" fill="#ffffff" opacity="0.75"/>
+  <path d="M700 600h260l-34 38H734z" fill="#ffffff" opacity="0.6"/>
+  <rect x="0" y="700" width="1200" height="100" fill="#e6d7bf"/>
+  <path d="M0 700h1200" stroke="#cbb79a" stroke-width="6"/>
+  <g transform="translate(600 430)">
+    <path d="M0-140c-62 0-112 50-112 112 0 84 112 188 112 188s112-104 112-188c0-62-50-112-112-112z" fill="#c2563f"/>
+    <circle cx="0" cy="-28" r="44" fill="#ffffff"/>
+    <circle cx="0" cy="-28" r="20" fill="#c2563f"/>
+  </g>
+</svg>

@@ -13,13 +13,20 @@ import { createBrowserSupabase } from '@/lib/supabase/client';
 import { locales } from '@/i18n/routing';
 import { cn } from '@/lib/utils';
 
+/**
+ * `required` marks a field the owner still has to supply. It is a prompt for
+ * the admin, not a validation rule: a record with placeholder content must
+ * still save, otherwise nothing could be reviewed before the real data exists.
+ */
+type FieldBase = { name: string; label: string; required?: boolean };
+
 export type FieldDef =
-  | { name: string; label: string; type: 'text' | 'number' | 'textarea' | 'url' }
-  | { name: string; label: string; type: 'select' | 'multiselect'; options: { value: string; label: string }[] }
-  | { name: string; label: string; type: 'checkbox' }
-  | { name: string; label: string; type: 'list' | 'images' }
-  | { name: string; label: string; type: 'heading'; hint?: string }
-  | { name: string; label: string; type: 'i18n-text' | 'i18n-textarea' | 'i18n-list' | 'itinerary' };
+  | (FieldBase & { type: 'text' | 'number' | 'textarea' | 'url' })
+  | (FieldBase & { type: 'select' | 'multiselect'; options: { value: string; label: string }[] })
+  | (FieldBase & { type: 'checkbox' })
+  | (FieldBase & { type: 'list' | 'images' })
+  | (FieldBase & { type: 'heading'; hint?: string })
+  | (FieldBase & { type: 'i18n-text' | 'i18n-textarea' | 'i18n-list' | 'itinerary' });
 
 type Draft = Record<string, unknown>;
 
@@ -183,7 +190,14 @@ export function Collection({
                     </div>
                   ) : (
                     <>
-                  <Label>{field.label}</Label>
+                  <Label>
+                    {field.label}
+                    {field.required ? (
+                      <span className="ml-2 rounded-pill bg-amber-100 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-amber-800">
+                        {t('required')}
+                      </span>
+                    ) : null}
+                  </Label>
                   {field.type === 'text' && (
                     <Input value={(draft[field.name] as string) ?? ''} onChange={(event) => set(field.name, event.target.value)} />
                   )}

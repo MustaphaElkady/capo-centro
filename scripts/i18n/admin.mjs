@@ -117,11 +117,12 @@ export const admin = {
         "Vertrauensblock: wer den Gast empfängt"
       ),
       trustHint: t(
-        "All optional. Anything left empty is simply not shown on the trip page.",
-        "Tutti facoltativi. Ciò che resta vuoto non compare nella pagina del tour.",
-        "Wszystkie opcjonalne. Puste pola nie pojawiają się na stronie wycieczki.",
-        "Alle Felder optional. Was leer bleibt, wird auf der Tourenseite nicht angezeigt."
+        "All optional. Anything left empty is not shown on the trip page. The fields marked Required currently hold placeholder text that must be replaced before launch.",
+        "Tutti facoltativi. Ciò che resta vuoto non compare nella pagina del tour. I campi contrassegnati come obbligatori contengono testo segnaposto da sostituire prima del lancio.",
+        "Wszystkie opcjonalne. Puste pola nie pojawiają się na stronie wycieczki. Pola oznaczone jako wymagane zawierają tekst zastępczy do zamiany przed startem.",
+        "Alle Felder optional. Was leer bleibt, wird auf der Tourenseite nicht angezeigt. Die als Pflichtfeld markierten Felder enthalten Platzhaltertext, der vor dem Start ersetzt werden muss."
       ),
+      required: t("Required", "Obbligatorio", "Wymagane", "Pflichtfeld"),
       guideName: t("Guide name", "Nome della guida", "Imię przewodnika", "Name des Guides"),
       guidePhotoUrl: t("Guide photo URL", "URL foto guida", "URL zdjęcia przewodnika", "URL des Guide-Fotos"),
       guideVideoUrl: t(
