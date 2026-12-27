@@ -56,6 +56,7 @@
     "daysCount": "{count, plural, one {# dzień} few {# dni} many {# dni} other {# dnia}}"
   },
   "footer": {
+    "tagline": "Poznaj Morze Czerwone. Znajdź swoje miejsce.",
     "emergency247": "24/7",
     "license": "Licencja turystyczna",
     "about": "Licencjonowany egipski touroperator z siedzibą w Hurghadzie: wycieczki w małych grupach, tygodnie nurkowe i rejsy po Nilu od Morza Czerwonego po Górny Egipt.",
@@ -107,9 +108,9 @@
     "guestsRange": "Od 1 do 10 gości"
   },
   "meta": {
-    "siteName": "Desert Soul",
-    "title": "Desert Soul | Wycieczki nad Morze Czerwone i Nil",
-    "description": "Snorkeling, nurkowanie i wycieczki kulturowe w małych grupach w Marsa Alam, Hurghadzie i Luksorze z lokalnymi egipskimi przewodnikami."
+    "siteName": "Desert Soul Tours & Properties",
+    "title": "Desert Soul Tours & Properties | Wycieczki nad Morze Czerwone i Nil",
+    "description": "Poznaj Morze Czerwone. Znajdź swoje miejsce. Wycieczki w małych grupach, hotele i transfery w Marsa Alam, Hurghadzie i Luksorze z lokalnymi egipskimi przewodnikami."
   },
   "hero": {
     "eyebrow": "Wybrzeże Morza Czerwonego w Egipcie",

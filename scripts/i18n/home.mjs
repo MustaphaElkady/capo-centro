@@ -2,9 +2,9 @@ import { t } from './t.mjs';
 
 export const home = {
   meta: {
-    siteName: t("Desert Soul", "Desert Soul", "Desert Soul", "Desert Soul"),
-    title: t("Desert Soul | Red Sea & Nile Tours", "Desert Soul | Tour Mar Rosso e Nilo", "Desert Soul | Wycieczki nad Morze Czerwone i Nil", "Desert Soul | Touren am Roten Meer und Nil"),
-    description: t("Small-group snorkelling, diving and culture trips in Marsa Alam, Hurghada and Luxor with local Egyptian guides.", "Tour di snorkeling, immersioni e cultura in piccoli gruppi a Marsa Alam, Hurghada e Luxor con guide egiziane locali.", "Snorkeling, nurkowanie i wycieczki kulturowe w małych grupach w Marsa Alam, Hurghadzie i Luksorze z lokalnymi egipskimi przewodnikami.", "Schnorchel-, Tauch- und Kulturreisen in Kleingruppen in Marsa Alam, Hurghada und Luxor mit einheimischen ägyptischen Guides."),
+    siteName: t("Desert Soul Tours & Properties", "Desert Soul Tours & Properties", "Desert Soul Tours & Properties", "Desert Soul Tours & Properties"),
+    title: t("Desert Soul Tours & Properties | Red Sea & Nile Tours", "Desert Soul Tours & Properties | Tour Mar Rosso e Nilo", "Desert Soul Tours & Properties | Wycieczki nad Morze Czerwone i Nil", "Desert Soul Tours & Properties | Touren am Roten Meer und Nil"),
+    description: t("Explore the Red Sea. Find Your Place. Small-group trips, hotels and transfers in Marsa Alam, Hurghada and Luxor with local Egyptian guides.", "Esplora il Mar Rosso. Trova il tuo posto. Viaggi in piccoli gruppi, hotel e transfer a Marsa Alam, Hurghada e Luxor con guide egiziane locali.", "Poznaj Morze Czerwone. Znajdź swoje miejsce. Wycieczki w małych grupach, hotele i transfery w Marsa Alam, Hurghadzie i Luksorze z lokalnymi egipskimi przewodnikami.", "Entdecke das Rote Meer. Finde deinen Platz. Kleingruppenreisen, Hotels und Transfers in Marsa Alam, Hurghada und Luxor mit einheimischen ägyptischen Guides."),
   },
   hero: {
     eyebrow: t("Egypt's Red Sea coast", "La costa del Mar Rosso in Egitto", "Wybrzeże Morza Czerwonego w Egipcie", "Ägyptens Küste am Roten Meer"),

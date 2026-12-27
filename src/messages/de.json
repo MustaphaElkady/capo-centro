@@ -56,6 +56,7 @@
     "daysCount": "{count, plural, one {# Tag} other {# Tage}}"
   },
   "footer": {
+    "tagline": "Entdecke das Rote Meer. Finde deinen Platz.",
     "emergency247": "24/7",
     "license": "Tourismuslizenz",
     "about": "Lizenzierter ägyptischer Reiseveranstalter mit Sitz in Hurghada: Kleingruppenreisen, Tauchwochen und Nilrouten zwischen Rotem Meer und Oberägypten.",
@@ -107,9 +108,9 @@
     "guestsRange": "Zwischen 1 und 10 Gästen"
   },
   "meta": {
-    "siteName": "Desert Soul",
-    "title": "Desert Soul | Touren am Roten Meer und Nil",
-    "description": "Schnorchel-, Tauch- und Kulturreisen in Kleingruppen in Marsa Alam, Hurghada und Luxor mit einheimischen ägyptischen Guides."
+    "siteName": "Desert Soul Tours & Properties",
+    "title": "Desert Soul Tours & Properties | Touren am Roten Meer und Nil",
+    "description": "Entdecke das Rote Meer. Finde deinen Platz. Kleingruppenreisen, Hotels und Transfers in Marsa Alam, Hurghada und Luxor mit einheimischen ägyptischen Guides."
   },
   "hero": {
     "eyebrow": "Ägyptens Küste am Roten Meer",

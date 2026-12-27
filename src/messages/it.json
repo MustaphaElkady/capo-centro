@@ -56,6 +56,7 @@
     "daysCount": "{count, plural, one {# giorno} other {# giorni}}"
   },
   "footer": {
+    "tagline": "Esplora il Mar Rosso. Trova il tuo posto.",
     "emergency247": "24/7",
     "license": "Licenza turistica",
     "about": "Tour operator egiziano con licenza, con sede a Hurghada: viaggi in piccoli gruppi, settimane subacquee e itinerari sul Nilo tra Mar Rosso e Alto Egitto.",
@@ -107,9 +108,9 @@
     "guestsRange": "Da 1 a 10 ospiti"
   },
   "meta": {
-    "siteName": "Desert Soul",
-    "title": "Desert Soul | Tour Mar Rosso e Nilo",
-    "description": "Tour di snorkeling, immersioni e cultura in piccoli gruppi a Marsa Alam, Hurghada e Luxor con guide egiziane locali."
+    "siteName": "Desert Soul Tours & Properties",
+    "title": "Desert Soul Tours & Properties | Tour Mar Rosso e Nilo",
+    "description": "Esplora il Mar Rosso. Trova il tuo posto. Viaggi in piccoli gruppi, hotel e transfer a Marsa Alam, Hurghada e Luxor con guide egiziane locali."
   },
   "hero": {
     "eyebrow": "La costa del Mar Rosso in Egitto",

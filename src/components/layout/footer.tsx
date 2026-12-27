@@ -16,7 +16,8 @@ export function Footer({ locale, settings }: { locale: Locale; settings?: Resolv
       <div className="mx-auto grid max-w-container gap-10 px-6 py-16 md:grid-cols-2 lg:grid-cols-4 lg:px-8">
         <div>
           <Logo locale={locale} tone="gold" />
-          <p className="mt-4 text-small leading-6 text-cream/85">{t('about')}</p>
+          <p className="mt-4 text-small font-medium uppercase tracking-[0.13em] text-sunset-500">{t('tagline')}</p>
+          <p className="mt-3 text-small leading-6 text-cream/85">{t('about')}</p>
           <div className="mt-4 flex items-center gap-3">
             <a href={contact.facebook} target="_blank" rel="noreferrer noopener" aria-label="Facebook" className="rounded-pill bg-cream p-2 text-brand-700 hover:bg-brand-100">
               <Facebook className="h-4 w-4" />
@@ -84,7 +85,7 @@ export function Footer({ locale, settings }: { locale: Locale; settings?: Resolv
         <div className="mx-auto flex max-w-container flex-col items-center justify-between gap-2 px-6 py-5 text-small text-brand-200 sm:flex-row lg:px-8">
           <p>© {new Date().getFullYear()} Desert Soul. {t('rights')}</p>
           <p>
-            Desert Soul · Red Sea, Egypt
+            Desert Soul Tours &amp; Properties · Red Sea, Egypt
             {settings?.licenseNumber ? ` · ${t('license')} ${settings.licenseNumber}` : ''}
           </p>
         </div>

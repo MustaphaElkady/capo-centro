@@ -79,3 +79,18 @@ it. Properties is one catalogue holding hotels and apartments with a property-ty
 URLs `/hotels` and the hotel detail pages keep working. Until the owner confirms whether his
 properties are short lets, long lets or sales, a property inquiry is neutral: it asks about the
 property, it never routes into tour checkout.
+
+## The descriptor
+
+The trading name is **Desert Soul Tours & Properties**. The lockup is the DS symbol, the
+wordmark DESERT SOUL, and the descriptor TOURS & PROPERTIES set under it in the same
+0.13em tracking.
+
+The descriptor is part of the lockup, not a caption: it always sits directly under the
+wordmark, uppercase, and it is never set at the same weight or size as the wordmark. The
+wordmark is medium; the descriptor is regular and smaller, so the eye reads DESERT SOUL
+first. Do not add it to the header as a separate line of copy, and do not translate it.
+
+The marketing tagline is separate: "Explore the Red Sea. Find Your Place." It belongs in
+the meta description, the social preview text, the footer line under the lockup and the
+email signature. It does not belong in the header.

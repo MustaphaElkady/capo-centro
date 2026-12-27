@@ -56,6 +56,7 @@
     "daysCount": "{count, plural, one {# day} other {# days}}"
   },
   "footer": {
+    "tagline": "Explore the Red Sea. Find Your Place.",
     "emergency247": "24/7",
     "license": "Tourism license",
     "about": "Licensed Egyptian tour operator based in Hurghada, running small-group trips, dive weeks and Nile itineraries across the Red Sea and Upper Egypt.",
@@ -107,9 +108,9 @@
     "guestsRange": "Between 1 and 10 guests"
   },
   "meta": {
-    "siteName": "Desert Soul",
-    "title": "Desert Soul | Red Sea & Nile Tours",
-    "description": "Small-group snorkelling, diving and culture trips in Marsa Alam, Hurghada and Luxor with local Egyptian guides."
+    "siteName": "Desert Soul Tours & Properties",
+    "title": "Desert Soul Tours & Properties | Red Sea & Nile Tours",
+    "description": "Explore the Red Sea. Find Your Place. Small-group trips, hotels and transfers in Marsa Alam, Hurghada and Luxor with local Egyptian guides."
   },
   "hero": {
     "eyebrow": "Egypt's Red Sea coast",

@@ -26,13 +26,24 @@ export function Logo({
     variant === 'icon' ? 'h-8 w-auto lg:h-[42px]' : 'h-8 w-auto lg:h-[42px]';
 
   const wordmark = (
-    <span
-      className={cn(
-        'font-sans text-[13px] font-medium uppercase leading-none tracking-[0.13em] lg:text-[15px]',
-        wordColour
-      )}
-    >
-      Desert Soul
+    <span className="flex flex-col gap-1">
+      <span
+        className={cn(
+          'font-sans text-[13px] font-medium uppercase leading-none tracking-[0.13em] lg:text-[15px]',
+          wordColour
+        )}
+      >
+        Desert Soul
+      </span>
+      {/* The descriptor is part of the lockup: lighter and smaller than the wordmark, never equal to it. */}
+      <span
+        className={cn(
+          'font-sans text-[8.5px] font-normal uppercase leading-none tracking-[0.13em] lg:text-[9.5px]',
+          tone === 'gold' ? 'text-sunset-500/80' : 'text-brand-700/75'
+        )}
+      >
+        Tours &amp; Properties
+      </span>
     </span>
   );
 
