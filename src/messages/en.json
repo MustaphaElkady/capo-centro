@@ -80,6 +80,7 @@
     "specialRequests": "Special Requests",
     "checkIn": "Check In",
     "checkOut": "Check Out",
+    "dateHint": "Day / month / year, for example 14 / 03 / 2027",
     "subject": "Subject",
     "message": "Message",
     "airport": "Airport",
@@ -279,7 +280,7 @@
     },
     "bookStay": "Book this stay",
     "bookingTitle": "Reserve your room",
-    "bookingSubtitle": "We hold the room for 24 hours while we confirm the rate.",
+    "bookingSubtitle": "No prepayment now. We confirm availability and the rate first.",
     "perNightShort": "per night",
     "stars": "Star rating",
     "related": "Other hotels we like"

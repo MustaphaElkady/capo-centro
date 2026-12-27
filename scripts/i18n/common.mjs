@@ -82,6 +82,14 @@ export const common = {
     specialRequests: t("Special Requests", "Richieste speciali", "Specjalne życzenia", "Besondere Wünsche"),
     checkIn: t("Check In", "Check-in", "Zameldowanie", "Anreise"),
     checkOut: t("Check Out", "Check-out", "Wymeldowanie", "Abreise"),
+    // The native date field is formatted by the visitor's browser, so the day-first
+    // convention this market expects is spelled out under the field.
+    dateHint: t(
+      "Day / month / year, for example 14 / 03 / 2027",
+      "Giorno / mese / anno, ad esempio 14 / 03 / 2027",
+      "Dzień / miesiąc / rok, na przykład 14 / 03 / 2027",
+      "Tag / Monat / Jahr, zum Beispiel 14 / 03 / 2027"
+    ),
     subject: t("Subject", "Oggetto", "Temat", "Betreff"),
     message: t("Message", "Messaggio", "Wiadomość", "Nachricht"),
     airport: t("Airport", "Aeroporto", "Lotnisko", "Flughafen"),

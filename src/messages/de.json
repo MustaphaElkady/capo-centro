@@ -80,6 +80,7 @@
     "specialRequests": "Besondere Wünsche",
     "checkIn": "Anreise",
     "checkOut": "Abreise",
+    "dateHint": "Tag / Monat / Jahr, zum Beispiel 14 / 03 / 2027",
     "subject": "Betreff",
     "message": "Nachricht",
     "airport": "Flughafen",
@@ -279,7 +280,7 @@
     },
     "bookStay": "Aufenthalt buchen",
     "bookingTitle": "Zimmer reservieren",
-    "bookingSubtitle": "Wir halten das Zimmer 24 Stunden, während wir den Preis bestätigen.",
+    "bookingSubtitle": "Keine Vorauszahlung. Wir bestätigen zuerst Verfügbarkeit und Preis.",
     "perNightShort": "pro Nacht",
     "stars": "Sternebewertung",
     "related": "Weitere Hotels, die wir mögen"

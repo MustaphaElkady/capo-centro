@@ -80,6 +80,7 @@
     "specialRequests": "Richieste speciali",
     "checkIn": "Check-in",
     "checkOut": "Check-out",
+    "dateHint": "Giorno / mese / anno, ad esempio 14 / 03 / 2027",
     "subject": "Oggetto",
     "message": "Messaggio",
     "airport": "Aeroporto",
@@ -279,7 +280,7 @@
     },
     "bookStay": "Prenota questo soggiorno",
     "bookingTitle": "Prenota la camera",
-    "bookingSubtitle": "Teniamo la camera 24 ore mentre confermiamo la tariffa.",
+    "bookingSubtitle": "Nessun pagamento anticipato. Confermiamo prima disponibilità e tariffa.",
     "perNightShort": "per notte",
     "stars": "Stelle",
     "related": "Altri hotel che ci piacciono"

@@ -133,7 +133,14 @@ export const pages = {
     },
     bookStay: t("Book this stay", "Prenota questo soggiorno", "Zarezerwuj pobyt", "Aufenthalt buchen"),
     bookingTitle: t("Reserve your room", "Prenota la camera", "Zarezerwuj pokój", "Zimmer reservieren"),
-    bookingSubtitle: t("We hold the room for 24 hours while we confirm the rate.", "Teniamo la camera 24 ore mentre confermiamo la tariffa.", "Trzymamy pokój 24 godziny, aż potwierdzimy cenę.", "Wir halten das Zimmer 24 Stunden, während wir den Preis bestätigen."),
+    // Wording states only what the flow does: nothing is charged before we confirm.
+    // No hold period, no cancellation window and no rate guarantee is claimed here.
+    bookingSubtitle: t(
+      "No prepayment now. We confirm availability and the rate first.",
+      "Nessun pagamento anticipato. Confermiamo prima disponibilità e tariffa.",
+      "Bez przedpłaty. Najpierw potwierdzamy dostępność i cenę.",
+      "Keine Vorauszahlung. Wir bestätigen zuerst Verfügbarkeit und Preis."
+    ),
     perNightShort: t("per night", "per notte", "za noc", "pro Nacht"),
     stars: t("Star rating", "Stelle", "Liczba gwiazdek", "Sternebewertung"),
     related: t("Other hotels we like", "Altri hotel che ci piacciono", "Inne hotele, które lubimy", "Weitere Hotels, die wir mögen"),

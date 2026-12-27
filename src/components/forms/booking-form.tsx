@@ -183,7 +183,15 @@ export function BookingForm({
         </div>
         <div>
           <Label htmlFor="checkIn">{mode === 'hotel' ? t('checkIn') : t('preferredDate')}</Label>
-          <Input id="checkIn" type="date" min={todayIso} aria-invalid={!!errors.checkIn} aria-describedby={errors.checkIn ? 'checkIn-error' : undefined} {...register('checkIn')} />
+          <Input
+            id="checkIn"
+            type="date"
+            min={todayIso}
+            aria-invalid={!!errors.checkIn}
+            aria-describedby={errors.checkIn ? 'checkIn-error checkIn-hint' : 'checkIn-hint'}
+            {...register('checkIn')}
+          />
+          <p id="checkIn-hint" className="mt-1 text-[11px] text-slate-500">{t('dateHint')}</p>
           {errors.checkIn && (
             <p id="checkIn-error">
               <FieldError>
@@ -197,7 +205,15 @@ export function BookingForm({
       {mode === 'hotel' && (
         <div>
           <Label htmlFor="checkOut">{t('checkOut')}</Label>
-          <Input id="checkOut" type="date" min={todayIso} aria-invalid={!!errors.checkOut} aria-describedby={errors.checkOut ? 'checkOut-error' : undefined} {...register('checkOut')} />
+          <Input
+            id="checkOut"
+            type="date"
+            min={todayIso}
+            aria-invalid={!!errors.checkOut}
+            aria-describedby={errors.checkOut ? 'checkOut-error checkOut-hint' : 'checkOut-hint'}
+            {...register('checkOut')}
+          />
+          <p id="checkOut-hint" className="mt-1 text-[11px] text-slate-500">{t('dateHint')}</p>
           {errors.checkOut && <p id="checkOut-error"><FieldError>{`${t('checkOut')}: ${t('required')}`}</FieldError></p>}
         </div>
       )}
