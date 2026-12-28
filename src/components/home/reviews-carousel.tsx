@@ -27,7 +27,7 @@ export function ReviewsCarousel({
     <div className="relative">
       <div className="grid gap-5 md:grid-cols-3">
         {reviews.slice(current * 3, current * 3 + 3).map((review) => (
-          <figure key={review.id} className="flex h-full flex-col rounded-2xl border border-slate-200 bg-white p-6 shadow-card">
+          <figure key={review.id} className="flex h-full flex-col border border-line bg-paper p-6">
             <Quote className="h-7 w-7 text-brand-200" aria-hidden />
             <blockquote className="mt-3 flex-1 text-sm leading-7 text-slate-600">{review.comment}</blockquote>
             <figcaption className="mt-5 border-t border-slate-100 pt-4">
@@ -48,7 +48,7 @@ export function ReviewsCarousel({
             type="button"
             onClick={() => setIndex((value) => (value - 1 + total) % total)}
             aria-label={labels.previous}
-            className="flex h-9 w-9 items-center justify-center rounded-full border border-slate-200 text-brand-700 hover:bg-brand-50"
+            className="flex h-9 w-9 items-center justify-center border border-line text-brand-700 transition-colors duration-micro hover:border-brand-700 hover:bg-sand-50"
           >
             <ChevronLeft className="h-4 w-4 rtl:hidden" aria-hidden />
             <ChevronRight className="hidden h-4 w-4 rtl:block" aria-hidden />
@@ -59,14 +59,14 @@ export function ReviewsCarousel({
               type="button"
               onClick={() => setIndex(dot)}
               aria-label={`${dot + 1}`}
-              className={cn('h-1.5 rounded-full transition-all', dot === current ? 'w-6 bg-brand-600' : 'w-1.5 bg-slate-300')}
+              className={cn('h-1.5 transition-all', dot === current ? 'w-6 bg-brand-700' : 'w-1.5 bg-line')}
             />
           ))}
           <button
             type="button"
             onClick={() => setIndex((value) => (value + 1) % total)}
             aria-label={labels.next}
-            className="flex h-9 w-9 items-center justify-center rounded-full border border-slate-200 text-brand-700 hover:bg-brand-50"
+            className="flex h-9 w-9 items-center justify-center border border-line text-brand-700 transition-colors duration-micro hover:border-brand-700 hover:bg-sand-50"
           >
             <ChevronRight className="h-4 w-4 rtl:hidden" aria-hidden />
             <ChevronLeft className="hidden h-4 w-4 rtl:block" aria-hidden />

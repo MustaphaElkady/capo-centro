@@ -94,16 +94,26 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
 
       <Section tone="canvas">
         <SectionHeading index="01" title={t('bestSellers.title')} subtitle={t('bestSellers.subtitle')} />
-        <div className="grid gap-x-8 gap-y-12 md:grid-cols-2 lg:grid-cols-3">
-          {bestsellers.map((trip, position) => (
-            <div key={trip.id} className={position === 0 ? 'lg:col-span-2' : undefined}>
-              <TripCard
-                trip={trip}
-                locale={locale}
-                categoryLabel={tripsT(`categories.${trip.category}`)}
-                labels={{ days: common('days'), from: common('startingFrom'), view: common('readMore') }}
-              />
-            </div>
+        {bestsellers[0] && (
+          <div className="mb-12">
+            <TripCard
+              trip={bestsellers[0]}
+              locale={locale}
+              categoryLabel={tripsT(`categories.${bestsellers[0].category}`)}
+              labels={{ days: common('days'), from: common('startingFrom'), view: common('readMore') }}
+              featured
+            />
+          </div>
+        )}
+        <div className="grid gap-x-8 gap-y-12 md:grid-cols-2">
+          {bestsellers.slice(1).map((trip) => (
+            <TripCard
+              key={trip.id}
+              trip={trip}
+              locale={locale}
+              categoryLabel={tripsT(`categories.${trip.category}`)}
+              labels={{ days: common('days'), from: common('startingFrom'), view: common('readMore') }}
+            />
           ))}
         </div>
       </Section>

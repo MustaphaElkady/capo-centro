@@ -41,16 +41,22 @@ export function TripCard({
   locale,
   categoryLabel,
   labels,
+  featured = false,
 }: {
   trip: Trip;
   locale: Locale;
   categoryLabel: string;
   labels: { days: string; from: string; view: string };
+  /** The lead plate of a section: wider photograph, larger title. */
+  featured?: boolean;
 }) {
   const title = trip.title_i18n[locale] ?? trip.title_i18n.en;
   return (
     <article className="group flex h-full flex-col">
-      <Link href={`/${locale}/trips/${trip.slug}`} className="relative block aspect-[4/3] overflow-hidden bg-sand-100">
+      <Link
+        href={`/${locale}/trips/${trip.slug}`}
+        className={`relative block overflow-hidden bg-sand-100 ${featured ? 'aspect-[16/9]' : 'aspect-[4/3]'}`}
+      >
         <Image
           src={trip.images[0]}
           alt={title}
@@ -61,12 +67,16 @@ export function TripCard({
       </Link>
       <div className="mt-4 flex flex-1 flex-col border-t border-line pt-4">
         <p className="section-index">{categoryLabel}</p>
-        <h3 className="mt-2 font-serif text-subheading font-medium text-brand-900 text-balance">
+        <h3
+          className={`mt-2 font-serif font-medium text-brand-900 text-balance ${featured ? 'text-heading md:text-display-l' : 'text-subheading'}`}
+        >
           <Link href={`/${locale}/trips/${trip.slug}`} className="transition-colors duration-micro hover:text-brand-700">
             {title}
           </Link>
         </h3>
-        <p className="mt-2 line-clamp-2 text-small text-stone">{trip.overview_i18n[locale] ?? trip.overview_i18n.en}</p>
+        <p className={`mt-2 text-small text-stone ${featured ? 'max-w-measure' : 'line-clamp-2'}`}>
+          {trip.overview_i18n[locale] ?? trip.overview_i18n.en}
+        </p>
         <p className="mt-3 inline-flex items-center gap-1.5 text-small text-stone">
           <Clock className="h-3.5 w-3.5" aria-hidden />
           {trip.duration_days} {labels.days}
