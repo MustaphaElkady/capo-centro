@@ -90,7 +90,7 @@ export default async function TripPage({
     <div className="bg-paper pb-16">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(tripJsonLd) }} />
       <div className="border-b border-line bg-paper">
-        <div className="container py-8">
+        <div className="container pb-10 pt-8 md:pb-14">
           <Breadcrumbs
             locale={locale}
             items={[
@@ -99,10 +99,8 @@ export default async function TripPage({
               { label: title },
             ]}
           />
-          <div className="mt-4 flex flex-wrap items-center gap-3">
-            <span className="rounded-chip bg-sand-100 px-3 py-1 text-overline font-semibold uppercase tracking-[0.14em] text-brand-700">
-              {tripsT(trip.category)}
-            </span>
+          <div className="mt-8 flex flex-wrap items-center gap-x-7 gap-y-2 border-t border-line pt-4">
+            <span className="section-index">{tripsT(trip.category)}</span>
             {destination && (
               <span className="inline-flex items-center gap-1.5 text-small text-stone">
                 <MapPin className="h-3.5 w-3.5" aria-hidden />
@@ -114,7 +112,9 @@ export default async function TripPage({
               {trip.duration_days} {common('days')}
             </span>
           </div>
-          <h1 className="mt-3 max-w-[26ch] font-serif text-heading font-medium text-brand-900 text-balance md:text-display-l">{title}</h1>
+          <h1 className="mt-6 max-w-[20ch] font-serif text-display-l font-medium leading-[1.02] tracking-[-0.02em] text-brand-900 text-balance md:text-display-xl">
+            {title}
+          </h1>
         </div>
       </div>
 
@@ -205,9 +205,10 @@ export default async function TripPage({
           </div>
 
           <aside className="lg:sticky lg:top-24 lg:self-start">
-            <div className="surface p-6 shadow-sticky">
+            <div className="surface p-6 md:p-7">
+              <span aria-hidden className="mb-5 block h-px w-14 bg-sunset-700" />
               <p className="text-overline uppercase tracking-[0.14em] text-stone">{common('startingFrom')}</p>
-              <p className="font-serif text-3xl font-semibold text-brand-700">
+              <p className="font-serif text-display-l font-medium leading-none tabular-nums text-brand-800">
                 {money(trip.price, locale)}
                 <span className="ms-1 text-small font-normal text-stone">{common('perPerson')}</span>
               </p>

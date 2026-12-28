@@ -93,23 +93,24 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
       <ShowcaseStrip title={showcaseT('title')} tiles={showcaseTiles} />
 
       <Section tone="canvas">
-        <SectionHeading title={t('bestSellers.title')} subtitle={t('bestSellers.subtitle')} />
-        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-          {bestsellers.map((trip) => (
-            <TripCard
-              key={trip.id}
-              trip={trip}
-              locale={locale}
-              categoryLabel={tripsT(`categories.${trip.category}`)}
-              labels={{ days: common('days'), from: common('startingFrom'), view: common('readMore') }}
-            />
+        <SectionHeading index="01" title={t('bestSellers.title')} subtitle={t('bestSellers.subtitle')} />
+        <div className="grid gap-x-8 gap-y-12 md:grid-cols-2 lg:grid-cols-3">
+          {bestsellers.map((trip, position) => (
+            <div key={trip.id} className={position === 0 ? 'lg:col-span-2' : undefined}>
+              <TripCard
+                trip={trip}
+                locale={locale}
+                categoryLabel={tripsT(`categories.${trip.category}`)}
+                labels={{ days: common('days'), from: common('startingFrom'), view: common('readMore') }}
+              />
+            </div>
           ))}
         </div>
       </Section>
 
       <Section tone="white">
-        <SectionHeading title={t('propertiesSection.title')} subtitle={t('propertiesSection.subtitle')} />
-        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <SectionHeading index="02" title={t('propertiesSection.title')} subtitle={t('propertiesSection.subtitle')} />
+        <div className="grid gap-x-8 gap-y-12 md:grid-cols-2 lg:grid-cols-3">
           {properties.slice(0, 3).map((hotel) => (
             <HotelCard
               key={hotel.id}
@@ -123,8 +124,8 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
       </Section>
 
       <Section tone="white">
-        <SectionHeading title={t('destinationsSection.title')} subtitle={t('destinationsSection.subtitle')} />
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <SectionHeading index="03" title={t('destinationsSection.title')} subtitle={t('destinationsSection.subtitle')} />
+        <div className="grid gap-x-6 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
           {destinations.map((destination) => (
             <DestinationCard
               key={destination.id}
@@ -138,15 +139,18 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
       </Section>
 
       <Section tone="sand">
-        <SectionHeading title={whyUs('title')} subtitle={whyUs('subtitle')} />
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-          {cards.map((card) => (
-            <div key={card.title} className="surface card-lift p-6">
-              <span className="flex h-11 w-11 items-center justify-center rounded-full bg-brand-50 text-brand-600">
-                <card.icon className="h-5 w-5" aria-hidden />
-              </span>
-              <h3 className="mt-4 font-serif text-lg font-semibold text-brand-900 text-balance">{card.title}</h3>
-              <p className="mt-2 text-small text-stone">{card.text}</p>
+        <SectionHeading index="04" title={whyUs('title')} subtitle={whyUs('subtitle')} />
+        <div className="grid gap-x-10 gap-y-8 sm:grid-cols-2">
+          {cards.map((card, position) => (
+            <div key={card.title} className="flex gap-5 border-t border-sand-300 pt-5">
+              <span className="section-index shrink-0 pt-1">{String(position + 1).padStart(2, '0')}</span>
+              <div>
+                <span className="flex h-9 w-9 items-center justify-center border border-brand-800/20 text-brand-700">
+                  <card.icon className="h-4 w-4" aria-hidden />
+                </span>
+                <h3 className="mt-3 font-serif text-lg font-medium text-brand-900 text-balance">{card.title}</h3>
+                <p className="mt-2 max-w-measure text-small text-stone">{card.text}</p>
+              </div>
             </div>
           ))}
         </div>
@@ -154,7 +158,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
 
       {reviews.length > 0 && (
         <Section tone="canvas">
-          <SectionHeading title={reviewsT('title')} subtitle={reviewsT('subtitle')} />
+          <SectionHeading index="05" title={reviewsT('title')} subtitle={reviewsT('subtitle')} />
           <ReviewsCarousel
             reviews={reviews}
             locale={locale}
@@ -164,20 +168,20 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
       )}
 
       <Section tone="white">
-        <SectionHeading title={faq('title')} subtitle={faq('subtitle')} />
+        <SectionHeading index="06" title={faq('title')} subtitle={faq('subtitle')} />
         <FaqAccordion items={faqs} />
       </Section>
 
-      <section className="bg-brand-700 py-16 md:py-20">
-        <div className="container flex flex-col items-center gap-6 text-center">
-          <div className="max-w-2xl">
-            <span aria-hidden className="mx-auto mb-4 block h-px w-10 bg-sunset-500/80" />
+      <section className="bg-brand-700 py-16 md:py-24">
+        <div className="mx-auto flex max-w-container flex-col gap-8 px-6 lg:flex-row lg:items-end lg:justify-between lg:px-8">
+          <div className="max-w-xl">
+            <span aria-hidden className="mb-5 block h-px w-14 bg-sunset-500" />
             <h2 className="font-serif text-heading font-medium text-cream text-balance">{newsletter('title')}</h2>
-            <p className="mx-auto mt-3 max-w-measure text-small text-cream/90">{newsletter('subtitle')}</p>
+            <p className="mt-3 max-w-measure text-small text-cream/85">{newsletter('subtitle')}</p>
           </div>
           <div className="w-full max-w-xl">
             <NewsletterForm />
-            <p className="mt-2 text-xs text-cream/75">{newsletter('consent')}</p>
+            <p className="mt-2 text-xs text-cream/70">{newsletter('consent')}</p>
           </div>
         </div>
       </section>

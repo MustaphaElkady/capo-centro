@@ -108,13 +108,27 @@
     @apply text-xs font-semibold uppercase tracking-[0.18em] text-brand-600;
   }
 
-  /* One surface language: paper card on a line, never a raw palette value. */
+  /* Editorial surface: a hairline box, square corners, no shadow. */
   .surface {
-    @apply rounded-card border border-line bg-paper shadow-card;
+    @apply border border-line bg-paper;
+    border-radius: 0;
   }
 
   .surface-sand {
-    @apply rounded-card border border-sand-200 bg-sand-50;
+    @apply border border-sand-200 bg-sand-50;
+    border-radius: 0;
+  }
+
+  /* Display type for the first screen: one size, fluid, tight. */
+  .display-hero {
+    font-size: clamp(2.6rem, 6vw, 5rem);
+    line-height: 0.98;
+    letter-spacing: -0.028em;
+  }
+
+  /* Numbered section label, set like a folio in a printed guide. */
+  .section-index {
+    @apply font-sans text-overline uppercase tracking-[0.24em] text-stone;
   }
 
   /* Interactive surface: lifts on hover, holds still under reduced motion. */
