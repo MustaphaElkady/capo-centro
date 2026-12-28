@@ -93,7 +93,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
       <ShowcaseStrip title={showcaseT('title')} tiles={showcaseTiles} />
 
       <Section tone="canvas">
-        <SectionHeading title={t('bestSellers.title')} subtitle={t('bestSellers.subtitle')} />
+        <SectionHeading index="01" title={t('bestSellers.title')} subtitle={t('bestSellers.subtitle')} />
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {bestsellers.map((trip) => (
             <TripCard
@@ -108,7 +108,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
       </Section>
 
       <Section tone="white">
-        <SectionHeading title={t('propertiesSection.title')} subtitle={t('propertiesSection.subtitle')} />
+        <SectionHeading index="02" title={t('propertiesSection.title')} subtitle={t('propertiesSection.subtitle')} />
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {properties.slice(0, 3).map((hotel) => (
             <HotelCard
@@ -123,7 +123,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
       </Section>
 
       <Section tone="white">
-        <SectionHeading title={t('destinationsSection.title')} subtitle={t('destinationsSection.subtitle')} />
+        <SectionHeading index="03" title={t('destinationsSection.title')} subtitle={t('destinationsSection.subtitle')} />
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {destinations.map((destination) => (
             <DestinationCard
@@ -138,7 +138,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
       </Section>
 
       <Section tone="sand">
-        <SectionHeading title={whyUs('title')} subtitle={whyUs('subtitle')} />
+        <SectionHeading index="04" title={whyUs('title')} subtitle={whyUs('subtitle')} />
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {cards.map((card) => (
             <div key={card.title} className="surface card-lift p-6">
@@ -154,7 +154,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
 
       {reviews.length > 0 && (
         <Section tone="canvas">
-          <SectionHeading title={reviewsT('title')} subtitle={reviewsT('subtitle')} />
+          <SectionHeading index="05" title={reviewsT('title')} subtitle={reviewsT('subtitle')} />
           <ReviewsCarousel
             reviews={reviews}
             locale={locale}
@@ -164,7 +164,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
       )}
 
       <Section tone="white">
-        <SectionHeading title={faq('title')} subtitle={faq('subtitle')} />
+        <SectionHeading index="06" title={faq('title')} subtitle={faq('subtitle')} />
         <FaqAccordion items={faqs} />
       </Section>
 

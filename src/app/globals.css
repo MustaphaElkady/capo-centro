@@ -136,6 +136,18 @@
     max-width: 68ch;
   }
 
+  /* Display type for the first screen: one size, fluid, tight. */
+  .display-hero {
+    font-size: clamp(2.6rem, 6vw, 5rem);
+    line-height: 0.98;
+    letter-spacing: -0.028em;
+  }
+
+  /* Numbered section label, set like a folio in a printed guide. */
+  .section-index {
+    @apply font-sans text-overline uppercase tracking-[0.24em] text-stone;
+  }
+
   .prose-article {
     @apply text-small leading-7 text-stone;
   }
