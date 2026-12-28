@@ -180,6 +180,9 @@
     "invalid": "Podaj poprawny adres e-mail.",
     "consent": "Bez spamu. Wypisanie jednym kliknięciem."
   },
+  "showcase": {
+    "title": "Z naszych wycieczek"
+  },
   "trips": {
     "metaTitle": "Wycieczki i wyjazdy",
     "metaDescription": "Snorkeling, nurkowanie, kultura i historia między Morzem Czerwonym a Nilem.",

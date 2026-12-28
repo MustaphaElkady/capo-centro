@@ -180,6 +180,9 @@
     "invalid": "Inserisci un indirizzo email valido.",
     "consent": "Niente spam. Disiscrizione con un clic."
   },
+  "showcase": {
+    "title": "Dai nostri viaggi"
+  },
   "trips": {
     "metaTitle": "Tour e escursioni",
     "metaDescription": "Snorkeling, immersioni, cultura e storia tra Mar Rosso e Nilo.",

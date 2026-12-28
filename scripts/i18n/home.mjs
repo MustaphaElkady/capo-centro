@@ -73,4 +73,7 @@ export const home = {
     invalid: t("Please enter a valid email address.", "Inserisci un indirizzo email valido.", "Podaj poprawny adres e-mail.", "Bitte eine gültige E-Mail-Adresse eingeben."),
     consent: t("No spam. Unsubscribe in one click.", "Niente spam. Disiscrizione con un clic.", "Bez spamu. Wypisanie jednym kliknięciem.", "Kein Spam. Abmeldung mit einem Klick."),
   },
+  showcase: {
+    title: t("From our trips", "Dai nostri viaggi", "Z naszych wycieczek", "Aus unseren Reisen"),
+  },
 };

@@ -180,6 +180,9 @@
     "invalid": "Please enter a valid email address.",
     "consent": "No spam. Unsubscribe in one click."
   },
+  "showcase": {
+    "title": "From our trips"
+  },
   "trips": {
     "metaTitle": "Trips & Tours",
     "metaDescription": "Snorkelling, diving, culture and history trips across the Red Sea and the Nile.",

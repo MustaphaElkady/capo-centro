@@ -180,6 +180,9 @@
     "invalid": "Bitte eine gültige E-Mail-Adresse eingeben.",
     "consent": "Kein Spam. Abmeldung mit einem Klick."
   },
+  "showcase": {
+    "title": "Aus unseren Reisen"
+  },
   "trips": {
     "metaTitle": "Touren & Ausflüge",
     "metaDescription": "Schnorchel-, Tauch-, Kultur- und Geschichtsreisen zwischen Rotem Meer und Nil.",
