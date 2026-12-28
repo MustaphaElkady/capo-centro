@@ -41,7 +41,7 @@ export function Header({ locale, phone }: { locale: Locale; phone?: string }) {
               key={link.key}
               href={link.href}
               className={cn(
-                'rounded-control px-3 py-2 text-small font-medium transition',
+                'whitespace-nowrap rounded-control px-3 py-2 text-small font-medium transition',
                 isActive(link.href) ? 'bg-brand-800 text-sunset-500' : 'text-cream hover:text-sunset-500'
               )}
             >
@@ -61,7 +61,7 @@ export function Header({ locale, phone }: { locale: Locale; phone?: string }) {
           <LanguageSwitcher locale={locale} label={t('language')} />
           <Link
             href="/trips"
-            className="hidden h-12 items-center rounded-control bg-sunset-500 px-6 text-label font-medium tracking-[0.02em] text-brand-700 transition hover:bg-sunset-300 sm:inline-flex"
+            className="hidden h-12 items-center whitespace-nowrap rounded-control bg-sunset-500 px-6 text-label font-medium tracking-[0.02em] text-brand-700 transition hover:bg-sunset-300 sm:inline-flex"
           >
             {t('bookNow')}
           </Link>

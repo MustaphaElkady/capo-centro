@@ -13,7 +13,7 @@ export const common = {
     properties: t("Properties", "Soggiorni", "Noclegi", "Unterkünfte"),
     transfers: t("Transfers", "Transfer", "Transfery", "Transfers"),
     destinations: t("Destinations", "Destinazioni", "Kierunki", "Reiseziele"),
-    plan: t("Plan your trip", "Pianifica il viaggio", "Zaplanuj podróż", "Reise planen"),
+    plan: t("Plan trip", "Pianifica", "Plan", "Planen"),
     blog: t("Blog", "Blog", "Blog", "Blog"),
     contact: t("Contact", "Contatti", "Kontakt", "Kontakt"),
     bookNow: t("Book Now", "Prenota ora", "Zarezerwuj", "Jetzt buchen"),
