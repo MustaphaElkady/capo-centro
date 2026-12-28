@@ -11,6 +11,7 @@
     "properties": "Unterkünfte",
     "transfers": "Transfers",
     "destinations": "Reiseziele",
+    "plan": "Reise planen",
     "blog": "Blog",
     "contact": "Kontakt",
     "bookNow": "Jetzt buchen",
@@ -380,6 +381,17 @@
     "messagePlaceholder": "Wir sind zwei Erwachsene und ein Kind und denken an die letzte Aprilwoche…",
     "responseTime": "Wir antworten auf WhatsApp."
   },
+  "planPage": {
+    "metaTitle": "Reise planen",
+    "title": "Wie viele Tage haben Sie?",
+    "subtitle": "Wählen Sie eine Dauer, und wir legen eine Route am Roten Meer und am Nil aus den Touren, die wir wirklich anbieten, Etappe für Etappe.",
+    "heading": "Ein vorgeschlagener Verlauf",
+    "nightsIn": "{count} Nächte in",
+    "note": "Das ist ein Vorschlag, keine Buchung. Wir bestätigen Termine und Verfügbarkeit mit Ihnen, bevor etwas reserviert wird.",
+    "cta": "Plan per WhatsApp senden",
+    "homeTitle": "Nach Tagen planen",
+    "homeSubtitle": "Sagen Sie uns, wie lange Sie bleiben, und wir legen eine Route am Roten Meer und am Nil aus."
+  },
   "faqPage": {
     "moreQuestions": "Weitere Fragen, die uns gestellt werden",
     "metaTitle": "FAQ",
@@ -663,8 +675,5 @@
       "received": "Eingegangen",
       "notConfigured": "Supabase ist nicht konfiguriert — diese Liste ist nur Demo. Setze die Umgebungsvariablen, um echte Daten zu verwalten."
     }
-  },
-  "showcase": {
-    "title": "Aus unseren Reisen"
   }
 }

@@ -229,6 +229,32 @@ export const pages = {
     messagePlaceholder: t("We are two adults and one child, thinking about the last week of April…", "Siamo due adulti e un bambino, pensiamo all'ultima settimana di aprile…", "Jesteśmy we dwoje z dzieckiem, myślimy o ostatnim tygodniu kwietnia…", "Wir sind zwei Erwachsene und ein Kind und denken an die letzte Aprilwoche…"),
     responseTime: t("We answer on WhatsApp.", "Rispondiamo su WhatsApp.", "Odpowiadamy na WhatsAppie.", "Wir antworten auf WhatsApp."),
   },
+  planPage: {
+    metaTitle: t("Plan your trip", "Pianifica il viaggio", "Zaplanuj podróż", "Reise planen"),
+    title: t("How many days do you have?", "Quanti giorni hai a disposizione?", "Ile masz dni do dyspozycji?", "Wie viele Tage haben Sie?"),
+    subtitle: t(
+      "Pick a length and we will lay out a route across the Red Sea and the Nile from the trips we actually run, one stop at a time.",
+      "Scegli una durata e ti proponiamo un percorso tra Mar Rosso e Nilo con i viaggi che organizziamo davvero, tappa per tappa.",
+      "Wybierz długość pobytu, a ułożymy trasę nad Morzem Czerwonym i nad Nilem z wycieczek, które naprawdę prowadzimy, etap po etapie.",
+      "Wählen Sie eine Dauer, und wir legen eine Route am Roten Meer und am Nil aus den Touren, die wir wirklich anbieten, Etappe für Etappe."
+    ),
+    heading: t("A suggested route", "Un percorso suggerito", "Sugerowana trasa", "Ein vorgeschlagener Verlauf"),
+    nightsIn: t("{count} nights in", "{count} notti a", "{count} nocy w", "{count} Nächte in"),
+    note: t(
+      "This is a suggestion, not a booking. We confirm dates and availability with you before anything is reserved.",
+      "È un suggerimento, non una prenotazione. Confermiamo date e disponibilità con te prima di riservare qualsiasi cosa.",
+      "To propozycja, nie rezerwacja. Daty i dostępność potwierdzamy z Tobą, zanim cokolwiek zostanie zarezerwowane.",
+      "Das ist ein Vorschlag, keine Buchung. Wir bestätigen Termine und Verfügbarkeit mit Ihnen, bevor etwas reserviert wird."
+    ),
+    cta: t("Send this plan on WhatsApp", "Invia il programma su WhatsApp", "Wyślij plan przez WhatsApp", "Plan per WhatsApp senden"),
+    homeTitle: t("Plan by days", "Pianifica per giorni", "Plan według dni", "Nach Tagen planen"),
+    homeSubtitle: t(
+      "Tell us how long you are staying and we will lay out a route across the Red Sea and the Nile.",
+      "Dicci quanto resti e ti proponiamo un percorso tra Mar Rosso e Nilo.",
+      "Powiedz nam, jak długo zostajesz, a ułożymy trasę nad Morzem Czerwonym i nad Nilem.",
+      "Sagen Sie uns, wie lange Sie bleiben, und wir legen eine Route am Roten Meer und am Nil aus."
+    ),
+  },
   faqPage: {
     moreQuestions: t("More questions we are asked", "Altre domande che ci fanno", "Inne pytania, które dostajemy", "Weitere Fragen, die uns gestellt werden"),
     metaTitle: t("FAQ", "Domande frequenti", "FAQ", "FAQ"),

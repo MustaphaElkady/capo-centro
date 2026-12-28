@@ -1,6 +1,7 @@
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import type { Metadata } from 'next';
-import { ShieldCheck, BadgeCheck, CreditCard, Headphones } from 'lucide-react';
+import Link from 'next/link';
+import { ArrowRight, ShieldCheck, BadgeCheck, CreditCard, Headphones } from 'lucide-react';
 import { Hero } from '@/components/home/hero';
 import { ShowcaseStrip } from '@/components/home/showcase-strip';
 import { ReviewsCarousel } from '@/components/home/reviews-carousel';
@@ -33,7 +34,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
   const locale: Locale = isLocale(raw) ? raw : 'en';
   setRequestLocale(locale);
 
-  const [t, common, tripsT, whyUs, reviewsT, faq, newsletter, hotelsT, showcaseT] = await Promise.all([
+  const [t, common, tripsT, whyUs, reviewsT, faq, newsletter, hotelsT, showcaseT, planT] = await Promise.all([
     getTranslations(),
     getTranslations('common'),
     getTranslations('trips'),
@@ -43,6 +44,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
     getTranslations('newsletter'),
     getTranslations('hotels'),
     getTranslations('showcase'),
+    getTranslations('planPage'),
   ]);
 
   const [destinations, bestsellers, counts, reviews, properties, allTrips] = await Promise.all([
@@ -91,6 +93,33 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
       />
 
       <ShowcaseStrip title={showcaseT('title')} tiles={showcaseTiles} />
+
+      <Section tone="sand">
+        <div className="flex flex-col gap-6 border-t border-sand-300 pt-8 md:flex-row md:items-end md:justify-between">
+          <div className="max-w-xl">
+            <h2 className="font-serif text-heading font-medium text-brand-900 text-balance">{planT('homeTitle')}</h2>
+            <p className="mt-3 max-w-measure text-small text-stone">{planT('homeSubtitle')}</p>
+          </div>
+          <div className="flex flex-wrap gap-2">
+            {[3, 7, 10].map((length) => (
+              <Link
+                key={length}
+                href={`/${locale}/plan?days=${length}`}
+                className="inline-flex h-11 items-center rounded-chip border border-brand-800/25 px-4 text-small font-medium text-brand-800 transition-colors duration-hover ease-smooth hover:border-brand-700 hover:bg-paper"
+              >
+                {length} {common('days')}
+              </Link>
+            ))}
+            <Link
+              href={`/${locale}/plan`}
+              className="inline-flex h-11 items-center gap-2 rounded-chip bg-brand-700 px-4 text-small font-medium text-cream transition-colors duration-hover ease-smooth hover:bg-brand-500"
+            >
+              {planT('metaTitle')}
+              <ArrowRight className="h-4 w-4 rtl:rotate-180" aria-hidden />
+            </Link>
+          </div>
+        </div>
+      </Section>
 
       <Section tone="canvas">
         <SectionHeading index="01" title={t('bestSellers.title')} subtitle={t('bestSellers.subtitle')} />

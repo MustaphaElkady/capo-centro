@@ -11,6 +11,7 @@
     "properties": "Soggiorni",
     "transfers": "Transfer",
     "destinations": "Destinazioni",
+    "plan": "Pianifica il viaggio",
     "blog": "Blog",
     "contact": "Contatti",
     "bookNow": "Prenota ora",
@@ -380,6 +381,17 @@
     "messagePlaceholder": "Siamo due adulti e un bambino, pensiamo all'ultima settimana di aprile…",
     "responseTime": "Rispondiamo su WhatsApp."
   },
+  "planPage": {
+    "metaTitle": "Pianifica il viaggio",
+    "title": "Quanti giorni hai a disposizione?",
+    "subtitle": "Scegli una durata e ti proponiamo un percorso tra Mar Rosso e Nilo con i viaggi che organizziamo davvero, tappa per tappa.",
+    "heading": "Un percorso suggerito",
+    "nightsIn": "{count} notti a",
+    "note": "È un suggerimento, non una prenotazione. Confermiamo date e disponibilità con te prima di riservare qualsiasi cosa.",
+    "cta": "Invia il programma su WhatsApp",
+    "homeTitle": "Pianifica per giorni",
+    "homeSubtitle": "Dicci quanto resti e ti proponiamo un percorso tra Mar Rosso e Nilo."
+  },
   "faqPage": {
     "moreQuestions": "Altre domande che ci fanno",
     "metaTitle": "Domande frequenti",
@@ -663,8 +675,5 @@
       "received": "Ricevuto",
       "notConfigured": "Supabase non è configurato: questa lista è solo dimostrativa. Imposta le variabili d'ambiente per gestire i dati reali."
     }
-  },
-  "showcase": {
-    "title": "Dai nostri viaggi"
   }
 }

@@ -11,6 +11,7 @@
     "properties": "Properties",
     "transfers": "Transfers",
     "destinations": "Destinations",
+    "plan": "Plan your trip",
     "blog": "Blog",
     "contact": "Contact",
     "bookNow": "Book Now",
@@ -380,6 +381,17 @@
     "messagePlaceholder": "We are two adults and one child, thinking about the last week of April…",
     "responseTime": "We answer on WhatsApp."
   },
+  "planPage": {
+    "metaTitle": "Plan your trip",
+    "title": "How many days do you have?",
+    "subtitle": "Pick a length and we will lay out a route across the Red Sea and the Nile from the trips we actually run, one stop at a time.",
+    "heading": "A suggested route",
+    "nightsIn": "{count} nights in",
+    "note": "This is a suggestion, not a booking. We confirm dates and availability with you before anything is reserved.",
+    "cta": "Send this plan on WhatsApp",
+    "homeTitle": "Plan by days",
+    "homeSubtitle": "Tell us how long you are staying and we will lay out a route across the Red Sea and the Nile."
+  },
   "faqPage": {
     "moreQuestions": "More questions we are asked",
     "metaTitle": "FAQ",
@@ -663,8 +675,5 @@
       "received": "Received",
       "notConfigured": "Supabase is not configured, so this list is read-only demo data. Set the environment variables to manage real records."
     }
-  },
-  "showcase": {
-    "title": "From our trips"
   }
 }

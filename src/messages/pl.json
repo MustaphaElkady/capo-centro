@@ -11,6 +11,7 @@
     "properties": "Noclegi",
     "transfers": "Transfery",
     "destinations": "Kierunki",
+    "plan": "Zaplanuj podróż",
     "blog": "Blog",
     "contact": "Kontakt",
     "bookNow": "Zarezerwuj",
@@ -380,6 +381,17 @@
     "messagePlaceholder": "Jesteśmy we dwoje z dzieckiem, myślimy o ostatnim tygodniu kwietnia…",
     "responseTime": "Odpowiadamy na WhatsAppie."
   },
+  "planPage": {
+    "metaTitle": "Zaplanuj podróż",
+    "title": "Ile masz dni do dyspozycji?",
+    "subtitle": "Wybierz długość pobytu, a ułożymy trasę nad Morzem Czerwonym i nad Nilem z wycieczek, które naprawdę prowadzimy, etap po etapie.",
+    "heading": "Sugerowana trasa",
+    "nightsIn": "{count} nocy w",
+    "note": "To propozycja, nie rezerwacja. Daty i dostępność potwierdzamy z Tobą, zanim cokolwiek zostanie zarezerwowane.",
+    "cta": "Wyślij plan przez WhatsApp",
+    "homeTitle": "Plan według dni",
+    "homeSubtitle": "Powiedz nam, jak długo zostajesz, a ułożymy trasę nad Morzem Czerwonym i nad Nilem."
+  },
   "faqPage": {
     "moreQuestions": "Inne pytania, które dostajemy",
     "metaTitle": "FAQ",
@@ -663,8 +675,5 @@
       "received": "Otrzymano",
       "notConfigured": "Supabase nie jest skonfigurowany — ta lista jest demonstracyjna. Ustaw zmienne środowiskowe, aby zarządzać danymi."
     }
-  },
-  "showcase": {
-    "title": "Z naszych wycieczek"
   }
 }

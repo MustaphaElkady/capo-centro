@@ -14,6 +14,7 @@ import type { Locale } from '@/i18n/routing';
 const links = [
   { href: '/', key: 'home' },
   { href: '/trips', key: 'trips' },
+  { href: '/plan', key: 'plan' },
   { href: '/hotels', key: 'properties' },
   { href: '/transfers', key: 'transfers' },
   { href: '/blog', key: 'blog' },
