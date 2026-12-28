@@ -26,10 +26,10 @@ export function Logo({
     variant === 'icon' ? 'h-8 w-auto lg:h-[42px]' : 'h-8 w-auto lg:h-[42px]';
 
   const wordmark = (
-    <span className="flex flex-col gap-1">
+    <span className="flex shrink-0 flex-col gap-1 whitespace-nowrap">
       <span
         className={cn(
-          'font-sans text-[13px] font-medium uppercase leading-none tracking-[0.13em] lg:text-[15px]',
+          'whitespace-nowrap font-sans text-[13px] font-medium uppercase leading-none tracking-[0.13em] lg:text-[15px]',
           wordColour
         )}
       >
@@ -38,7 +38,7 @@ export function Logo({
       {/* The descriptor is part of the lockup: lighter and smaller than the wordmark, never equal to it. */}
       <span
         className={cn(
-          'font-sans text-[8.5px] font-normal uppercase leading-none tracking-[0.13em] lg:text-[9.5px]',
+          'whitespace-nowrap font-sans text-[8.5px] font-normal uppercase leading-none tracking-[0.13em] lg:text-[9.5px]',
           tone === 'gold' ? 'text-sunset-500/80' : 'text-brand-700/75'
         )}
       >

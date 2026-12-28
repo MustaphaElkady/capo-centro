@@ -85,7 +85,7 @@ export function DestinationCard({
   return (
     <Link
       href={`/${locale}/destinations/${destination.slug}`}
-      className="group card-lift relative flex aspect-[3/4] overflow-hidden rounded-card shadow-card"
+      className="group card-lift relative flex aspect-[3/4] overflow-hidden rounded-card bg-sand-100 shadow-card"
     >
       <Image src={destination.image_url} alt={text(destination.image_alt_i18n ?? null, locale) || name} fill sizes="(max-width: 768px) 100vw, 33vw" className="object-cover transition duration-image ease-smooth group-hover:scale-[1.04] motion-reduce:transform-none motion-reduce:transition-none" />
       <div className="absolute inset-0 bg-gradient-to-t from-brand-900/85 via-brand-900/20 to-transparent" />
