@@ -141,12 +141,12 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
         <SectionHeading title={whyUs('title')} subtitle={whyUs('subtitle')} />
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {cards.map((card) => (
-            <div key={card.title} className="rounded-2xl border border-sand-200 bg-white p-6 shadow-card">
+            <div key={card.title} className="surface card-lift p-6">
               <span className="flex h-11 w-11 items-center justify-center rounded-full bg-brand-50 text-brand-600">
                 <card.icon className="h-5 w-5" aria-hidden />
               </span>
-              <h3 className="mt-4 font-serif text-lg font-semibold text-brand-900">{card.title}</h3>
-              <p className="mt-2 text-sm leading-6 text-slate-600">{card.text}</p>
+              <h3 className="mt-4 font-serif text-lg font-semibold text-brand-900 text-balance">{card.title}</h3>
+              <p className="mt-2 text-small text-stone">{card.text}</p>
             </div>
           ))}
         </div>
@@ -168,15 +168,16 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
         <FaqAccordion items={faqs} />
       </Section>
 
-      <section className="bg-brand-700 py-16">
+      <section className="bg-brand-700 py-16 md:py-20">
         <div className="container flex flex-col items-center gap-6 text-center">
           <div className="max-w-2xl">
-            <h2 className="font-serif text-3xl font-semibold text-white md:text-4xl">{newsletter('title')}</h2>
-            <p className="mt-3 text-sm leading-6 text-white/90">{newsletter('subtitle')}</p>
+            <span aria-hidden className="mx-auto mb-4 block h-px w-10 bg-sunset-500/80" />
+            <h2 className="font-serif text-heading font-medium text-cream text-balance">{newsletter('title')}</h2>
+            <p className="mx-auto mt-3 max-w-measure text-small text-cream/90">{newsletter('subtitle')}</p>
           </div>
           <div className="w-full max-w-xl">
             <NewsletterForm />
-            <p className="mt-2 text-xs text-white/80">{newsletter('consent')}</p>
+            <p className="mt-2 text-xs text-cream/75">{newsletter('consent')}</p>
           </div>
         </div>
       </section>

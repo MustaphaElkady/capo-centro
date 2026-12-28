@@ -45,10 +45,31 @@
   --radius-pill: 999px;
   --ease: cubic-bezier(0.2, 0, 0.2, 1);
   --dur: 180ms;
+
+  /* Motion scale: one duration per job, exit faster than enter. */
+  --dur-micro: 120ms;
+  --dur-hover: 180ms;
+  --dur-enter: 280ms;
+  --dur-image: 600ms;
+  --ease-out: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --ease-in: cubic-bezier(0.4, 0, 1, 1);
+
+  /* Elevation: resting, then the hover lift. */
+  --shadow-1: 0 1px 2px rgba(18, 32, 31, 0.06);
+  --shadow-2: 0 14px 30px -20px rgba(18, 32, 31, 0.42);
+
+  /* Section rhythm, mobile first: 64px, then 96px from 768px up. */
+  --space-section: 64px;
 }
 
 @media (min-width: 1024px) {
   :root { --gutter: 32px; }
+}
+
+@media (min-width: 768px) {
+  :root {
+    --space-section: 96px;
+  }
 }
 
 @layer base {
@@ -61,7 +82,9 @@
   h1 { @apply font-serif font-medium text-display-l; }
   h2 { @apply font-serif font-medium text-heading; }
   h3 { @apply font-serif font-medium text-subheading; }
-  p { @apply text-body; }
+  /* Bound the measure and let the browser balance short headings. */
+  h1, h2, h3 { text-wrap: balance; }
+  p { @apply text-body; text-wrap: pretty; }
   ::selection {
     background: #DCEDED;
     color: #092337;
@@ -74,7 +97,7 @@
 
 @layer components {
   .section {
-    @apply py-14 md:py-20;
+    padding-block: var(--space-section);
   }
 
   .section-tight {
@@ -85,8 +108,36 @@
     @apply text-xs font-semibold uppercase tracking-[0.18em] text-brand-600;
   }
 
+  /* One surface language: paper card on a line, never a raw palette value. */
+  .surface {
+    @apply rounded-card border border-line bg-paper shadow-card;
+  }
+
+  .surface-sand {
+    @apply rounded-card border border-sand-200 bg-sand-50;
+  }
+
+  /* Interactive surface: lifts on hover, holds still under reduced motion. */
+  .card-lift {
+    transition:
+      transform var(--dur-hover) var(--ease-out),
+      box-shadow var(--dur-hover) var(--ease-out),
+      border-color var(--dur-hover) var(--ease-out);
+  }
+
+  .card-lift:hover,
+  .card-lift:focus-within {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-2);
+    border-color: var(--color-sand-300);
+  }
+
+  .measure {
+    max-width: 68ch;
+  }
+
   .prose-article {
-    @apply text-[15px] leading-7 text-slate-700;
+    @apply text-small leading-7 text-stone;
   }
 
   .prose-article p {
@@ -106,5 +157,14 @@
   .no-scrollbar {
     -ms-overflow-style: none;
     scrollbar-width: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card-lift,
+  .card-lift:hover,
+  .card-lift:focus-within {
+    transition: none;
+    transform: none;
   }
 }

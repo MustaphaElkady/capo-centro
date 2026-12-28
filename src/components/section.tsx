@@ -15,7 +15,7 @@ export function Section({
     <section
       id={id}
       className={cn(
-        'scroll-mt-24 py-24 md:py-16',
+        'scroll-mt-24 py-16 md:py-24',
         tone === 'white' && 'bg-paper',
         tone === 'sand' && 'bg-sand-100',
         tone === 'canvas' && 'bg-paper',
@@ -40,9 +40,17 @@ export function SectionHeading({
 }) {
   return (
     <div className={cn('mb-10 max-w-2xl', align === 'center' ? 'mx-auto text-center' : 'text-start')}>
-      {eyebrow && <p className="eyebrow">{eyebrow}</p>}
-      <h2 className="mt-2 scroll-mt-28 font-serif text-heading font-medium text-brand-900">{title}</h2>
-      {subtitle && <p className="mt-3 text-body text-stone">{subtitle}</p>}
+      {eyebrow && (
+        <p className="eyebrow">
+          <span
+            aria-hidden
+            className={cn('mb-3 block h-px w-10 bg-sunset-700/70', align === 'center' ? 'mx-auto' : 'ms-0')}
+          />
+          {eyebrow}
+        </p>
+      )}
+      <h2 className="mt-2 scroll-mt-28 font-serif text-heading font-medium text-brand-900 text-balance">{title}</h2>
+      {subtitle && <p className="mx-auto mt-3 max-w-measure text-body text-stone">{subtitle}</p>}
     </div>
   );
 }

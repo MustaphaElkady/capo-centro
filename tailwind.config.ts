@@ -76,7 +76,23 @@ const config: Config = {
       },
       boxShadow: {
         card: '0 1px 2px rgba(18, 32, 31, 0.06)',
+        lift: '0 14px 30px -20px rgba(18, 32, 31, 0.42)',
         sticky: '0 18px 40px -28px rgba(18, 32, 31, 0.45)',
+      },
+      /* One duration per job: micro feedback, hover, enter, image. */
+      transitionDuration: {
+        micro: '120ms',
+        hover: '180ms',
+        enter: '280ms',
+        image: '600ms',
+      },
+      transitionTimingFunction: {
+        smooth: 'cubic-bezier(0.22, 0.61, 0.36, 1)',
+        exit: 'cubic-bezier(0.4, 0, 1, 1)',
+      },
+      maxWidth: {
+        container: '1200px',
+        measure: '68ch',
       },
       keyframes: {
         marquee: {
@@ -87,7 +103,6 @@ const config: Config = {
       animation: {
         marquee: 'marquee 48s linear infinite',
       },
-      maxWidth: { container: '1200px' },
       height: { header: '76px' },
     },
   },

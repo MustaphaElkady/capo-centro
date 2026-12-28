@@ -32,35 +32,35 @@ export function TripCard({
 }) {
   const title = trip.title_i18n[locale] ?? trip.title_i18n.en;
   return (
-    <article className="group flex h-full flex-col overflow-hidden rounded-card border border-line bg-paper shadow-card">
-      <Link href={`/${locale}/trips/${trip.slug}`} className="relative block aspect-[16/10] overflow-hidden">
+    <article className="group surface card-lift flex h-full flex-col overflow-hidden">
+      <Link href={`/${locale}/trips/${trip.slug}`} className="relative block aspect-[4/3] overflow-hidden">
         <Image
           src={trip.images[0]}
           alt={title}
           fill
           sizes="(max-width: 768px) 100vw, 33vw"
-          className="object-cover"
+          className="object-cover transition duration-image ease-smooth group-hover:scale-[1.04] motion-reduce:transform-none motion-reduce:transition-none"
         />
-        <span className="absolute start-3 top-3 rounded-chip bg-sand-100 px-2.5 py-1 text-overline font-semibold text-brand-700">
+        <span className="absolute start-3 top-3 rounded-chip bg-paper/95 px-2.5 py-1 text-overline font-semibold text-brand-700 shadow-card">
           {categoryLabel}
         </span>
       </Link>
       <div className="flex flex-1 flex-col p-5">
-        <h3 className="font-serif text-subheading font-medium text-brand-900">
-          <Link href={`/${locale}/trips/${trip.slug}`} className="hover:text-brand-700">{title}</Link>
+        <h3 className="font-serif text-subheading font-medium text-brand-900 text-balance">
+          <Link href={`/${locale}/trips/${trip.slug}`} className="transition-colors duration-micro hover:text-brand-700">{title}</Link>
         </h3>
         <p className="mt-2 line-clamp-2 text-small text-stone">{trip.overview_i18n[locale] ?? trip.overview_i18n.en}</p>
-        <div className="mt-4 flex items-center gap-4 text-xs text-slate-500">
-          <span className="inline-flex items-center gap-1"><Clock className="h-3.5 w-3.5" aria-hidden />{trip.duration_days} {labels.days}</span>
+        <div className="mt-4 flex items-center gap-4 text-small text-stone">
+          <span className="inline-flex items-center gap-1.5"><Clock className="h-3.5 w-3.5" aria-hidden />{trip.duration_days} {labels.days}</span>
         </div>
-        <div className="mt-5 flex items-end justify-between border-t border-slate-100 pt-4">
+        <div className="mt-auto flex items-end justify-between gap-3 border-t border-line pt-4">
           <div>
-            <p className="text-overline text-stone">{labels.from}</p>
-            <p className="font-serif text-heading tabular-nums text-sunset-700">{money(trip.price, locale)}</p>
+            <p className="text-overline uppercase tracking-[0.14em] text-stone">{labels.from}</p>
+            <p className="font-serif text-heading font-medium tabular-nums text-brand-700">{money(trip.price, locale)}</p>
           </div>
           <Link
             href={`/${locale}/trips/${trip.slug}`}
-            className="h-8 rounded-chip bg-brand-700 px-4 text-small font-medium text-cream hover:bg-brand-500"
+            className="inline-flex h-11 items-center justify-center rounded-control bg-brand-700 px-4 text-small font-medium text-cream transition-colors duration-hover ease-smooth hover:bg-brand-500"
           >
             {labels.view}
           </Link>
@@ -85,12 +85,12 @@ export function DestinationCard({
   return (
     <Link
       href={`/${locale}/destinations/${destination.slug}`}
-      className="group relative flex aspect-[3/4] overflow-hidden rounded-card shadow-card"
+      className="group card-lift relative flex aspect-[3/4] overflow-hidden rounded-card shadow-card"
     >
-      <Image src={destination.image_url} alt={text(destination.image_alt_i18n ?? null, locale) || name} fill sizes="(max-width: 768px) 100vw, 33vw" className="object-cover" />
+      <Image src={destination.image_url} alt={text(destination.image_alt_i18n ?? null, locale) || name} fill sizes="(max-width: 768px) 100vw, 33vw" className="object-cover transition duration-image ease-smooth group-hover:scale-[1.04] motion-reduce:transform-none motion-reduce:transition-none" />
       <div className="absolute inset-0 bg-gradient-to-t from-brand-900/85 via-brand-900/20 to-transparent" />
       <div className="relative mt-auto w-full p-5 text-white">
-        <h3 className="font-serif text-subheading font-medium">{name}</h3>
+        <h3 className="font-serif text-subheading font-medium text-balance">{name}</h3>
         <p className="mt-1 flex items-center gap-1.5 text-xs text-white/80">
           <MapPin className="h-3.5 w-3.5" aria-hidden />
           {label.replace('{count}', String(tripCount))}
@@ -113,34 +113,34 @@ export function HotelCard({
 }) {
   const name = hotel.name_i18n[locale] ?? hotel.name_i18n.en;
   return (
-    <article className="group flex h-full flex-col overflow-hidden rounded-card border border-line bg-paper shadow-card">
-      <Link href={`/${locale}/hotels/${hotel.slug}`} className="relative block aspect-[16/10] overflow-hidden">
-        <Image src={hotel.images[0]} alt={name} fill sizes="(max-width: 768px) 100vw, 33vw" className="object-cover transition duration-500 group-hover:scale-105" />
-        <span className="absolute end-3 top-3 rounded-chip bg-sand-100 px-2.5 py-1 text-overline font-semibold text-brand-700">
+    <article className="group surface card-lift flex h-full flex-col overflow-hidden">
+      <Link href={`/${locale}/hotels/${hotel.slug}`} className="relative block aspect-[4/3] overflow-hidden">
+        <Image src={hotel.images[0]} alt={name} fill sizes="(max-width: 768px) 100vw, 33vw" className="object-cover transition duration-image ease-smooth group-hover:scale-[1.04] motion-reduce:transform-none motion-reduce:transition-none" />
+        <span className="absolute end-3 top-3 rounded-chip bg-paper/95 px-2.5 py-1 text-overline font-semibold text-brand-700 shadow-card">
           {money(hotel.price_per_night, locale)} {labels.perNight}
         </span>
       </Link>
       <div className="flex flex-1 flex-col p-5">
         <div className="flex items-center gap-2">
           <Stars rating={hotel.stars} label={labels.starClass.replace('%count', String(hotel.stars))} />
-          <span className="text-xs text-slate-500">{labels.starClass.replace('%count', String(hotel.stars))}</span>
+          <span className="text-small text-stone">{labels.starClass.replace('%count', String(hotel.stars))}</span>
         </div>
-        <h3 className="mt-2 font-serif text-subheading font-medium text-brand-900">
-          <Link href={`/${locale}/hotels/${hotel.slug}`} className="hover:text-brand-700">{name}</Link>
+        <h3 className="mt-2 font-serif text-subheading font-medium text-brand-900 text-balance">
+          <Link href={`/${locale}/hotels/${hotel.slug}`} className="transition-colors duration-micro hover:text-brand-700">{name}</Link>
         </h3>
-        <p className="mt-1 inline-flex items-center gap-1.5 text-xs text-slate-500">
+        <p className="mt-1 inline-flex items-center gap-1.5 text-small text-stone">
           <MapPin className="h-3.5 w-3.5" aria-hidden />
           {cityLabel}
         </p>
         <p className="mt-3 line-clamp-2 text-small text-stone">{hotel.description_i18n[locale] ?? hotel.description_i18n.en}</p>
         <div className="mt-4 flex flex-wrap gap-1.5">
           {(hotel.amenities_i18n[locale] ?? hotel.amenities_i18n.en).slice(0, 3).map((amenity) => (
-            <span key={amenity} className="rounded-full bg-sand-100 px-2.5 py-1 text-[11px] font-medium text-brand-800">{amenity}</span>
+            <span key={amenity} className="rounded-chip bg-sand-100 px-2.5 py-1 text-[11px] font-medium text-brand-800">{amenity}</span>
           ))}
         </div>
         <Link
           href={`/${locale}/hotels/${hotel.slug}`}
-          className="mt-5 inline-flex h-8 items-center justify-center rounded-chip bg-brand-700 px-4 text-small font-medium text-cream hover:bg-brand-500"
+          className="mt-5 inline-flex h-11 items-center justify-center rounded-control bg-brand-700 px-4 text-small font-medium text-cream transition-colors duration-hover ease-smooth hover:bg-brand-500"
         >
           {labels.view}
         </Link>
@@ -167,21 +167,21 @@ export function VehicleCard({
   labels: { upTo: string; oneWay: string };
 }) {
   return (
-    <article className="overflow-hidden rounded-card border border-line bg-paper shadow-card">
+    <article className="surface card-lift overflow-hidden">
       <div className="relative aspect-[16/9]">
         <Image src={image} alt={name} fill sizes="(max-width: 768px) 100vw, 33vw" className="object-cover" />
       </div>
       <div className="p-5">
-        <h3 className="font-serif text-subheading font-medium text-brand-900">{name}</h3>
+        <h3 className="font-serif text-subheading font-medium text-brand-900 text-balance">{name}</h3>
         <p className="mt-2 text-small text-stone">{description}</p>
-        <div className="mt-4 flex items-center justify-between border-t border-slate-100 pt-4">
-          <span className="inline-flex items-center gap-1.5 text-xs text-slate-500">
+        <div className="mt-4 flex items-center justify-between border-t border-line pt-4">
+          <span className="inline-flex items-center gap-1.5 text-small text-stone">
             <Users className="h-3.5 w-3.5" aria-hidden />
             {labels.upTo}
           </span>
           <span className="text-right">
             <span className="block font-serif text-xl font-semibold text-brand-700">{money(price, locale)}</span>
-            <span className="text-[11px] uppercase tracking-wide text-slate-400">{labels.oneWay}</span>
+            <span className="text-[11px] uppercase tracking-wide text-stone">{labels.oneWay}</span>
           </span>
         </div>
       </div>
