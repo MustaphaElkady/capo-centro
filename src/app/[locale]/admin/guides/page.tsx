@@ -21,7 +21,7 @@ export default async function AdminGuidesPage({ params }: { params: Promise<{ lo
 
   const fields: FieldDef[] = [
     { name: 'name', label: entity('guidePersonName'), type: 'text', required: true },
-    { name: 'photo_url', label: entity('guidePhotoUrl'), type: 'url' },
+    { name: 'photo_url', label: entity('guidePhotoUrl'), type: 'url', required: true, hint: entity('photosHint') },
     { name: 'languages', label: entity('guideLanguages'), type: 'list', hint: entity('guideLanguagesHint') },
     { name: 'permission_granted', label: entity('permission'), type: 'checkbox', hint: entity('permissionHint') },
   ];

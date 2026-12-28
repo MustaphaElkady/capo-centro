@@ -1,13 +1,17 @@
-# Egypt Travel Experience — Desert Soul
+# Desert Soul Tours & Properties
 
-A production-ready, four-language Egypt tourism site: Next.js 15 (App Router, TypeScript,
-Server Components and Server Actions), Supabase (Postgres, Auth, Storage) and Cloudflare DNS
-in front of Vercel.
+A four-language Egypt tourism site: Next.js 15 (App Router, TypeScript, Server Components and
+Server Actions), Supabase (Postgres, Auth, Storage) and Vercel.
 
 - **Locales:** `en` (default), `it`, `pl`, `de` — all LTR.
-- **Brand:** Desert Soul badge in the header, Egypt Travel Experience in the footer.
-- **Palette:** deep teal `#0F5C6E` (hover `#0B4654`), off-white `#F8FAFC`, white cards, warm beige sections, amber newsletter banner, WhatsApp `#25D366`.
-- **Fonts:** Crimson Text (headings) and Inter (body), loaded with `next/font/google` including the `latin-ext` subset so Polish and German diacritics render correctly.
+- **Brand:** the approved DS monogram with the DESERT SOUL wordmark and the TOURS & PROPERTIES
+  descriptor, in the header and the footer. See `BRAND_GUIDE.md`.
+- **Palette:** Petrol Green `#063D40`, Sand Gold `#F4DCAE`, Ivory `#FCF9F1`, plus Stone
+  `#405461` for secondary copy and Lagoon `#006D70` for links and the focus ring. Gold on
+  petrol, petrol on ivory; never gold text on white.
+- **Fonts:** Fraunces (headings) and Inter (body and the wordmark), loaded with
+  `next/font/google` including the `latin-ext` subset so Polish and German diacritics render
+  correctly.
 
 ---
 

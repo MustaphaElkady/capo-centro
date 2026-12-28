@@ -1,0 +1,17 @@
+import { chromium } from 'playwright';
+const b = await chromium.launch({ channel:'chrome' });
+const p = await b.newPage({ viewport:{width:1440,height:900}, deviceScaleFactor:2 });
+await p.goto('http://localhost:3100/en', { waitUntil:'networkidle' });
+await p.waitForTimeout(500);
+const el = await p.$('header');
+await el.screenshot({ path:'/tmp/hdr-1440.png' });
+const p2 = await b.newPage({ viewport:{width:390,height:844}, deviceScaleFactor:2 });
+await p2.goto('http://localhost:3100/en', { waitUntil:'networkidle' });
+await p2.waitForTimeout(400);
+await (await p2.$('header')).screenshot({ path:'/tmp/hdr-390.png' });
+await p2.evaluate(()=>window.scrollTo(0, document.body.scrollHeight));
+await p2.waitForTimeout(600);
+await p2.screenshot({ path:'/tmp/footer-390.png' });
+const txt = await p2.evaluate(()=>document.querySelector('footer')?.innerText.slice(0,300));
+console.log(JSON.stringify(txt));
+await b.close();

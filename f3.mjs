@@ -1,0 +1,11 @@
+import { chromium } from 'playwright';
+const b = await chromium.launch({ channel:'chrome' });
+const p = await b.newPage({ viewport:{width:1440,height:900}, deviceScaleFactor:2 });
+await p.goto('http://localhost:3100/en', { waitUntil:'networkidle' });
+await p.evaluate(()=>window.scrollTo(0, document.body.scrollHeight));
+await p.waitForTimeout(600);
+await (await p.$('footer')).screenshot({ path:'/tmp/footer-fixed.png' });
+const lis = await p.evaluate(()=>[...document.querySelectorAll('footer ul li')].map(li=>li.innerText.trim()).filter(Boolean).length);
+const pins = await p.evaluate(()=>document.querySelectorAll('footer li svg').length);
+console.log('non-empty li:', lis, 'svg icons:', pins);
+await b.close();

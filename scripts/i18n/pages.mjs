@@ -97,9 +97,15 @@ export const pages = {
   hotels: {
     metaTitle: t("Hotels", "Hotel", "Hotele", "Hotels"),
     metaDescription: t("Beach resorts, dive hotels and city stays in Marsa Alam, Hurghada and Luxor.", "Resort sul mare, hotel per subacquei e soggiorni in città a Marsa Alam, Hurghada e Luxor.", "Resorty nad plażą, hotele nurkowe i miejskie pobyty w Marsa Alam, Hurghadzie i Luksorze.", "Strandresorts, Tauchhotels und Stadthotels in Marsa Alam, Hurghada und Luxor."),
-    title: t("Hotels & Accommodation", "Hotel e alloggi", "Hotele i noclegi", "Hotels & Unterkünfte"),
-    subtitle: t("Places we have slept in ourselves, from dive lodges to five-star resorts.", "Posti dove abbiamo dormito noi, dai dive lodge ai resort cinque stelle.", "Miejsca, w których sami spaliśmy — od baz nurkowych po hotele pięciogwiazdkowe.", "Orte, in denen wir selbst übernachtet haben — von Tauchlodges bis zu Fünf-Sterne-Resorts."),
+    title: t("Properties", "Soggiorni", "Noclegi", "Unterkünfte"),
+    subtitle: t("Hotels and apartments in Marsa Alam, Hurghada and Luxor, with the price and what each one offers.", "Hotel e appartamenti a Marsa Alam, Hurghada e Luxor, con il prezzo e quello che offrono.", "Hotele i apartamenty w Marsa Alam, Hurghadzie i Luksorze — z ceną i tym, co oferują.", "Hotels und Apartments in Marsa Alam, Hurghada und Luxor, mit Preis und Ausstattung."),
     city: t("City", "Città", "Miasto", "Stadt"),
+    starClass: t("%count-star", "%count stelle", "%count gwiazdki", "%count Sterne"),
+    noResultsText: t("No property matches these filters yet. Change a filter, or contact us and we will tell you what is available.", "Nessuna struttura corrisponde a questi filtri. Cambia un filtro oppure contattaci e ti diciamo cosa è disponibile.", "Żaden obiekt nie pasuje do tych filtrów. Zmień filtr lub napisz do nas — powiemy, co jest dostępne.", "Keine Unterkunft passt zu diesen Filtern. Ändere einen Filter oder kontaktiere uns — wir sagen dir, was verfügbar ist."),
+    propertyType: t("Property type", "Tipo di struttura", "Typ obiektu", "Objekttyp"),
+    anyType: t("Hotels and apartments", "Hotel e appartamenti", "Hotele i apartamenty", "Hotels und Apartments"),
+    typeHotel: t("Hotels", "Hotel", "Hotele", "Hotels"),
+    typeApartment: t("Apartments", "Appartamenti", "Apartamenty", "Apartments"),
     pricePerNight: t("Price per night", "Prezzo per notte", "Cena za noc", "Preis pro Nacht"),
     rating: t("Rating", "Valutazione", "Ocena", "Bewertung"),
     roomType: t("Room Type", "Tipo di camera", "Typ pokoju", "Zimmertyp"),
@@ -222,6 +228,32 @@ export const pages = {
     formSubtitle: t("Tell us dates, group size and what you want to see. We reply with a plan.", "Dicci date, numero di persone e cosa vuoi vedere. Rispondiamo con un programma.", "Podaj daty, liczbę osób i co chcesz zobaczyć. Odpowiemy planem.", "Nenne Daten, Gruppengröße und was du sehen willst. Wir antworten mit einem Plan."),
     messagePlaceholder: t("We are two adults and one child, thinking about the last week of April…", "Siamo due adulti e un bambino, pensiamo all'ultima settimana di aprile…", "Jesteśmy we dwoje z dzieckiem, myślimy o ostatnim tygodniu kwietnia…", "Wir sind zwei Erwachsene und ein Kind und denken an die letzte Aprilwoche…"),
     responseTime: t("We answer on WhatsApp.", "Rispondiamo su WhatsApp.", "Odpowiadamy na WhatsAppie.", "Wir antworten auf WhatsApp."),
+  },
+  planPage: {
+    metaTitle: t("Plan your trip", "Pianifica il viaggio", "Zaplanuj podróż", "Reise planen"),
+    title: t("How many days do you have?", "Quanti giorni hai a disposizione?", "Ile masz dni do dyspozycji?", "Wie viele Tage haben Sie?"),
+    subtitle: t(
+      "Pick a length and we will lay out a route across the Red Sea and the Nile from the trips we actually run, one stop at a time.",
+      "Scegli una durata e ti proponiamo un percorso tra Mar Rosso e Nilo con i viaggi che organizziamo davvero, tappa per tappa.",
+      "Wybierz długość pobytu, a ułożymy trasę nad Morzem Czerwonym i nad Nilem z wycieczek, które naprawdę prowadzimy, etap po etapie.",
+      "Wählen Sie eine Dauer, und wir legen eine Route am Roten Meer und am Nil aus den Touren, die wir wirklich anbieten, Etappe für Etappe."
+    ),
+    heading: t("A suggested route", "Un percorso suggerito", "Sugerowana trasa", "Ein vorgeschlagener Verlauf"),
+    nightsIn: t("{count} nights in", "{count} notti a", "{count} nocy w", "{count} Nächte in"),
+    note: t(
+      "This is a suggestion, not a booking. We confirm dates and availability with you before anything is reserved.",
+      "È un suggerimento, non una prenotazione. Confermiamo date e disponibilità con te prima di riservare qualsiasi cosa.",
+      "To propozycja, nie rezerwacja. Daty i dostępność potwierdzamy z Tobą, zanim cokolwiek zostanie zarezerwowane.",
+      "Das ist ein Vorschlag, keine Buchung. Wir bestätigen Termine und Verfügbarkeit mit Ihnen, bevor etwas reserviert wird."
+    ),
+    cta: t("Send this plan on WhatsApp", "Invia il programma su WhatsApp", "Wyślij plan przez WhatsApp", "Plan per WhatsApp senden"),
+    homeTitle: t("Plan by days", "Pianifica per giorni", "Plan według dni", "Nach Tagen planen"),
+    homeSubtitle: t(
+      "Tell us how long you are staying and we will lay out a route across the Red Sea and the Nile.",
+      "Dicci quanto resti e ti proponiamo un percorso tra Mar Rosso e Nilo.",
+      "Powiedz nam, jak długo zostajesz, a ułożymy trasę nad Morzem Czerwonym i nad Nilem.",
+      "Sagen Sie uns, wie lange Sie bleiben, und wir legen eine Route am Roten Meer und am Nil aus."
+    ),
   },
   faqPage: {
     moreQuestions: t("More questions we are asked", "Altre domande che ci fanno", "Inne pytania, które dostajemy", "Weitere Fragen, die uns gestellt werden"),

@@ -1,0 +1,15 @@
+import { chromium } from 'playwright';
+const b = await chromium.launch({ channel:'chrome' });
+const p = await b.newPage({ viewport:{width:1440,height:900}, deviceScaleFactor:2 });
+await p.goto('http://localhost:3100/en', { waitUntil:'networkidle' });
+await p.evaluate(()=>window.scrollTo(0, document.body.scrollHeight));
+await p.waitForTimeout(700);
+await (await p.$('footer')).screenshot({ path:'/tmp/footer-new.png' });
+const t = await p.evaluate(()=>document.querySelector('footer')?.innerText ?? '');
+console.log(JSON.stringify(t.slice(0,420)));
+await p.close();
+const p2 = await b.newPage({ viewport:{width:1440,height:900} });
+await p2.goto('http://localhost:3100/en/contact', { waitUntil:'networkidle' });
+const c = await p2.evaluate(()=>document.body.innerText);
+console.log('contact has address?', /Corniche/.test(c), '| licensed?', /licensed/i.test(c));
+await b.close();

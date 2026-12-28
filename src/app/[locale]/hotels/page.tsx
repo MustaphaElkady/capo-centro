@@ -21,7 +21,7 @@ export default async function HotelsPage({
   searchParams,
 }: {
   params: Promise<{ locale: string }>;
-  searchParams: Promise<{ city?: string; price?: string; rating?: string; room?: string }>;
+  searchParams: Promise<{ city?: string; price?: string; rating?: string; room?: string; type?: string }>;
 }) {
   const { locale: raw } = await params;
   const filters = await searchParams;
@@ -39,7 +39,7 @@ export default async function HotelsPage({
     return (
       <div className="mx-auto flex min-h-[50vh] max-w-container flex-col items-center justify-center px-6 text-center">
         <p className="text-body text-stone">{common('error')}</p>
-        <a href={`/${locale}/hotels`} className="mt-6 inline-flex h-12 items-center rounded-control bg-sunset-700 px-6 text-label font-medium text-cream">
+        <a href={`/${locale}/hotels`} className="mt-6 inline-flex h-12 items-center rounded-control bg-brand-700 px-6 text-label font-medium text-cream">
           {common('reset')}
         </a>
       </div>
@@ -74,7 +74,7 @@ export default async function HotelsPage({
             {hotelRows.length === 0 ? (
               <div className="rounded-2xl border border-dashed border-slate-300 bg-white p-10 text-center">
                 <p className="font-serif text-lg font-semibold text-brand-900">{common('noResults')}</p>
-                <p className="mt-2 text-sm text-slate-600">{common('noResultsText')}</p>
+                <p className="mt-2 text-sm text-slate-600">{t('noResultsText')}</p>
               </div>
             ) : (
               <div className="grid gap-6 sm:grid-cols-2 xl:grid-cols-3">
@@ -84,7 +84,7 @@ export default async function HotelsPage({
                     hotel={hotel}
                     locale={locale}
                     cityLabel={cityName(hotel.destination_id)}
-                    labels={{ perNight: t('perNightShort'), view: common('viewDetails') }}
+                    labels={{ perNight: t('perNightShort'), view: common('viewDetails'), starClass: t('starClass') }}
                   />
                 ))}
               </div>

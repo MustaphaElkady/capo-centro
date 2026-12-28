@@ -1,24 +1,65 @@
 import Link from 'next/link';
-import Image from 'next/image';
 import { cn } from '@/lib/utils';
 
-export function Logo({ locale, className, compact }: { locale: string; className?: string; compact?: boolean }) {
+/**
+ * Desert Soul lockup, built from the approved DS monogram supplied by the owner.
+ *
+ * The symbol is the flat gold mark on petrol (or petrol on ivory). No shadow, no
+ * gradient, no surrounding badge. Three variants: horizontal for the header and
+ * footer, stacked for social previews, icon-only where the wordmark would not fit.
+ */
+export function Logo({
+  locale,
+  className,
+  tone = 'gold',
+  variant = 'horizontal',
+}: {
+  locale: string;
+  className?: string;
+  /** gold: gold mark and wordmark on petrol. petrol: petrol on ivory. */
+  tone?: 'gold' | 'petrol';
+  variant?: 'horizontal' | 'stacked' | 'icon';
+}) {
+  const mark = tone === 'gold' ? '/brand/ds-mark-gold.svg' : '/brand/ds-mark-petrol.svg';
+  const wordColour = tone === 'gold' ? 'text-sunset-500' : 'text-brand-700';
+  const markSize =
+    variant === 'icon' ? 'h-8 w-auto lg:h-[42px]' : 'h-8 w-auto lg:h-[42px]';
+
+  const wordmark = (
+    <span className="flex flex-col gap-1">
+      <span
+        className={cn(
+          'font-sans text-[13px] font-medium uppercase leading-none tracking-[0.13em] lg:text-[15px]',
+          wordColour
+        )}
+      >
+        Desert Soul
+      </span>
+      {/* The descriptor is part of the lockup: lighter and smaller than the wordmark, never equal to it. */}
+      <span
+        className={cn(
+          'font-sans text-[8.5px] font-normal uppercase leading-none tracking-[0.13em] lg:text-[9.5px]',
+          tone === 'gold' ? 'text-sunset-500/80' : 'text-brand-700/75'
+        )}
+      >
+        Tours &amp; Properties
+      </span>
+    </span>
+  );
+
   return (
-    <Link href={`/${locale}`} className={cn('group flex min-h-11 items-center', className)} aria-label="Desert Soul">
-      <span className="hidden sm:inline-flex">
-        <Image
-          src="/brand/capo-centro-logo-primary.svg"
-          alt=""
-          width={168}
-          height={50}
-          priority
-          className="h-[50px] w-auto max-w-none"
-        />
-      </span>
-      <span className="sm:hidden">
-        <Image src="/brand/capo-centro-mark.svg" alt="" width={44} height={44} priority />
-      </span>
-      {compact && <span className="sr-only">Desert Soul</span>}
+    <Link
+      href={`/${locale}`}
+      className={cn(
+        'group inline-flex min-h-11 items-center',
+        variant === 'stacked' ? 'flex-col gap-3' : 'gap-3',
+        className
+      )}
+      aria-label="Desert Soul, home"
+    >
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img src={mark} alt="" width={42} height={51} className={cn(markSize, 'shrink-0')} />
+      {variant !== 'icon' && wordmark}
     </Link>
   );
 }

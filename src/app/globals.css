@@ -3,72 +3,101 @@
 @tailwind utilities;
 
 :root {
-  --color-pine-950: #04211F;
-  --color-pine-900: #06302D;
-  --color-pine-800: #0B3B37;
-  --color-pine-700: #0F4C46;
-  --color-pine-600: #1A6A61;
-  --color-pine-500: #2C8478;
-  --color-pine-400: #4E9C90;
-  --color-pine-200: #B9DAD5;
-  --color-pine-100: #DCEDE9;
-  --color-sunset-700: #B14A28;
-  --color-sunset-500: #D2603A;
-  --color-sunset-300: #E8946F;
-  --color-sunset-100: #F7E1D5;
-  --color-paper: #FBF8F3;
-  --color-cream: #F7F3EA;
-  --color-sand-100: #F4EDE0;
-  --color-sand-200: #E9DCC6;
-  --color-sand-300: #D6C4A5;
-  --color-ink: #12201F;
-  --color-stone: #6F6759;
-  --color-line: #E2D8C7;
+  /* Desert Soul tokens: Petrol Green #063D40, Sand Gold #F4DCAE, Ivory #FCF9F1. */
+  --color-pine-950: #041726;
+  --color-pine-900: #06192A;
+  --color-pine-800: #082031;
+  --color-petrol: #063D40;
+  --color-gold: #F4DCAE;
+  --color-ivory: #FCF9F1;
+  --color-pine-700: #063D40;
+  --color-pine-600: #123449;
+  --color-pine-500: #1D4459;
+  --color-pine-400: #2F5C71;
+  --color-pine-200: #A9BEC7;
+  --color-pine-100: #DCE5E8;
+  --color-sunset-700: #D8BC85;
+  --color-sunset-500: #F4DCAE;
+  --color-sunset-300: #F8EACA;
+  --color-sunset-100: #FBF3E2;
+  --color-paper: #FCF9F1;
+  --color-cream: #FCF9F1;
+  --color-sand-100: #F1E4D1;
+  --color-sand-200: #E5D3B8;
+  --color-sand-300: #D3BC99;
+  --color-ink: #063D40;
+  --color-stone: #405461;
+  --color-line: #E3D6C2;
+  --color-lagoon: #006D70;
   --surface: var(--color-paper);
   --surface-alt: var(--color-sand-100);
   --text: var(--color-ink);
   --text-muted: var(--color-stone);
   --text-inverse: var(--color-cream);
   --border: var(--color-line);
-  --action: var(--color-sunset-700);
-  --action-hover: var(--color-sunset-500);
-  --scrim: rgba(4, 33, 31, 0.62);
-  --focus-ring: var(--color-pine-600);
+  --action: var(--color-pine-700);
+  --action-hover: var(--color-pine-500);
+  --scrim: rgba(6, 61, 64, 0.58);
+  --focus-ring: var(--color-lagoon);
   --container: 1200px;
   --gutter: 24px;
   --header-h: 76px;
   --radius-pill: 999px;
   --ease: cubic-bezier(0.2, 0, 0.2, 1);
   --dur: 180ms;
+
+  /* Motion scale: one duration per job, exit faster than enter. */
+  --dur-micro: 120ms;
+  --dur-hover: 180ms;
+  --dur-enter: 280ms;
+  --dur-image: 600ms;
+  --ease-out: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --ease-in: cubic-bezier(0.4, 0, 1, 1);
+
+  /* Elevation: resting, then the hover lift. */
+  --shadow-1: 0 1px 2px rgba(18, 32, 31, 0.06);
+  --shadow-2: 0 14px 30px -20px rgba(18, 32, 31, 0.42);
+
+  /* Section rhythm, mobile first: 64px, then 96px from 768px up. */
+  --space-section: 64px;
 }
 
 @media (min-width: 1024px) {
   :root { --gutter: 32px; }
 }
 
+@media (min-width: 768px) {
+  :root {
+    --space-section: 96px;
+  }
+}
+
 @layer base {
   html {
     scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
     -webkit-text-size-adjust: 100%;
   }
   body { @apply bg-paper text-ink font-sans text-body antialiased; }
   h1 { @apply font-serif font-medium text-display-l; }
   h2 { @apply font-serif font-medium text-heading; }
   h3 { @apply font-serif font-medium text-subheading; }
-  p { @apply text-body; }
+  /* Bound the measure and let the browser balance short headings. */
+  h1, h2, h3 { text-wrap: balance; }
+  p { @apply text-body; text-wrap: pretty; }
   ::selection {
-    background: #DCEDE9;
-    color: #12201F;
+    background: #DCEDED;
+    color: #092337;
   }
   :where(a, button, input, select, textarea):focus-visible {
-    outline: 2px solid var(--color-pine-600);
+    outline: 2px solid var(--color-lagoon);
     outline-offset: 2px;
   }
 }
 
 @layer components {
   .section {
-    @apply py-14 md:py-20;
+    padding-block: var(--space-section);
   }
 
   .section-tight {
@@ -79,8 +108,48 @@
     @apply text-xs font-semibold uppercase tracking-[0.18em] text-brand-600;
   }
 
+  /* One surface language: paper card on a line, never a raw palette value. */
+  .surface {
+    @apply rounded-card border border-line bg-paper shadow-card;
+  }
+
+  .surface-sand {
+    @apply rounded-card border border-sand-200 bg-sand-50;
+  }
+
+  /* Interactive surface: lifts on hover, holds still under reduced motion. */
+  .card-lift {
+    transition:
+      transform var(--dur-hover) var(--ease-out),
+      box-shadow var(--dur-hover) var(--ease-out),
+      border-color var(--dur-hover) var(--ease-out);
+  }
+
+  .card-lift:hover,
+  .card-lift:focus-within {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-2);
+    border-color: var(--color-sand-300);
+  }
+
+  .measure {
+    max-width: 68ch;
+  }
+
+  /* Display type for the first screen: one size, fluid, tight. */
+  .display-hero {
+    font-size: clamp(2.6rem, 6vw, 5rem);
+    line-height: 0.98;
+    letter-spacing: -0.028em;
+  }
+
+  /* Numbered section label, set like a folio in a printed guide. */
+  .section-index {
+    @apply font-sans text-overline uppercase tracking-[0.24em] text-stone;
+  }
+
   .prose-article {
-    @apply text-[15px] leading-7 text-slate-700;
+    @apply text-small leading-7 text-stone;
   }
 
   .prose-article p {
@@ -100,5 +169,14 @@
   .no-scrollbar {
     -ms-overflow-style: none;
     scrollbar-width: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card-lift,
+  .card-lift:hover,
+  .card-lift:focus-within {
+    transition: none;
+    transform: none;
   }
 }

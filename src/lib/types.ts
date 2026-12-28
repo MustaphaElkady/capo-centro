@@ -31,6 +31,7 @@ export interface Destination {
   highlights_i18n: I18nList;
   quick_facts_i18n: I18nFacts;
   image_url: string;
+  image_alt_i18n?: I18nText | null;
   created_at: string;
 }
 
@@ -152,6 +153,7 @@ export interface Review {
   rating: number;
   comment: string;
   locale: string;
+  is_published?: boolean;
   created_at: string;
 }
 
@@ -196,6 +198,7 @@ export interface NewsletterSubscriber {
  * invented. A single settings row; anything null is not shown on the site.
  */
 export interface SiteSettings {
+  address?: string | null;
   id: number;
   legal_name_en: string | null;
   legal_name_ar: string | null;
@@ -204,6 +207,7 @@ export interface SiteSettings {
   emergency_24_7: boolean;
   contact_email: string | null;
   whatsapp: string | null;
+  phone: string | null;
   updated_at: string;
 }
 
@@ -212,6 +216,7 @@ export interface Guide {
   id: string;
   name: string;
   photo_url: string | null;
+  photo_alt_i18n?: I18nText | null;
   languages: string[];
   /** Names and portraits are shown only when the owner confirms permission. */
   permission_granted: boolean;

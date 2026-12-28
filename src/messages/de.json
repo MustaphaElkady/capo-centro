@@ -2,14 +2,16 @@
   "brand": {
     "name": "Desert Soul",
     "full": "Desert Soul",
-    "tagline": "Premium-Touren an das Rote Meer und den Nil"
+    "tagline": "Touren und Unterkünfte am Roten Meer und am Nil"
   },
   "nav": {
     "home": "Startseite",
     "trips": "Touren",
     "hotels": "Hotels",
+    "properties": "Unterkünfte",
     "transfers": "Transfers",
     "destinations": "Reiseziele",
+    "plan": "Planen",
     "blog": "Blog",
     "contact": "Kontakt",
     "bookNow": "Jetzt buchen",
@@ -55,9 +57,11 @@
     "daysCount": "{count, plural, one {# Tag} other {# Tage}}"
   },
   "footer": {
+    "tagline": "Entdecke das Rote Meer. Finde deinen Platz.",
     "emergency247": "24/7",
     "license": "Tourismuslizenz",
-    "about": "Lizenzierter ägyptischer Reiseveranstalter mit Sitz in Hurghada: Kleingruppenreisen, Tauchwochen und Nilrouten zwischen Rotem Meer und Oberägypten.",
+    "about": "Kleingruppenreisen, Tauchwochen und Nilrouten zwischen Rotem Meer und Oberägypten, geführt von einem lokalen Team mit Sitz in Hurghada.",
+    "aboutLicensed": "Lizenzierter ägyptischer Reiseveranstalter mit Sitz in Hurghada: Kleingruppenreisen, Tauchwochen und Nilrouten zwischen Rotem Meer und Oberägypten.",
     "quickLinks": "Schnellzugriff",
     "support": "Hilfe",
     "contact": "Kontakt",
@@ -66,8 +70,7 @@
     "privacy": "Datenschutz",
     "terms": "Buchungsbedingungen",
     "rights": "Alle Rechte vorbehalten.",
-    "hours": "Erreiche uns über WhatsApp",
-    "address": "Corniche Road, Hurghada, Rotes Meer, Ägypten"
+    "hours": "Erreiche uns über WhatsApp"
   },
   "forms": {
     "firstName": "Vorname",
@@ -106,12 +109,16 @@
     "guestsRange": "Zwischen 1 und 10 Gästen"
   },
   "meta": {
-    "siteName": "Desert Soul",
-    "title": "Desert Soul | Touren am Roten Meer und Nil",
-    "description": "Schnorchel-, Tauch- und Kulturreisen in Kleingruppen in Marsa Alam, Hurghada und Luxor mit einheimischen ägyptischen Guides."
+    "siteName": "Desert Soul Tours & Properties",
+    "title": "Desert Soul Tours & Properties | Touren am Roten Meer und Nil",
+    "description": "Entdecke das Rote Meer. Finde deinen Platz. Kleingruppenreisen, Hotels und Transfers in Marsa Alam, Hurghada und Luxor mit einheimischen ägyptischen Guides."
   },
   "hero": {
-    "badge": "Lizenzierter ägyptischer Veranstalter · seit 2009",
+    "eyebrow": "Ägyptens Küste am Roten Meer",
+    "title": "Wo die Wüste auf das Meer trifft.",
+    "tripsCta": "Touren entdecken",
+    "propertiesCta": "Unterkunft finden",
+    "imageAlt": "Strohdächer an einem leeren Strand am Roten Meer",
     "slide1Title": "Entdecke das Paradies in Marsa Alam",
     "slide1Text": "Unvergessliche Reisen nach Marsa Alam, Hurghada und Luxor: türkises Wasser, Korallengärten und 4000 Jahre Geschichte.",
     "slide2Title": "Tauche im Roten Meer",
@@ -123,9 +130,13 @@
     "previous": "Vorherige Folie",
     "next": "Nächste Folie"
   },
+  "propertiesSection": {
+    "title": "Unsere Unterkünfte",
+    "subtitle": "Hotels und Apartments an der Küste, mit Preis und Ausstattung."
+  },
   "bestSellers": {
-    "title": "Beliebteste Touren",
-    "subtitle": "Unsere beliebtesten Touren — von Tausenden Reisenden gewählt."
+    "title": "Unsere Touren",
+    "subtitle": "Drei Touren mit Preis, Dauer und allem, was inklusive ist."
   },
   "destinationsSection": {
     "title": "Nach Reiseziel stöbern",
@@ -245,9 +256,15 @@
   "hotels": {
     "metaTitle": "Hotels",
     "metaDescription": "Strandresorts, Tauchhotels und Stadthotels in Marsa Alam, Hurghada und Luxor.",
-    "title": "Hotels & Unterkünfte",
-    "subtitle": "Orte, in denen wir selbst übernachtet haben — von Tauchlodges bis zu Fünf-Sterne-Resorts.",
+    "title": "Unterkünfte",
+    "subtitle": "Hotels und Apartments in Marsa Alam, Hurghada und Luxor, mit Preis und Ausstattung.",
     "city": "Stadt",
+    "starClass": "%count Sterne",
+    "noResultsText": "Keine Unterkunft passt zu diesen Filtern. Ändere einen Filter oder kontaktiere uns — wir sagen dir, was verfügbar ist.",
+    "propertyType": "Objekttyp",
+    "anyType": "Hotels und Apartments",
+    "typeHotel": "Hotels",
+    "typeApartment": "Apartments",
     "pricePerNight": "Preis pro Nacht",
     "rating": "Bewertung",
     "roomType": "Zimmertyp",
@@ -364,6 +381,17 @@
     "messagePlaceholder": "Wir sind zwei Erwachsene und ein Kind und denken an die letzte Aprilwoche…",
     "responseTime": "Wir antworten auf WhatsApp."
   },
+  "planPage": {
+    "metaTitle": "Reise planen",
+    "title": "Wie viele Tage haben Sie?",
+    "subtitle": "Wählen Sie eine Dauer, und wir legen eine Route am Roten Meer und am Nil aus den Touren, die wir wirklich anbieten, Etappe für Etappe.",
+    "heading": "Ein vorgeschlagener Verlauf",
+    "nightsIn": "{count} Nächte in",
+    "note": "Das ist ein Vorschlag, keine Buchung. Wir bestätigen Termine und Verfügbarkeit mit Ihnen, bevor etwas reserviert wird.",
+    "cta": "Plan per WhatsApp senden",
+    "homeTitle": "Nach Tagen planen",
+    "homeSubtitle": "Sagen Sie uns, wie lange Sie bleiben, und wir legen eine Route am Roten Meer und am Nil aus."
+  },
   "faqPage": {
     "moreQuestions": "Weitere Fragen, die uns gestellt werden",
     "metaTitle": "FAQ",
@@ -435,6 +463,10 @@
       "emergency247": "Diese Nummer ist rund um die Uhr besetzt",
       "emergencyHint": "Erscheint als Direktwahl auf der Kontaktseite. Das 24/7-Label nur mit gesetztem Haken.",
       "contactEmail": "Kontakt-E-Mail",
+      "phone": "Nummer für Anrufe",
+      "phoneHint": "Erscheint in der Kopfzeile, im Footer und auf der Kontaktseite. Leer lassen für den Standardwert.",
+      "address": "Geschäftsadresse",
+      "addressHint": "Erscheint nur im Footer und auf der Kontaktseite, wenn ausgefüllt. Leer lassen, bis der Inhaber die Adresse bestätigt.",
       "whatsapp": "WhatsApp-Nummer",
       "save": "Speichern",
       "saving": "Wird gespeichert...",
@@ -524,6 +556,7 @@
       "permission": "Erlaubnis zur Veröffentlichung",
       "permissionHint": "Name und Foto erscheinen nur mit Haken auf der Website. Holen Sie vorher eine schriftliche Zusage ein.",
       "published": "veröffentlicht",
+      "reviewPublishedHint": "Nur veröffentlichte Bewertungen erscheinen auf der Seite. Lass eine Bewertung unveröffentlicht, bis ein echter Gast sie geschrieben hat.",
       "hidden": "verborgen",
       "destinationRowTitle": "Reiseziel",
       "imageUrl": "Bild-URL",
@@ -571,7 +604,9 @@
       "photoCaptions": "Bildunterschriften",
       "photoCaptionsHint": "Eine Zeile pro Foto, in derselben Reihenfolge wie die Galerie. Eine leere Zeile nutzt den Titel und die Fotonummer.",
       "photos": "Fotos",
-      "photosHint": "Mindestens 10 verschiedene, vom Inhaber freigegebene Fotos. Stock- und Demobilder zählen nicht.",
+      "photosHint": "PFLICHT: mindestens 10 verschiedene, vom Inhaber freigegebene Fotos. Die jetzt hinterlegten Bilder sind generierte Platzhalter und müssen vor dem Start durch eigene Fotos des Inhabers ersetzt werden. Stock- und Demobilder zählen nicht.",
+      "photoAltPerLanguage": "Bildbeschreibung je Sprache",
+      "photoAltHint": "Beschreibe, was auf dem Foto zu sehen ist, für jemanden, der es nicht sieht. Nenne keinen Strand, kein Hotel und keinen Ort, wenn du nicht sicher bist.",
       "photoCaptionsPerLanguage": "Bildunterschriften je Sprache",
       "photoCaptionsPerLanguageHint": "Eine Bildunterschrift pro Foto je Sprache, in derselben Reihenfolge wie die Galerie. Sie wird als Alternativtext in dieser Sprache verwendet; leer bedeutet die Angaben oben.",
       "people": "Personen auf dieser Tour",

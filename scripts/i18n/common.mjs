@@ -4,14 +4,16 @@ export const common = {
   brand: {
     name: t("Desert Soul", "Desert Soul", "Desert Soul", "Desert Soul"),
     full: t("Desert Soul", "Desert Soul", "Desert Soul", "Desert Soul"),
-    tagline: t("Premium tours to the Red Sea and the Nile", "Tour premium sul Mar Rosso e sul Nilo", "Wycieczki premium nad Morze Czerwone i Nil", "Premium-Touren an das Rote Meer und den Nil"),
+    tagline: t("Trips and stays on the Red Sea and the Nile", "Tour e soggiorni sul Mar Rosso e sul Nilo", "Wycieczki i noclegi nad Morzem Czerwonym i Nilem", "Touren und Unterkünfte am Roten Meer und am Nil"),
   },
   nav: {
     home: t("Home", "Home", "Strona główna", "Startseite"),
     trips: t("Trips", "Tour", "Wycieczki", "Touren"),
     hotels: t("Hotels", "Hotel", "Hotele", "Hotels"),
+    properties: t("Properties", "Soggiorni", "Noclegi", "Unterkünfte"),
     transfers: t("Transfers", "Transfer", "Transfery", "Transfers"),
     destinations: t("Destinations", "Destinazioni", "Kierunki", "Reiseziele"),
+    plan: t("Plan trip", "Pianifica", "Plan", "Planen"),
     blog: t("Blog", "Blog", "Blog", "Blog"),
     contact: t("Contact", "Contatti", "Kontakt", "Kontakt"),
     bookNow: t("Book Now", "Prenota ora", "Zarezerwuj", "Jetzt buchen"),
@@ -57,9 +59,11 @@ export const common = {
     daysCount: t("{count, plural, one {# day} other {# days}}", "{count, plural, one {# giorno} other {# giorni}}", "{count, plural, one {# dzień} few {# dni} many {# dni} other {# dnia}}", "{count, plural, one {# Tag} other {# Tage}}"),
   },
   footer: {
+    tagline: t("Explore the Red Sea. Find Your Place.", "Esplora il Mar Rosso. Trova il tuo posto.", "Poznaj Morze Czerwone. Znajdź swoje miejsce.", "Entdecke das Rote Meer. Finde deinen Platz."),
     emergency247: t("24/7", "24/7", "24/7", "24/7"),
     license: t("Tourism license", "Licenza turistica", "Licencja turystyczna", "Tourismuslizenz"),
-    about: t("Licensed Egyptian tour operator based in Hurghada, running small-group trips, dive weeks and Nile itineraries across the Red Sea and Upper Egypt.", "Tour operator egiziano con licenza, con sede a Hurghada: viaggi in piccoli gruppi, settimane subacquee e itinerari sul Nilo tra Mar Rosso e Alto Egitto.", "Licencjonowany egipski touroperator z siedzibą w Hurghadzie: wycieczki w małych grupach, tygodnie nurkowe i rejsy po Nilu od Morza Czerwonego po Górny Egipt.", "Lizenzierter ägyptischer Reiseveranstalter mit Sitz in Hurghada: Kleingruppenreisen, Tauchwochen und Nilrouten zwischen Rotem Meer und Oberägypten."),
+    about: t("Small-group trips, dive weeks and Nile itineraries across the Red Sea and Upper Egypt, run by a local team based in Hurghada.", "Viaggi in piccoli gruppi, settimane subacquee e itinerari sul Nilo tra Mar Rosso e Alto Egitto, gestiti da un team locale con sede a Hurghada.", "Wycieczki w małych grupach, tygodnie nurkowe i rejsy po Nilu od Morza Czerwonego po Górny Egipt, prowadzone przez lokalny zespół z siedzibą w Hurghadzie.", "Kleingruppenreisen, Tauchwochen und Nilrouten zwischen Rotem Meer und Oberägypten, geführt von einem lokalen Team mit Sitz in Hurghada."),
+    aboutLicensed: t("Licensed Egyptian tour operator based in Hurghada, running small-group trips, dive weeks and Nile itineraries across the Red Sea and Upper Egypt.", "Tour operator egiziano con licenza, con sede a Hurghada: viaggi in piccoli gruppi, settimane subacquee e itinerari sul Nilo tra Mar Rosso e Alto Egitto.", "Licencjonowany egipski touroperator z siedzibą w Hurghadzie: wycieczki w małych grupach, tygodnie nurkowe i rejsy po Nilu od Morza Czerwonego po Górny Egipt.", "Lizenzierter ägyptischer Reiseveranstalter mit Sitz in Hurghada: Kleingruppenreisen, Tauchwochen und Nilrouten zwischen Rotem Meer und Oberägypten."),
     quickLinks: t("Quick Links", "Link rapidi", "Szybkie linki", "Schnellzugriff"),
     support: t("Support", "Assistenza", "Pomoc", "Hilfe"),
     contact: t("Contact", "Contatti", "Kontakt", "Kontakt"),
@@ -69,7 +73,6 @@ export const common = {
     terms: t("Booking Terms", "Condizioni di prenotazione", "Warunki rezerwacji", "Buchungsbedingungen"),
     rights: t("All rights reserved.", "Tutti i diritti riservati.", "Wszelkie prawa zastrzeżone.", "Alle Rechte vorbehalten."),
     hours: t("Reach us on WhatsApp", "Scrivici su WhatsApp", "Napisz na WhatsAppie", "Erreiche uns über WhatsApp"),
-    address: t("Corniche Road, Hurghada, Red Sea, Egypt", "Corniche Road, Hurghada, Mar Rosso, Egitto", "Corniche Road, Hurghada, Morze Czerwone, Egipt", "Corniche Road, Hurghada, Rotes Meer, Ägypten"),
   },
   forms: {
     firstName: t("First Name", "Nome", "Imię", "Vorname"),

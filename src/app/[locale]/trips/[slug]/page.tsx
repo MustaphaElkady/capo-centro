@@ -87,9 +87,9 @@ export default async function TripPage({
   const excluded = list(trip.excluded_i18n, locale);
 
   return (
-    <div className="bg-canvas pb-16">
+    <div className="bg-paper pb-16">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(tripJsonLd) }} />
-      <div className="border-b border-slate-200 bg-white">
+      <div className="border-b border-line bg-paper">
         <div className="container py-8">
           <Breadcrumbs
             locale={locale}
@@ -100,21 +100,21 @@ export default async function TripPage({
             ]}
           />
           <div className="mt-4 flex flex-wrap items-center gap-3">
-            <span className="rounded-full bg-brand-50 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-brand-700">
+            <span className="rounded-chip bg-sand-100 px-3 py-1 text-overline font-semibold uppercase tracking-[0.14em] text-brand-700">
               {tripsT(trip.category)}
             </span>
             {destination && (
-              <span className="inline-flex items-center gap-1.5 text-xs text-slate-500">
+              <span className="inline-flex items-center gap-1.5 text-small text-stone">
                 <MapPin className="h-3.5 w-3.5" aria-hidden />
                 {destination.name_i18n[locale] ?? destination.name_i18n.en}
               </span>
             )}
-            <span className="inline-flex items-center gap-1.5 text-xs text-slate-500">
+            <span className="inline-flex items-center gap-1.5 text-small text-stone">
               <Clock className="h-3.5 w-3.5" aria-hidden />
               {trip.duration_days} {common('days')}
             </span>
           </div>
-          <h1 className="mt-3 font-serif text-3xl font-semibold text-brand-900 md:text-4xl">{title}</h1>
+          <h1 className="mt-3 max-w-[26ch] font-serif text-heading font-medium text-brand-900 text-balance md:text-display-l">{title}</h1>
         </div>
       </div>
 
@@ -134,18 +134,18 @@ export default async function TripPage({
               }}
             />
 
-            <TripTrust trip={trip} guide={tripGuide} />
+            <TripTrust trip={trip} guide={tripGuide} locale={locale} />
             <TripTerms trip={trip} locale={locale} />
 
             <section>
-              <h2 className="font-serif text-2xl font-semibold text-brand-900">{t('overview')}</h2>
-              <p className="mt-3 text-[15px] leading-7 text-slate-600">{text(trip.overview_i18n, locale)}</p>
+              <h2 className="font-serif text-subheading font-medium text-brand-900">{t('overview')}</h2>
+              <p className="mt-3 max-w-measure text-small leading-7 text-stone">{text(trip.overview_i18n, locale)}</p>
             </section>
 
             <section className="grid gap-6 sm:grid-cols-2">
-              <div className="rounded-2xl border border-slate-200 bg-white p-6">
+              <div className="surface p-6">
                 <h2 className="font-serif text-lg font-semibold text-brand-900">{t('included')}</h2>
-                <ul className="mt-3 space-y-2 text-sm text-slate-600">
+                <ul className="mt-3 space-y-2 text-small text-stone">
                   {included.map((item) => (
                     <li key={item} className="flex gap-2">
                       <Check className="mt-0.5 h-4 w-4 shrink-0 text-brand-600" aria-hidden />
@@ -154,12 +154,12 @@ export default async function TripPage({
                   ))}
                 </ul>
               </div>
-              <div className="rounded-2xl border border-slate-200 bg-white p-6">
+              <div className="surface p-6">
                 <h2 className="font-serif text-lg font-semibold text-brand-900">{t('excluded')}</h2>
-                <ul className="mt-3 space-y-2 text-sm text-slate-600">
+                <ul className="mt-3 space-y-2 text-small text-stone">
                   {excluded.map((item) => (
                     <li key={item} className="flex gap-2">
-                      <X className="mt-0.5 h-4 w-4 shrink-0 text-slate-400" aria-hidden />
+                      <X className="mt-0.5 h-4 w-4 shrink-0 text-stone/60" aria-hidden />
                       <span>{item}</span>
                     </li>
                   ))}
@@ -168,7 +168,7 @@ export default async function TripPage({
             </section>
 
             <section>
-              <h2 className="font-serif text-2xl font-semibold text-brand-900">{t('itinerary')}</h2>
+              <h2 className="font-serif text-subheading font-medium text-brand-900">{t('itinerary')}</h2>
               <div className="mt-4">
                 <FaqAccordion
                   items={itinerary.map((day) => ({
@@ -179,22 +179,22 @@ export default async function TripPage({
               </div>
             </section>
 
-            <section className="rounded-2xl bg-sand-50 p-6">
+            <section className="surface-sand p-6">
               <h2 className="font-serif text-lg font-semibold text-brand-900">{t('departure')}</h2>
-              <p className="mt-2 text-sm leading-7 text-slate-600">{text(trip.departure_info_i18n, locale)}</p>
+              <p className="mt-2 max-w-measure text-small leading-7 text-stone">{text(trip.departure_info_i18n, locale)}</p>
             </section>
 
             <section>
-              <h2 className="font-serif text-2xl font-semibold text-brand-900">{t('guestReviews')}</h2>
+              <h2 className="font-serif text-subheading font-medium text-brand-900">{t('guestReviews')}</h2>
               {reviews.length === 0 ? (
-                <p className="mt-3 text-sm text-slate-600">{t('noReviews')}</p>
+                <p className="mt-3 text-small text-stone">{t('noReviews')}</p>
               ) : (
                 <div className="mt-4 grid gap-4 sm:grid-cols-2">
                   {reviews.map((review) => (
-                    <figure key={review.id} className="rounded-2xl border border-slate-200 bg-white p-5">
+                    <figure key={review.id} className="surface p-5">
                       <Stars rating={review.rating} />
-                      <blockquote className="mt-2 text-sm leading-7 text-slate-600">{review.comment}</blockquote>
-                      <figcaption className="mt-3 text-xs font-medium text-slate-500">
+                      <blockquote className="mt-2 text-small leading-7 text-stone">{review.comment}</blockquote>
+                      <figcaption className="mt-3 text-small font-medium text-stone">
                         {review.author_name} · {shortDate(review.created_at, locale)}
                       </figcaption>
                     </figure>
@@ -205,16 +205,16 @@ export default async function TripPage({
           </div>
 
           <aside className="lg:sticky lg:top-24 lg:self-start">
-            <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-card">
-              <p className="text-xs uppercase tracking-wide text-slate-400">{common('startingFrom')}</p>
+            <div className="surface p-6 shadow-sticky">
+              <p className="text-overline uppercase tracking-[0.14em] text-stone">{common('startingFrom')}</p>
               <p className="font-serif text-3xl font-semibold text-brand-700">
                 {money(trip.price, locale)}
-                <span className="ms-1 text-xs font-normal text-slate-400">{common('perPerson')}</span>
+                <span className="ms-1 text-small font-normal text-stone">{common('perPerson')}</span>
               </p>
-              <p className="mt-1 text-xs text-slate-500">{t('priceNote')}</p>
+              <p className="mt-1 text-small text-stone">{t('priceNote')}</p>
               <div className="mt-5">
                 <h3 className="font-serif text-lg font-semibold text-brand-900">{t('bookingTitle')}</h3>
-                <p className="mb-4 mt-1 text-xs text-slate-500">{t('bookingSubtitle')}</p>
+                <p className="mb-4 mt-1 text-small text-stone">{t('bookingSubtitle')}</p>
                 <BookingForm
                   bookingType="trip"
                   itemId={trip.id}
@@ -239,7 +239,7 @@ export default async function TripPage({
 
         {related.length > 0 && (
           <section className="mt-14">
-            <h2 className="font-serif text-2xl font-semibold text-brand-900">{t('relatedTrips')}</h2>
+            <h2 className="font-serif text-subheading font-medium text-brand-900">{t('relatedTrips')}</h2>
             <div className="mt-5 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
               {related.map((item) => (
                 <TripCardLite key={item.id} trip={item} locale={locale} categoryLabel={tripsT(item.category)} readMore={common('readMore')} />
@@ -286,13 +286,13 @@ function TripCardLite({
 
   const title = text(trip.title_i18n, locale);
   return (
-    <a href={`/${locale}/trips/${trip.slug}`} className="group block overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-card">
+    <a href={`/${locale}/trips/${trip.slug}`} className="group surface card-lift block overflow-hidden">
       <div className="relative aspect-[4/3]">
-        <Image src={trip.images[0]} alt={title} fill sizes="33vw" className="object-cover transition group-hover:scale-105" />
+        <Image src={trip.images[0]} alt={title} fill sizes="33vw" className="object-cover transition duration-image ease-smooth group-hover:scale-[1.04] motion-reduce:transform-none motion-reduce:transition-none" />
       </div>
       <div className="p-5">
         <p className="text-[11px] uppercase tracking-wide text-brand-500">{categoryLabel}</p>
-        <h3 className="mt-1 font-serif text-lg font-semibold text-brand-900">{title}</h3>
+        <h3 className="mt-1 font-serif text-lg font-semibold text-brand-900 text-balance">{title}</h3>
         <p className="mt-2 text-sm font-semibold text-brand-700">{money(trip.price, locale)} · {readMore}</p>
       </div>
     </a>

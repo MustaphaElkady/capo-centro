@@ -1,0 +1,23 @@
+import { chromium } from 'playwright';
+const B='https://capo-centro-git-rebrand-identity-elkady4.vercel.app';
+const b = await chromium.launch({ channel:'chrome' });
+let p = await b.newPage({ viewport:{width:1440,height:900} });
+await p.goto(`${B}/en/trips/marsa-snorkel-1`, { waitUntil:'networkidle' });
+await p.evaluate(()=>{ const h=[...document.querySelectorAll('h2')].find(e=>/Who you will meet/i.test(e.textContent)); h?.scrollIntoView(); });
+await p.waitForTimeout(900);
+await p.screenshot({ path:'/tmp/live-guide.png' });
+const info = await p.evaluate(()=>{
+  const h=[...document.querySelectorAll('h2')].find(e=>/Who you will meet/i.test(e.textContent));
+  const img=h?.closest('section')?.querySelector('img');
+  return { heading: h?.textContent?.trim() ?? null, img: img?.currentSrc ?? null, alt: img?.alt ?? null };
+});
+console.log(JSON.stringify(info));
+await p.close();
+p = await b.newPage({ viewport:{width:1440,height:900} });
+await p.goto(`${B}/en/hotels`, { waitUntil:'networkidle' });
+await p.evaluate(async()=>{ for(let y=0;y<document.body.scrollHeight;y+=600){window.scrollTo(0,y); await new Promise(r=>setTimeout(r,100));} window.scrollTo(0,0); });
+await p.waitForTimeout(800);
+await p.screenshot({ path:'/tmp/live-properties.png' });
+console.log('broken', await p.evaluate(()=>Array.from(document.images).filter(i=>!i.complete||i.naturalWidth===0).map(i=>i.src)));
+await p.close();
+await b.close();

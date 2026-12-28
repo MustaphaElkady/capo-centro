@@ -23,6 +23,7 @@ export default async function AdminReviewsPage({ params }: { params: Promise<{ l
     { name: 'rating', label: entity('reviewRating'), type: 'number' },
     { name: 'comment', label: entity('reviewComment'), type: 'textarea' },
     { name: 'locale', label: entity('reviewLocale'), type: 'text', hint: entity('reviewLocaleHint') },
+    { name: 'is_published', label: entity('published'), type: 'checkbox', hint: entity('reviewPublishedHint') },
   ];
 
   return (

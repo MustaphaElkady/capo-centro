@@ -2,14 +2,16 @@
   "brand": {
     "name": "Desert Soul",
     "full": "Desert Soul",
-    "tagline": "Premium tours to the Red Sea and the Nile"
+    "tagline": "Trips and stays on the Red Sea and the Nile"
   },
   "nav": {
     "home": "Home",
     "trips": "Trips",
     "hotels": "Hotels",
+    "properties": "Properties",
     "transfers": "Transfers",
     "destinations": "Destinations",
+    "plan": "Plan trip",
     "blog": "Blog",
     "contact": "Contact",
     "bookNow": "Book Now",
@@ -55,9 +57,11 @@
     "daysCount": "{count, plural, one {# day} other {# days}}"
   },
   "footer": {
+    "tagline": "Explore the Red Sea. Find Your Place.",
     "emergency247": "24/7",
     "license": "Tourism license",
-    "about": "Licensed Egyptian tour operator based in Hurghada, running small-group trips, dive weeks and Nile itineraries across the Red Sea and Upper Egypt.",
+    "about": "Small-group trips, dive weeks and Nile itineraries across the Red Sea and Upper Egypt, run by a local team based in Hurghada.",
+    "aboutLicensed": "Licensed Egyptian tour operator based in Hurghada, running small-group trips, dive weeks and Nile itineraries across the Red Sea and Upper Egypt.",
     "quickLinks": "Quick Links",
     "support": "Support",
     "contact": "Contact",
@@ -66,8 +70,7 @@
     "privacy": "Privacy Policy",
     "terms": "Booking Terms",
     "rights": "All rights reserved.",
-    "hours": "Reach us on WhatsApp",
-    "address": "Corniche Road, Hurghada, Red Sea, Egypt"
+    "hours": "Reach us on WhatsApp"
   },
   "forms": {
     "firstName": "First Name",
@@ -106,12 +109,16 @@
     "guestsRange": "Between 1 and 10 guests"
   },
   "meta": {
-    "siteName": "Desert Soul",
-    "title": "Desert Soul | Red Sea & Nile Tours",
-    "description": "Small-group snorkelling, diving and culture trips in Marsa Alam, Hurghada and Luxor with local Egyptian guides."
+    "siteName": "Desert Soul Tours & Properties",
+    "title": "Desert Soul Tours & Properties | Red Sea & Nile Tours",
+    "description": "Explore the Red Sea. Find Your Place. Small-group trips, hotels and transfers in Marsa Alam, Hurghada and Luxor with local Egyptian guides."
   },
   "hero": {
-    "badge": "Licensed Egyptian operator · Since 2009",
+    "eyebrow": "Egypt's Red Sea coast",
+    "title": "Where the desert meets the sea.",
+    "tripsCta": "Explore trips",
+    "propertiesCta": "Find a property",
+    "imageAlt": "Thatched umbrellas along an empty Red Sea beach",
     "slide1Title": "Discover Paradise in Marsa Alam",
     "slide1Text": "Unforgettable journeys to Marsa Alam, Hurghada and Luxor — turquoise water, coral gardens and 4,000 years of history.",
     "slide2Title": "Dive the Red Sea",
@@ -123,9 +130,13 @@
     "previous": "Previous slide",
     "next": "Next slide"
   },
+  "propertiesSection": {
+    "title": "Our properties",
+    "subtitle": "Hotels and apartments on the coast, with the price and what each one offers."
+  },
   "bestSellers": {
-    "title": "Best-Selling Trips",
-    "subtitle": "Our most popular tours, chosen by thousands of travellers."
+    "title": "Our trips",
+    "subtitle": "Three trips, with the price, the duration and everything included."
   },
   "destinationsSection": {
     "title": "Browse by Destination",
@@ -245,9 +256,15 @@
   "hotels": {
     "metaTitle": "Hotels",
     "metaDescription": "Beach resorts, dive hotels and city stays in Marsa Alam, Hurghada and Luxor.",
-    "title": "Hotels & Accommodation",
-    "subtitle": "Places we have slept in ourselves, from dive lodges to five-star resorts.",
+    "title": "Properties",
+    "subtitle": "Hotels and apartments in Marsa Alam, Hurghada and Luxor, with the price and what each one offers.",
     "city": "City",
+    "starClass": "%count-star",
+    "noResultsText": "No property matches these filters yet. Change a filter, or contact us and we will tell you what is available.",
+    "propertyType": "Property type",
+    "anyType": "Hotels and apartments",
+    "typeHotel": "Hotels",
+    "typeApartment": "Apartments",
     "pricePerNight": "Price per night",
     "rating": "Rating",
     "roomType": "Room Type",
@@ -364,6 +381,17 @@
     "messagePlaceholder": "We are two adults and one child, thinking about the last week of April…",
     "responseTime": "We answer on WhatsApp."
   },
+  "planPage": {
+    "metaTitle": "Plan your trip",
+    "title": "How many days do you have?",
+    "subtitle": "Pick a length and we will lay out a route across the Red Sea and the Nile from the trips we actually run, one stop at a time.",
+    "heading": "A suggested route",
+    "nightsIn": "{count} nights in",
+    "note": "This is a suggestion, not a booking. We confirm dates and availability with you before anything is reserved.",
+    "cta": "Send this plan on WhatsApp",
+    "homeTitle": "Plan by days",
+    "homeSubtitle": "Tell us how long you are staying and we will lay out a route across the Red Sea and the Nile."
+  },
   "faqPage": {
     "moreQuestions": "More questions we are asked",
     "metaTitle": "FAQ",
@@ -435,6 +463,10 @@
       "emergency247": "This line is answered 24/7",
       "emergencyHint": "Shown as tap-to-call on the contact page. The 24/7 label only appears when the box is ticked.",
       "contactEmail": "Contact email",
+      "phone": "Number for phone calls",
+      "phoneHint": "Shown in the header, the footer and on the contact page. Leave empty to use the default.",
+      "address": "Business address",
+      "addressHint": "Shown in the footer and on the contact page only when filled. Leave empty until the owner confirms the address.",
       "whatsapp": "WhatsApp number",
       "save": "Save",
       "saving": "Saving...",
@@ -524,6 +556,7 @@
       "permission": "Permission to publish",
       "permissionHint": "Name and photo appear on the site only when this is ticked. Get it in writing first.",
       "published": "published",
+      "reviewPublishedHint": "Only published reviews appear on the site. Leave a review unpublished until a real guest wrote it.",
       "hidden": "hidden",
       "destinationRowTitle": "Destination",
       "imageUrl": "Image URL",
@@ -571,7 +604,9 @@
       "photoCaptions": "Photo captions",
       "photoCaptionsHint": "One line per photo, in the same order as the gallery. A blank line falls back to the listing title and the photo number.",
       "photos": "photos",
-      "photosHint": "At least 10 distinct, owner-approved photos. Stock images and demo images do not count.",
+      "photosHint": "REQUIRED: at least 10 distinct, owner-approved photos. The images in place now are generated stand-ins that must be replaced with the owner's own photographs before launch. Stock images and demo images do not count.",
+      "photoAltPerLanguage": "Photo description per language",
+      "photoAltHint": "Describe what is in the photograph for someone who cannot see it. Do not name a beach, hotel or site unless you are sure where it was taken.",
       "photoCaptionsPerLanguage": "Captions per language",
       "photoCaptionsPerLanguageHint": "One caption per photo per language, in the same order as the gallery. Used as the alt text in that language; empty falls back to the captions above.",
       "people": "People on this trip",

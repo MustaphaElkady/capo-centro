@@ -86,6 +86,20 @@ export const admin = {
         "Erscheint als Direktwahl auf der Kontaktseite. Das 24/7-Label nur mit gesetztem Haken."
       ),
       contactEmail: t("Contact email", "Email di contatto", "E-mail kontaktowy", "Kontakt-E-Mail"),
+      phone: t("Number for phone calls", "Numero per le chiamate", "Numer do połączeń", "Nummer für Anrufe"),
+      phoneHint: t(
+        "Shown in the header, the footer and on the contact page. Leave empty to use the default.",
+        "Compare nell'intestazione, nel footer e nella pagina contatti. Lascia vuoto per usare il valore predefinito.",
+        "Pojawia się w nagłówku, stopce i na stronie kontaktu. Puste pole oznacza wartość domyślną.",
+        "Erscheint in der Kopfzeile, im Footer und auf der Kontaktseite. Leer lassen für den Standardwert."
+      ),
+      address: t("Business address", "Indirizzo della sede", "Adres firmy", "Geschäftsadresse"),
+      addressHint: t(
+        "Shown in the footer and on the contact page only when filled. Leave empty until the owner confirms the address.",
+        "Mostrato nel footer e nella pagina contatti solo se compilato. Lascia vuoto finché il proprietario non conferma l'indirizzo.",
+        "Pokazywany w stopce i na stronie kontaktu tylko po wypełnieniu. Zostaw puste, dopóki właściciel nie potwierdzi adresu.",
+        "Erscheint nur im Footer und auf der Kontaktseite, wenn ausgefüllt. Leer lassen, bis der Inhaber die Adresse bestätigt."
+      ),
       whatsapp: t("WhatsApp number", "Numero WhatsApp", "Numer WhatsApp", "WhatsApp-Nummer"),
       save: t("Save", "Salva", "Zapisz", "Speichern"),
       saving: t("Saving...", "Salvataggio...", "Zapisywanie...", "Wird gespeichert..."),
@@ -190,6 +204,12 @@ export const admin = {
         "Name und Foto erscheinen nur mit Haken auf der Website. Holen Sie vorher eine schriftliche Zusage ein."
       ),
       published: t("published", "pubblicato", "opublikowany", "veröffentlicht"),
+      reviewPublishedHint: t(
+        "Only published reviews appear on the site. Leave a review unpublished until a real guest wrote it.",
+        "Solo le recensioni pubblicate compaiono sul sito. Lascia non pubblicata una recensione finché non l'ha scritta un ospite reale.",
+        "Tylko opublikowane opinie pojawiają się na stronie. Nie publikuj opinii, dopóki nie napisał jej prawdziwy gość.",
+        "Nur veröffentlichte Bewertungen erscheinen auf der Seite. Lass eine Bewertung unveröffentlicht, bis ein echter Gast sie geschrieben hat."
+      ),
       hidden: t("hidden", "nascosto", "ukryty", "verborgen"),
       destinationRowTitle: t("Destination", "Destinazione", "Kierunek", "Reiseziel"),
       imageUrl: t("Image URL", "URL immagine", "URL zdjęcia", "Bild-URL"),
@@ -260,10 +280,17 @@ export const admin = {
       ),
       photos: t("photos", "foto", "zdjęć", "Fotos"),
       photosHint: t(
-        "At least 10 distinct, owner-approved photos. Stock images and demo images do not count.",
-        "Almeno 10 foto distinte approvate dal proprietario. Le immagini stock e demo non contano.",
-        "Co najmniej 10 różnych zdjęć zatwierdzonych przez właściciela. Zdjęcia stockowe i demo się nie liczą.",
-        "Mindestens 10 verschiedene, vom Inhaber freigegebene Fotos. Stock- und Demobilder zählen nicht."
+        "REQUIRED: at least 10 distinct, owner-approved photos. The images in place now are generated stand-ins that must be replaced with the owner's own photographs before launch. Stock images and demo images do not count.",
+        "OBBLIGATORIO: almeno 10 foto distinte approvate dal proprietario. Le immagini attuali sono segnaposto generati e vanno sostituite con le foto del proprietario prima del lancio. Le immagini stock e demo non contano.",
+        "WYMAGANE: co najmniej 10 różnych zdjęć zatwierdzonych przez właściciela. Obecne obrazy to wygenerowane atrapy i przed startem trzeba je zastąpić zdjęciami właściciela. Zdjęcia stockowe i demo się nie liczą.",
+        "PFLICHT: mindestens 10 verschiedene, vom Inhaber freigegebene Fotos. Die jetzt hinterlegten Bilder sind generierte Platzhalter und müssen vor dem Start durch eigene Fotos des Inhabers ersetzt werden. Stock- und Demobilder zählen nicht."
+      ),
+      photoAltPerLanguage: t("Photo description per language", "Descrizione della foto per lingua", "Opis zdjęcia w każdym języku", "Bildbeschreibung je Sprache"),
+      photoAltHint: t(
+        "Describe what is in the photograph for someone who cannot see it. Do not name a beach, hotel or site unless you are sure where it was taken.",
+        "Descrivi cosa mostra la fotografia per chi non può vederla. Non indicare spiagge, hotel o siti se non sei sicuro del luogo.",
+        "Opisz, co jest na zdjęciu, dla kogoś, kto go nie widzi. Nie podawaj plaży, hotelu ani miejsca, jeśli nie masz pewności.",
+        "Beschreibe, was auf dem Foto zu sehen ist, für jemanden, der es nicht sieht. Nenne keinen Strand, kein Hotel und keinen Ort, wenn du nicht sicher bist."
       ),
       photoCaptionsPerLanguage: t(
         "Captions per language",

@@ -2,14 +2,16 @@
   "brand": {
     "name": "Desert Soul",
     "full": "Desert Soul",
-    "tagline": "Tour premium sul Mar Rosso e sul Nilo"
+    "tagline": "Tour e soggiorni sul Mar Rosso e sul Nilo"
   },
   "nav": {
     "home": "Home",
     "trips": "Tour",
     "hotels": "Hotel",
+    "properties": "Soggiorni",
     "transfers": "Transfer",
     "destinations": "Destinazioni",
+    "plan": "Pianifica",
     "blog": "Blog",
     "contact": "Contatti",
     "bookNow": "Prenota ora",
@@ -55,9 +57,11 @@
     "daysCount": "{count, plural, one {# giorno} other {# giorni}}"
   },
   "footer": {
+    "tagline": "Esplora il Mar Rosso. Trova il tuo posto.",
     "emergency247": "24/7",
     "license": "Licenza turistica",
-    "about": "Tour operator egiziano con licenza, con sede a Hurghada: viaggi in piccoli gruppi, settimane subacquee e itinerari sul Nilo tra Mar Rosso e Alto Egitto.",
+    "about": "Viaggi in piccoli gruppi, settimane subacquee e itinerari sul Nilo tra Mar Rosso e Alto Egitto, gestiti da un team locale con sede a Hurghada.",
+    "aboutLicensed": "Tour operator egiziano con licenza, con sede a Hurghada: viaggi in piccoli gruppi, settimane subacquee e itinerari sul Nilo tra Mar Rosso e Alto Egitto.",
     "quickLinks": "Link rapidi",
     "support": "Assistenza",
     "contact": "Contatti",
@@ -66,8 +70,7 @@
     "privacy": "Privacy",
     "terms": "Condizioni di prenotazione",
     "rights": "Tutti i diritti riservati.",
-    "hours": "Scrivici su WhatsApp",
-    "address": "Corniche Road, Hurghada, Mar Rosso, Egitto"
+    "hours": "Scrivici su WhatsApp"
   },
   "forms": {
     "firstName": "Nome",
@@ -106,12 +109,16 @@
     "guestsRange": "Da 1 a 10 ospiti"
   },
   "meta": {
-    "siteName": "Desert Soul",
-    "title": "Desert Soul | Tour Mar Rosso e Nilo",
-    "description": "Tour di snorkeling, immersioni e cultura in piccoli gruppi a Marsa Alam, Hurghada e Luxor con guide egiziane locali."
+    "siteName": "Desert Soul Tours & Properties",
+    "title": "Desert Soul Tours & Properties | Tour Mar Rosso e Nilo",
+    "description": "Esplora il Mar Rosso. Trova il tuo posto. Viaggi in piccoli gruppi, hotel e transfer a Marsa Alam, Hurghada e Luxor con guide egiziane locali."
   },
   "hero": {
-    "badge": "Operatore egiziano autorizzato · Dal 2009",
+    "eyebrow": "La costa del Mar Rosso in Egitto",
+    "title": "Dove il deserto incontra il mare.",
+    "tripsCta": "Esplora i tour",
+    "propertiesCta": "Trova un soggiorno",
+    "imageAlt": "Ombrelloni di paglia su una spiaggia deserta del Mar Rosso",
     "slide1Title": "Scopri il paradiso di Marsa Alam",
     "slide1Text": "Viaggi indimenticabili a Marsa Alam, Hurghada e Luxor: acqua turchese, giardini di corallo e 4.000 anni di storia.",
     "slide2Title": "Immergiti nel Mar Rosso",
@@ -123,9 +130,13 @@
     "previous": "Diapositiva precedente",
     "next": "Diapositiva successiva"
   },
+  "propertiesSection": {
+    "title": "I nostri soggiorni",
+    "subtitle": "Hotel e appartamenti sulla costa, con il prezzo e quello che offrono."
+  },
   "bestSellers": {
-    "title": "I tour più venduti",
-    "subtitle": "I nostri tour più amati, scelti da migliaia di viaggiatori."
+    "title": "I nostri tour",
+    "subtitle": "Tre tour, con il prezzo, la durata e tutto ciò che è incluso."
   },
   "destinationsSection": {
     "title": "Scegli per destinazione",
@@ -245,9 +256,15 @@
   "hotels": {
     "metaTitle": "Hotel",
     "metaDescription": "Resort sul mare, hotel per subacquei e soggiorni in città a Marsa Alam, Hurghada e Luxor.",
-    "title": "Hotel e alloggi",
-    "subtitle": "Posti dove abbiamo dormito noi, dai dive lodge ai resort cinque stelle.",
+    "title": "Soggiorni",
+    "subtitle": "Hotel e appartamenti a Marsa Alam, Hurghada e Luxor, con il prezzo e quello che offrono.",
     "city": "Città",
+    "starClass": "%count stelle",
+    "noResultsText": "Nessuna struttura corrisponde a questi filtri. Cambia un filtro oppure contattaci e ti diciamo cosa è disponibile.",
+    "propertyType": "Tipo di struttura",
+    "anyType": "Hotel e appartamenti",
+    "typeHotel": "Hotel",
+    "typeApartment": "Appartamenti",
     "pricePerNight": "Prezzo per notte",
     "rating": "Valutazione",
     "roomType": "Tipo di camera",
@@ -364,6 +381,17 @@
     "messagePlaceholder": "Siamo due adulti e un bambino, pensiamo all'ultima settimana di aprile…",
     "responseTime": "Rispondiamo su WhatsApp."
   },
+  "planPage": {
+    "metaTitle": "Pianifica il viaggio",
+    "title": "Quanti giorni hai a disposizione?",
+    "subtitle": "Scegli una durata e ti proponiamo un percorso tra Mar Rosso e Nilo con i viaggi che organizziamo davvero, tappa per tappa.",
+    "heading": "Un percorso suggerito",
+    "nightsIn": "{count} notti a",
+    "note": "È un suggerimento, non una prenotazione. Confermiamo date e disponibilità con te prima di riservare qualsiasi cosa.",
+    "cta": "Invia il programma su WhatsApp",
+    "homeTitle": "Pianifica per giorni",
+    "homeSubtitle": "Dicci quanto resti e ti proponiamo un percorso tra Mar Rosso e Nilo."
+  },
   "faqPage": {
     "moreQuestions": "Altre domande che ci fanno",
     "metaTitle": "Domande frequenti",
@@ -435,6 +463,10 @@
       "emergency247": "Questa linea è attiva 24/7",
       "emergencyHint": "Mostrato come chiamata rapida nella pagina contatti. L'etichetta 24/7 appare solo se la casella è spuntata.",
       "contactEmail": "Email di contatto",
+      "phone": "Numero per le chiamate",
+      "phoneHint": "Compare nell'intestazione, nel footer e nella pagina contatti. Lascia vuoto per usare il valore predefinito.",
+      "address": "Indirizzo della sede",
+      "addressHint": "Mostrato nel footer e nella pagina contatti solo se compilato. Lascia vuoto finché il proprietario non conferma l'indirizzo.",
       "whatsapp": "Numero WhatsApp",
       "save": "Salva",
       "saving": "Salvataggio...",
@@ -524,6 +556,7 @@
       "permission": "Permesso di pubblicazione",
       "permissionHint": "Nome e foto compaiono sul sito solo se spuntato. Ottieni prima il consenso scritto.",
       "published": "pubblicato",
+      "reviewPublishedHint": "Solo le recensioni pubblicate compaiono sul sito. Lascia non pubblicata una recensione finché non l'ha scritta un ospite reale.",
       "hidden": "nascosto",
       "destinationRowTitle": "Destinazione",
       "imageUrl": "URL immagine",
@@ -571,7 +604,9 @@
       "photoCaptions": "Didascalie delle foto",
       "photoCaptionsHint": "Una riga per foto, nello stesso ordine della galleria. Una riga vuota usa il titolo e il numero della foto.",
       "photos": "foto",
-      "photosHint": "Almeno 10 foto distinte approvate dal proprietario. Le immagini stock e demo non contano.",
+      "photosHint": "OBBLIGATORIO: almeno 10 foto distinte approvate dal proprietario. Le immagini attuali sono segnaposto generati e vanno sostituite con le foto del proprietario prima del lancio. Le immagini stock e demo non contano.",
+      "photoAltPerLanguage": "Descrizione della foto per lingua",
+      "photoAltHint": "Descrivi cosa mostra la fotografia per chi non può vederla. Non indicare spiagge, hotel o siti se non sei sicuro del luogo.",
       "photoCaptionsPerLanguage": "Didascalie per lingua",
       "photoCaptionsPerLanguageHint": "Una didascalia per foto per lingua, nello stesso ordine della galleria. Diventa il testo alternativo in quella lingua; se vuota vale la didascalia sopra.",
       "people": "Persone di questo tour",

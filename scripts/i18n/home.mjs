@@ -2,12 +2,16 @@ import { t } from './t.mjs';
 
 export const home = {
   meta: {
-    siteName: t("Desert Soul", "Desert Soul", "Desert Soul", "Desert Soul"),
-    title: t("Desert Soul | Red Sea & Nile Tours", "Desert Soul | Tour Mar Rosso e Nilo", "Desert Soul | Wycieczki nad Morze Czerwone i Nil", "Desert Soul | Touren am Roten Meer und Nil"),
-    description: t("Small-group snorkelling, diving and culture trips in Marsa Alam, Hurghada and Luxor with local Egyptian guides.", "Tour di snorkeling, immersioni e cultura in piccoli gruppi a Marsa Alam, Hurghada e Luxor con guide egiziane locali.", "Snorkeling, nurkowanie i wycieczki kulturowe w małych grupach w Marsa Alam, Hurghadzie i Luksorze z lokalnymi egipskimi przewodnikami.", "Schnorchel-, Tauch- und Kulturreisen in Kleingruppen in Marsa Alam, Hurghada und Luxor mit einheimischen ägyptischen Guides."),
+    siteName: t("Desert Soul Tours & Properties", "Desert Soul Tours & Properties", "Desert Soul Tours & Properties", "Desert Soul Tours & Properties"),
+    title: t("Desert Soul Tours & Properties | Red Sea & Nile Tours", "Desert Soul Tours & Properties | Tour Mar Rosso e Nilo", "Desert Soul Tours & Properties | Wycieczki nad Morze Czerwone i Nil", "Desert Soul Tours & Properties | Touren am Roten Meer und Nil"),
+    description: t("Explore the Red Sea. Find Your Place. Small-group trips, hotels and transfers in Marsa Alam, Hurghada and Luxor with local Egyptian guides.", "Esplora il Mar Rosso. Trova il tuo posto. Viaggi in piccoli gruppi, hotel e transfer a Marsa Alam, Hurghada e Luxor con guide egiziane locali.", "Poznaj Morze Czerwone. Znajdź swoje miejsce. Wycieczki w małych grupach, hotele i transfery w Marsa Alam, Hurghadzie i Luksorze z lokalnymi egipskimi przewodnikami.", "Entdecke das Rote Meer. Finde deinen Platz. Kleingruppenreisen, Hotels und Transfers in Marsa Alam, Hurghada und Luxor mit einheimischen ägyptischen Guides."),
   },
   hero: {
-    badge: t("Licensed Egyptian operator · Since 2009", "Operatore egiziano autorizzato · Dal 2009", "Licencjonowany operator egipski · od 2009", "Lizenzierter ägyptischer Veranstalter · seit 2009"),
+    eyebrow: t("Egypt's Red Sea coast", "La costa del Mar Rosso in Egitto", "Wybrzeże Morza Czerwonego w Egipcie", "Ägyptens Küste am Roten Meer"),
+    title: t("Where the desert meets the sea.", "Dove il deserto incontra il mare.", "Tam, gdzie pustynia spotyka morze.", "Wo die Wüste auf das Meer trifft."),
+    tripsCta: t("Explore trips", "Esplora i tour", "Zobacz wycieczki", "Touren entdecken"),
+    propertiesCta: t("Find a property", "Trova un soggiorno", "Znajdź nocleg", "Unterkunft finden"),
+    imageAlt: t("Thatched umbrellas along an empty Red Sea beach", "Ombrelloni di paglia su una spiaggia deserta del Mar Rosso", "Słomiane parasole na pustej plaży nad Morzem Czerwonym", "Strohdächer an einem leeren Strand am Roten Meer"),
     slide1Title: t("Discover Paradise in Marsa Alam", "Scopri il paradiso di Marsa Alam", "Odkryj raj w Marsa Alam", "Entdecke das Paradies in Marsa Alam"),
     slide1Text: t("Unforgettable journeys to Marsa Alam, Hurghada and Luxor — turquoise water, coral gardens and 4,000 years of history.", "Viaggi indimenticabili a Marsa Alam, Hurghada e Luxor: acqua turchese, giardini di corallo e 4.000 anni di storia.", "Niezapomniane podróże do Marsa Alam, Hurghady i Luksoru: turkusowa woda, ogrody koralowe i 4000 lat historii.", "Unvergessliche Reisen nach Marsa Alam, Hurghada und Luxor: türkises Wasser, Korallengärten und 4000 Jahre Geschichte."),
     slide2Title: t("Dive the Red Sea", "Immergiti nel Mar Rosso", "Nurkuj w Morzu Czerwonym", "Tauche im Roten Meer"),
@@ -19,9 +23,13 @@ export const home = {
     previous: t("Previous slide", "Diapositiva precedente", "Poprzedni slajd", "Vorherige Folie"),
     next: t("Next slide", "Diapositiva successiva", "Następny slajd", "Nächste Folie"),
   },
+  propertiesSection: {
+    title: t("Our properties", "I nostri soggiorni", "Nasze noclegi", "Unsere Unterkünfte"),
+    subtitle: t("Hotels and apartments on the coast, with the price and what each one offers.", "Hotel e appartamenti sulla costa, con il prezzo e quello che offrono.", "Hotele i apartamenty na wybrzeżu — z ceną i tym, co oferują.", "Hotels und Apartments an der Küste, mit Preis und Ausstattung."),
+  },
   bestSellers: {
-    title: t("Best-Selling Trips", "I tour più venduti", "Najpopularniejsze wycieczki", "Beliebteste Touren"),
-    subtitle: t("Our most popular tours, chosen by thousands of travellers.", "I nostri tour più amati, scelti da migliaia di viaggiatori.", "Nasze najpopularniejsze wycieczki, wybierane przez tysiące podróżnych.", "Unsere beliebtesten Touren — von Tausenden Reisenden gewählt."),
+    title: t("Our trips", "I nostri tour", "Nasze wycieczki", "Unsere Touren"),
+    subtitle: t("Three trips, with the price, the duration and everything included.", "Tre tour, con il prezzo, la durata e tutto ciò che è incluso.", "Trzy wycieczki: cena, czas trwania i wszystko, co w cenie.", "Drei Touren mit Preis, Dauer und allem, was inklusive ist."),
   },
   destinationsSection: {
     title: t("Browse by Destination", "Scegli per destinazione", "Przeglądaj według kierunku", "Nach Reiseziel stöbern"),

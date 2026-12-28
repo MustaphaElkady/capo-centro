@@ -2,14 +2,16 @@
   "brand": {
     "name": "Desert Soul",
     "full": "Desert Soul",
-    "tagline": "Wycieczki premium nad Morze Czerwone i Nil"
+    "tagline": "Wycieczki i noclegi nad Morzem Czerwonym i Nilem"
   },
   "nav": {
     "home": "Strona główna",
     "trips": "Wycieczki",
     "hotels": "Hotele",
+    "properties": "Noclegi",
     "transfers": "Transfery",
     "destinations": "Kierunki",
+    "plan": "Plan",
     "blog": "Blog",
     "contact": "Kontakt",
     "bookNow": "Zarezerwuj",
@@ -55,9 +57,11 @@
     "daysCount": "{count, plural, one {# dzień} few {# dni} many {# dni} other {# dnia}}"
   },
   "footer": {
+    "tagline": "Poznaj Morze Czerwone. Znajdź swoje miejsce.",
     "emergency247": "24/7",
     "license": "Licencja turystyczna",
-    "about": "Licencjonowany egipski touroperator z siedzibą w Hurghadzie: wycieczki w małych grupach, tygodnie nurkowe i rejsy po Nilu od Morza Czerwonego po Górny Egipt.",
+    "about": "Wycieczki w małych grupach, tygodnie nurkowe i rejsy po Nilu od Morza Czerwonego po Górny Egipt, prowadzone przez lokalny zespół z siedzibą w Hurghadzie.",
+    "aboutLicensed": "Licencjonowany egipski touroperator z siedzibą w Hurghadzie: wycieczki w małych grupach, tygodnie nurkowe i rejsy po Nilu od Morza Czerwonego po Górny Egipt.",
     "quickLinks": "Szybkie linki",
     "support": "Pomoc",
     "contact": "Kontakt",
@@ -66,8 +70,7 @@
     "privacy": "Polityka prywatności",
     "terms": "Warunki rezerwacji",
     "rights": "Wszelkie prawa zastrzeżone.",
-    "hours": "Napisz na WhatsAppie",
-    "address": "Corniche Road, Hurghada, Morze Czerwone, Egipt"
+    "hours": "Napisz na WhatsAppie"
   },
   "forms": {
     "firstName": "Imię",
@@ -106,12 +109,16 @@
     "guestsRange": "Od 1 do 10 gości"
   },
   "meta": {
-    "siteName": "Desert Soul",
-    "title": "Desert Soul | Wycieczki nad Morze Czerwone i Nil",
-    "description": "Snorkeling, nurkowanie i wycieczki kulturowe w małych grupach w Marsa Alam, Hurghadzie i Luksorze z lokalnymi egipskimi przewodnikami."
+    "siteName": "Desert Soul Tours & Properties",
+    "title": "Desert Soul Tours & Properties | Wycieczki nad Morze Czerwone i Nil",
+    "description": "Poznaj Morze Czerwone. Znajdź swoje miejsce. Wycieczki w małych grupach, hotele i transfery w Marsa Alam, Hurghadzie i Luksorze z lokalnymi egipskimi przewodnikami."
   },
   "hero": {
-    "badge": "Licencjonowany operator egipski · od 2009",
+    "eyebrow": "Wybrzeże Morza Czerwonego w Egipcie",
+    "title": "Tam, gdzie pustynia spotyka morze.",
+    "tripsCta": "Zobacz wycieczki",
+    "propertiesCta": "Znajdź nocleg",
+    "imageAlt": "Słomiane parasole na pustej plaży nad Morzem Czerwonym",
     "slide1Title": "Odkryj raj w Marsa Alam",
     "slide1Text": "Niezapomniane podróże do Marsa Alam, Hurghady i Luksoru: turkusowa woda, ogrody koralowe i 4000 lat historii.",
     "slide2Title": "Nurkuj w Morzu Czerwonym",
@@ -123,9 +130,13 @@
     "previous": "Poprzedni slajd",
     "next": "Następny slajd"
   },
+  "propertiesSection": {
+    "title": "Nasze noclegi",
+    "subtitle": "Hotele i apartamenty na wybrzeżu — z ceną i tym, co oferują."
+  },
   "bestSellers": {
-    "title": "Najpopularniejsze wycieczki",
-    "subtitle": "Nasze najpopularniejsze wycieczki, wybierane przez tysiące podróżnych."
+    "title": "Nasze wycieczki",
+    "subtitle": "Trzy wycieczki: cena, czas trwania i wszystko, co w cenie."
   },
   "destinationsSection": {
     "title": "Przeglądaj według kierunku",
@@ -245,9 +256,15 @@
   "hotels": {
     "metaTitle": "Hotele",
     "metaDescription": "Resorty nad plażą, hotele nurkowe i miejskie pobyty w Marsa Alam, Hurghadzie i Luksorze.",
-    "title": "Hotele i noclegi",
-    "subtitle": "Miejsca, w których sami spaliśmy — od baz nurkowych po hotele pięciogwiazdkowe.",
+    "title": "Noclegi",
+    "subtitle": "Hotele i apartamenty w Marsa Alam, Hurghadzie i Luksorze — z ceną i tym, co oferują.",
     "city": "Miasto",
+    "starClass": "%count gwiazdki",
+    "noResultsText": "Żaden obiekt nie pasuje do tych filtrów. Zmień filtr lub napisz do nas — powiemy, co jest dostępne.",
+    "propertyType": "Typ obiektu",
+    "anyType": "Hotele i apartamenty",
+    "typeHotel": "Hotele",
+    "typeApartment": "Apartamenty",
     "pricePerNight": "Cena za noc",
     "rating": "Ocena",
     "roomType": "Typ pokoju",
@@ -364,6 +381,17 @@
     "messagePlaceholder": "Jesteśmy we dwoje z dzieckiem, myślimy o ostatnim tygodniu kwietnia…",
     "responseTime": "Odpowiadamy na WhatsAppie."
   },
+  "planPage": {
+    "metaTitle": "Zaplanuj podróż",
+    "title": "Ile masz dni do dyspozycji?",
+    "subtitle": "Wybierz długość pobytu, a ułożymy trasę nad Morzem Czerwonym i nad Nilem z wycieczek, które naprawdę prowadzimy, etap po etapie.",
+    "heading": "Sugerowana trasa",
+    "nightsIn": "{count} nocy w",
+    "note": "To propozycja, nie rezerwacja. Daty i dostępność potwierdzamy z Tobą, zanim cokolwiek zostanie zarezerwowane.",
+    "cta": "Wyślij plan przez WhatsApp",
+    "homeTitle": "Plan według dni",
+    "homeSubtitle": "Powiedz nam, jak długo zostajesz, a ułożymy trasę nad Morzem Czerwonym i nad Nilem."
+  },
   "faqPage": {
     "moreQuestions": "Inne pytania, które dostajemy",
     "metaTitle": "FAQ",
@@ -435,6 +463,10 @@
       "emergency247": "Ta linia jest czynna 24/7",
       "emergencyHint": "Pokazywany jako szybkie połączenie na stronie kontaktu. Etykieta 24/7 pojawia się tylko po zaznaczeniu.",
       "contactEmail": "E-mail kontaktowy",
+      "phone": "Numer do połączeń",
+      "phoneHint": "Pojawia się w nagłówku, stopce i na stronie kontaktu. Puste pole oznacza wartość domyślną.",
+      "address": "Adres firmy",
+      "addressHint": "Pokazywany w stopce i na stronie kontaktu tylko po wypełnieniu. Zostaw puste, dopóki właściciel nie potwierdzi adresu.",
       "whatsapp": "Numer WhatsApp",
       "save": "Zapisz",
       "saving": "Zapisywanie...",
@@ -524,6 +556,7 @@
       "permission": "Zgoda na publikację",
       "permissionHint": "Imię i zdjęcie pojawiają się na stronie tylko po zaznaczeniu. Najpierw uzyskaj pisemną zgodę.",
       "published": "opublikowany",
+      "reviewPublishedHint": "Tylko opublikowane opinie pojawiają się na stronie. Nie publikuj opinii, dopóki nie napisał jej prawdziwy gość.",
       "hidden": "ukryty",
       "destinationRowTitle": "Kierunek",
       "imageUrl": "Adres URL zdjęcia",
@@ -571,7 +604,9 @@
       "photoCaptions": "Podpisy zdjęć",
       "photoCaptionsHint": "Jedna linia na zdjęcie, w tej samej kolejności co galeria. Pusta linia użyje tytułu i numeru zdjęcia.",
       "photos": "zdjęć",
-      "photosHint": "Co najmniej 10 różnych zdjęć zatwierdzonych przez właściciela. Zdjęcia stockowe i demo się nie liczą.",
+      "photosHint": "WYMAGANE: co najmniej 10 różnych zdjęć zatwierdzonych przez właściciela. Obecne obrazy to wygenerowane atrapy i przed startem trzeba je zastąpić zdjęciami właściciela. Zdjęcia stockowe i demo się nie liczą.",
+      "photoAltPerLanguage": "Opis zdjęcia w każdym języku",
+      "photoAltHint": "Opisz, co jest na zdjęciu, dla kogoś, kto go nie widzi. Nie podawaj plaży, hotelu ani miejsca, jeśli nie masz pewności.",
       "photoCaptionsPerLanguage": "Podpisy w każdym języku",
       "photoCaptionsPerLanguageHint": "Jeden podpis na zdjęcie w każdym języku, w tej samej kolejności co galeria. Używany jako tekst alternatywny w tym języku; puste oznacza podpis powyżej.",
       "people": "Osoby na tej wycieczce",

@@ -86,7 +86,7 @@ export function HeroCarousel({
               <div className="mt-8 flex flex-wrap items-center gap-3">
                 <Link
                   href={slide.href}
-                  className="inline-flex h-12 items-center rounded-control bg-sunset-700 px-6 text-label font-medium tracking-[0.02em] text-cream transition hover:bg-sunset-500"
+                  className="inline-flex h-12 items-center rounded-control bg-brand-700 px-6 text-label font-medium tracking-[0.02em] text-cream transition hover:bg-brand-500"
                 >
                   {slide.cta}
                 </Link>

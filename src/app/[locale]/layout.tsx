@@ -101,7 +101,7 @@ export default async function LocaleLayout({
               >
                 Skip to content
               </a>
-              <Header locale={active} />
+              <Header locale={active} phone={settings?.phone} />
               <main id="main-content" className="flex-1" tabIndex={-1}>{children}</main>
               <Footer locale={active} settings={settings} />
             </div>

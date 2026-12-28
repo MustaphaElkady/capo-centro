@@ -71,7 +71,8 @@ export const seedDestinations: Destination[] = [
         "currency": "Ägyptisches Pfund (EGP)"
       }
     },
-    "image_url": "/photos/trip-snorkel.svg",
+    "image_url": "/photos/trips/turtle-jellyfish-03.webp",
+    "image_alt_i18n": {"en": "A sea turtle swimming over a reef", "it": "Una tartaruga marina sul reef", "pl": "Żółw morski nad rafą", "de": "Eine Meeresschildkröte über dem Riff"},
     "created_at": "2026-01-01T00:00:00Z"
   },
   {
@@ -141,7 +142,8 @@ export const seedDestinations: Destination[] = [
         "currency": "Ägyptisches Pfund (EGP)"
       }
     },
-    "image_url": "/photos/trip-marina.svg",
+    "image_url": "/photos/trips/beach-umbrellas-07.webp",
+    "image_alt_i18n": {"en": "Umbrellas and loungers on a wide sand beach", "it": "Ombrelloni e lettini su una spiaggia di sabbia", "pl": "Parasole i leżaki na szerokiej piaszczystej plaży", "de": "Sonnenschirme und Liegen an einem weiten Sandstrand"},
     "created_at": "2026-01-01T00:00:00Z"
   },
   {
@@ -211,7 +213,8 @@ export const seedDestinations: Destination[] = [
         "currency": "Ägyptisches Pfund (EGP)"
       }
     },
-    "image_url": "/photos/trip-temple.svg",
+    "image_url": "/photos/trips/luxor-colonnade-17.webp",
+    "image_alt_i18n": {"en": "Carved columns of an ancient Egyptian temple", "it": "Colonne scolpite di un tempio egizio", "pl": "Rzeźbione kolumny starożytnej egipskiej świątyni", "de": "Gemeißelte Säulen eines altägyptischen Tempels"},
     "created_at": "2026-01-01T00:00:00Z"
   }
 ];
@@ -362,9 +365,10 @@ export const seedTrips: Trip[] = [
       "de": "Täglich, mindestens 2 Gäste. Abholung zwischen 8:00 und 9:00 von jedem Hotel in Marsa Alam."
     },
     "images": [
-      "/photos/trip-snorkel.svg",
-      "/photos/trip-reef.svg",
-      "/photos/trip-snorkel.svg"
+      "/photos/trips/turtle-swimmer-01.webp",
+      "/photos/trips/turtle-jellyfish-03.webp",
+      "/photos/trips/snorkeler-surface-02.webp",
+      "/photos/trips/beach-huts-heart-10.webp"
     ],
     "created_at": "2026-01-01T00:00:00Z"
   },
@@ -535,7 +539,7 @@ export const seedTrips: Trip[] = [
     "images": [
       "/photos/trip-reef.svg",
       "/photos/trip-reef.svg",
-      "/photos/trip-marina.svg"
+      "/photos/trip-beach.svg"
     ],
     "created_at": "2026-01-01T00:00:00Z"
   },
@@ -724,9 +728,12 @@ export const seedTrips: Trip[] = [
       "de": "Abfahrt jeden Samstag und Dienstag, maximal 12 Gäste. Upgrade ins Winter Palace auf Anfrage."
     },
     "images": [
-      "/photos/trip-temple.svg",
-      "/photos/trip-dune-sunset.svg",
-      "/photos/trip-temple.svg"
+      "/photos/trips/luxor-colonnade-17.webp",
+      "/photos/trips/luxor-columns-18.webp",
+      "/photos/trips/painted-corridor-empty-20.webp",
+      "/photos/trips/painted-corridor-19.webp",
+      "/photos/trips/bazaar-spices-21.webp",
+      "/photos/trips/balloons-air-22.webp"
     ],
     "created_at": "2026-01-01T00:00:00Z"
   },
@@ -895,9 +902,8 @@ export const seedTrips: Trip[] = [
       "de": "Abfahrt jeden Sonntag. Advanced Open Water oder gleichwertig und 20 geloggte Tauchgänge erforderlich."
     },
     "images": [
-      "/photos/trip-reef.svg",
-      "/photos/trip-reef.svg",
-      "/photos/trip-snorkel.svg"
+      "/photos/trips/cove-lagoon-04.webp",
+      "/photos/trips/sandbar-lagoon-05.webp"
     ],
     "created_at": "2026-01-01T00:00:00Z"
   },
@@ -1026,9 +1032,11 @@ export const seedTrips: Trip[] = [
       "de": "Täglich ab Hurghada Marina, Abfahrt 8:30. Kinder unter 6 Jahren frei."
     },
     "images": [
-      "/photos/trip-beach.svg",
-      "/photos/trip-beach.svg",
-      "/photos/vehicle-bus.svg"
+      "/photos/trips/beach-umbrellas-06.webp",
+      "/photos/trips/beach-umbrellas-07.webp",
+      "/photos/trips/beach-loungers-08.webp",
+      "/photos/trips/beach-shade-09.webp",
+      "/photos/trips/sandbar-lagoon-05.webp"
     ],
     "created_at": "2026-01-01T00:00:00Z"
   },
@@ -1157,9 +1165,9 @@ export const seedTrips: Trip[] = [
       "de": "Täglich, maximal 8 Gäste. Start um 6:30, um vor der Hitze im Tal zu sein."
     },
     "images": [
-      "/photos/trip-mountains.svg",
-      "/photos/trip-dune-sunset.svg",
-      "/photos/trip-temple.svg"
+      "/photos/trips/painted-corridor-19.webp",
+      "/photos/trips/painted-corridor-empty-20.webp",
+      "/photos/trips/luxor-colonnade-17.webp"
     ],
     "created_at": "2026-01-01T00:00:00Z"
   }
@@ -1223,10 +1231,37 @@ export const seedHotels: Hotel[] = [
       ]
     },
     "images": [
-      "/photos/hotel-pool.svg",
-      "/photos/trip-snorkel.svg",
-      "/photos/trip-beach.svg"
+      "/photos/hotels/marsa-resort-1-exterior.webp",
+      "/photos/hotels/marsa-resort-1-room.webp",
+      "/photos/hotels/marsa-resort-1-pool.webp"
     ],
+    "images_alt": [
+      "Illustrative image, not a photograph of the property: low-rise beachfront resort with palms and sunbeds above a turquoise reef",
+      "Illustrative image, not a photograph of the property: bright room with a wooden bed and a window onto the sea",
+      "Illustrative image, not a photograph of the property: beachfront pool terrace with loungers and the reef beyond"
+    ],
+    "images_alt_i18n": {
+      "en": [
+        "Illustrative image, not a photograph of the property: low-rise beachfront resort with palms and sunbeds above a turquoise reef",
+        "Illustrative image, not a photograph of the property: bright room with a wooden bed and a window onto the sea",
+        "Illustrative image, not a photograph of the property: beachfront pool terrace with loungers and the reef beyond"
+      ],
+      "it": [
+        "Immagine illustrativa, non una fotografia della struttura: resort basso sulla spiaggia con palme e lettini sopra la barriera turchese",
+        "Immagine illustrativa, non una fotografia della struttura: camera luminosa con letto in legno e finestra sul mare",
+        "Immagine illustrativa, non una fotografia della struttura: terrazza con piscina fronte mare, lettini e la barriera oltre"
+      ],
+      "pl": [
+        "Obraz ilustracyjny, nie zdjęcie obiektu: niski resort nad plażą z palmami i leżakami nad turkusową rafą",
+        "Obraz ilustracyjny, nie zdjęcie obiektu: jasny pokój z drewnianym łóżkiem i oknem na morze",
+        "Obraz ilustracyjny, nie zdjęcie obiektu: taras z basenem przy plaży, leżaki i rafa w tle"
+      ],
+      "de": [
+        "Illustratives Bild, kein Foto der Unterkunft: niedrige Strandresort-Anlage mit Palmen und Liegen über einem türkisfarbenen Riff",
+        "Illustratives Bild, kein Foto der Unterkunft: helles Zimmer mit Holzbett und Blick aufs Meer",
+        "Illustratives Bild, kein Foto der Unterkunft: Poolterrasse am Strand mit Liegen und dem Riff dahinter"
+      ]
+    },
     "created_at": "2026-01-01T00:00:00Z"
   },
   {
@@ -1278,10 +1313,37 @@ export const seedHotels: Hotel[] = [
       ]
     },
     "images": [
-      "/photos/trip-beach.svg",
-      "/photos/trip-reef.svg",
-      "/photos/hotel-pool.svg"
+      "/photos/hotels/marsa-diving-hotel-exterior.webp",
+      "/photos/hotels/marsa-diving-hotel-room.webp",
+      "/photos/hotels/marsa-diving-hotel-courtyard.webp"
     ],
+    "images_alt": [
+      "Illustrative image, not a photograph of the property: whitewashed dive hotel with a courtyard and desert hills behind",
+      "Illustrative image, not a photograph of the property: simple twin room with dive bags by the door",
+      "Illustrative image, not a photograph of the property: dive centre courtyard with rinse tanks and hanging wetsuits"
+    ],
+    "images_alt_i18n": {
+      "en": [
+        "Illustrative image, not a photograph of the property: whitewashed dive hotel with a courtyard and desert hills behind",
+        "Illustrative image, not a photograph of the property: simple twin room with dive bags by the door",
+        "Illustrative image, not a photograph of the property: dive centre courtyard with rinse tanks and hanging wetsuits"
+      ],
+      "it": [
+        "Immagine illustrativa, non una fotografia della struttura: hotel per subacquei imbiancato con cortile e colline desertiche dietro",
+        "Immagine illustrativa, non una fotografia della struttura: camera doppia semplice con borse da sub davanti alla porta",
+        "Immagine illustrativa, non una fotografia della struttura: cortile del centro immersioni con vasche di risciacquo e mute appese"
+      ],
+      "pl": [
+        "Obraz ilustracyjny, nie zdjęcie obiektu: bielony hotel nurkowy z dziedzińcem i pustynnymi wzgórzami w tle",
+        "Obraz ilustracyjny, nie zdjęcie obiektu: prosty pokój dwuosobowy z torbami nurkowymi przy drzwiach",
+        "Obraz ilustracyjny, nie zdjęcie obiektu: dziedziniec centrum nurkowego ze zbiornikami do płukania i piankami"
+      ],
+      "de": [
+        "Illustratives Bild, kein Foto der Unterkunft: weiß getünchtes Tauchhotel mit Innenhof und Wüstenhügeln dahinter",
+        "Illustratives Bild, kein Foto der Unterkunft: einfaches Zweibettzimmer mit Tauchtaschen an der Tür",
+        "Illustratives Bild, kein Foto der Unterkunft: Innenhof des Tauchzentrums mit Spülbecken und hängenden Neoprenanzügen"
+      ]
+    },
     "created_at": "2026-01-01T00:00:00Z"
   },
   {
@@ -1345,10 +1407,37 @@ export const seedHotels: Hotel[] = [
       ]
     },
     "images": [
-      "/photos/hotel-lobby.svg",
-      "/photos/trip-beach.svg",
-      "/photos/hotel-pool.svg"
+      "/photos/hotels/hurghada-grand-palace-exterior.webp",
+      "/photos/hotels/hurghada-grand-palace-room.webp",
+      "/photos/hotels/hurghada-grand-palace-pool.webp"
     ],
+    "images_alt": [
+      "Illustrative image, not a photograph of the property: large resort facade with arcades, palms and a garden path",
+      "Illustrative image, not a photograph of the property: spacious room with a balcony open to pools and palms",
+      "Illustrative image, not a photograph of the property: one of the resort pools with parasols and a pool bar"
+    ],
+    "images_alt_i18n": {
+      "en": [
+        "Illustrative image, not a photograph of the property: large resort facade with arcades, palms and a garden path",
+        "Illustrative image, not a photograph of the property: spacious room with a balcony open to pools and palms",
+        "Illustrative image, not a photograph of the property: one of the resort pools with parasols and a pool bar"
+      ],
+      "it": [
+        "Immagine illustrativa, non una fotografia della struttura: grande facciata del resort con archi, palme e vialetto nel giardino",
+        "Immagine illustrativa, non una fotografia della struttura: camera spaziosa con balcone aperto su piscine e palme",
+        "Immagine illustrativa, non una fotografia della struttura: una delle piscine del resort con ombrelloni e pool bar"
+      ],
+      "pl": [
+        "Obraz ilustracyjny, nie zdjęcie obiektu: duża fasada resortu z arkadami, palmami i ogrodową alejką",
+        "Obraz ilustracyjny, nie zdjęcie obiektu: przestronny pokój z balkonem otwartym na baseny i palmy",
+        "Obraz ilustracyjny, nie zdjęcie obiektu: jeden z basenów resortu z parasolami i barem"
+      ],
+      "de": [
+        "Illustratives Bild, kein Foto der Unterkunft: große Resortfassade mit Arkaden, Palmen und Gartenweg",
+        "Illustratives Bild, kein Foto der Unterkunft: geräumiges Zimmer mit Balkon zu Pools und Palmen",
+        "Illustratives Bild, kein Foto der Unterkunft: einer der Resortpools mit Sonnenschirmen und Poolbar"
+      ]
+    },
     "created_at": "2026-01-01T00:00:00Z"
   },
   {
@@ -1400,10 +1489,37 @@ export const seedHotels: Hotel[] = [
       ]
     },
     "images": [
-      "/photos/vehicle-bus.svg",
-      "/photos/vehicle-bus.svg",
-      "/photos/hotel-lobby.svg"
+      "/photos/hotels/hurghada-city-center-exterior.webp",
+      "/photos/hotels/hurghada-city-center-room.webp",
+      "/photos/hotels/hurghada-city-center-rooftop.webp"
     ],
+    "images_alt": [
+      "Illustrative image, not a photograph of the property: city hotel entrance on a quiet street near the marina",
+      "Illustrative image, not a photograph of the property: compact modern room with a desk and marina rooftops",
+      "Illustrative image, not a photograph of the property: small rooftop pool with loungers above the town"
+    ],
+    "images_alt_i18n": {
+      "en": [
+        "Illustrative image, not a photograph of the property: city hotel entrance on a quiet street near the marina",
+        "Illustrative image, not a photograph of the property: compact modern room with a desk and marina rooftops",
+        "Illustrative image, not a photograph of the property: small rooftop pool with loungers above the town"
+      ],
+      "it": [
+        "Immagine illustrativa, non una fotografia della struttura: ingresso di un hotel cittadino in una via tranquilla vicino al marina",
+        "Immagine illustrativa, non una fotografia della struttura: camera moderna compatta con scrivania e tetti del marina",
+        "Immagine illustrativa, non una fotografia della struttura: piccola piscina sul tetto con lettini sopra la città"
+      ],
+      "pl": [
+        "Obraz ilustracyjny, nie zdjęcie obiektu: wejście do hotelu miejskiego przy spokojnej ulicy blisko mariny",
+        "Obraz ilustracyjny, nie zdjęcie obiektu: kompaktowy nowoczesny pokój z biurkiem i dachami mariny",
+        "Obraz ilustracyjny, nie zdjęcie obiektu: mały basen na dachu z leżakami nad miastem"
+      ],
+      "de": [
+        "Illustratives Bild, kein Foto der Unterkunft: Eingang eines Stadthotels in einer ruhigen Straße nahe dem Yachthafen",
+        "Illustratives Bild, kein Foto der Unterkunft: kompaktes modernes Zimmer mit Schreibtisch und Dächern des Yachthafens",
+        "Illustratives Bild, kein Foto der Unterkunft: kleiner Dachpool mit Liegen über der Stadt"
+      ]
+    },
     "created_at": "2026-01-01T00:00:00Z"
   },
   {
@@ -1459,10 +1575,37 @@ export const seedHotels: Hotel[] = [
       ]
     },
     "images": [
-      "/photos/trip-felucca.svg",
-      "/photos/trip-temple.svg",
-      "/photos/trip-dune-sunset.svg"
+      "/photos/hotels/luxor-temple-view-exterior.webp",
+      "/photos/hotels/luxor-temple-view-room.webp",
+      "/photos/hotels/luxor-temple-view-garden.webp"
     ],
+    "images_alt": [
+      "Illustrative image, not a photograph of the property: small hotel with a garden and a felucca on the Nile behind",
+      "Illustrative image, not a photograph of the property: room window looking onto temple columns across the river",
+      "Illustrative image, not a photograph of the property: garden breakfast terrace with set tables under trees"
+    ],
+    "images_alt_i18n": {
+      "en": [
+        "Illustrative image, not a photograph of the property: small hotel with a garden and a felucca on the Nile behind",
+        "Illustrative image, not a photograph of the property: room window looking onto temple columns across the river",
+        "Illustrative image, not a photograph of the property: garden breakfast terrace with set tables under trees"
+      ],
+      "it": [
+        "Immagine illustrativa, non una fotografia della struttura: piccolo hotel con giardino e una feluca sul Nilo dietro",
+        "Immagine illustrativa, non una fotografia della struttura: finestra della camera verso le colonne del tempio oltre il fiume",
+        "Immagine illustrativa, non una fotografia della struttura: terrazza della colazione in giardino con tavoli apparecchiati sotto gli alberi"
+      ],
+      "pl": [
+        "Obraz ilustracyjny, nie zdjęcie obiektu: mały hotel z ogrodem i feluką na Nilu w tle",
+        "Obraz ilustracyjny, nie zdjęcie obiektu: okno pokoju z widokiem na kolumny świątyni za rzeką",
+        "Obraz ilustracyjny, nie zdjęcie obiektu: ogrodowy taras śniadaniowy z nakrytymi stolikami pod drzewami"
+      ],
+      "de": [
+        "Illustratives Bild, kein Foto der Unterkunft: kleines Hotel mit Garten und einer Feluke auf dem Nil dahinter",
+        "Illustratives Bild, kein Foto der Unterkunft: Zimmerfenster mit Blick auf Tempelsäulen jenseits des Flusses",
+        "Illustratives Bild, kein Foto der Unterkunft: Gartenfrühstücksterrasse mit gedeckten Tischen unter Bäumen"
+      ]
+    },
     "created_at": "2026-01-01T00:00:00Z"
   },
   {
@@ -1506,10 +1649,37 @@ export const seedHotels: Hotel[] = [
       ]
     },
     "images": [
-      "/photos/hotel-terrace.svg",
-      "/photos/trip-dune-sunset.svg",
-      "/photos/vehicle-bus.svg"
+      "/photos/hotels/luxor-budget-inn-exterior.webp",
+      "/photos/hotels/luxor-budget-inn-room.webp",
+      "/photos/hotels/luxor-budget-inn-courtyard.webp"
     ],
+    "images_alt": [
+      "Illustrative image, not a photograph of the property: small guesthouse with blue shutters and a bicycle by the door",
+      "Illustrative image, not a photograph of the property: plain twin room with a ceiling fan and tiled floor",
+      "Illustrative image, not a photograph of the property: small courtyard with a tea table and wicker chairs"
+    ],
+    "images_alt_i18n": {
+      "en": [
+        "Illustrative image, not a photograph of the property: small guesthouse with blue shutters and a bicycle by the door",
+        "Illustrative image, not a photograph of the property: plain twin room with a ceiling fan and tiled floor",
+        "Illustrative image, not a photograph of the property: small courtyard with a tea table and wicker chairs"
+      ],
+      "it": [
+        "Immagine illustrativa, non una fotografia della struttura: piccola pensione con persiane blu e una bicicletta davanti alla porta",
+        "Immagine illustrativa, non una fotografia della struttura: camera doppia semplice con ventilatore a soffitto e pavimento piastrellato",
+        "Immagine illustrativa, non una fotografia della struttura: piccolo cortile con tavolino da tè e sedie in vimini"
+      ],
+      "pl": [
+        "Obraz ilustracyjny, nie zdjęcie obiektu: mały pensjonat z niebieskimi okiennicami i rowerem przy drzwiach",
+        "Obraz ilustracyjny, nie zdjęcie obiektu: prosty pokój dwuosobowy z wentylatorem sufitowym i kafelkami",
+        "Obraz ilustracyjny, nie zdjęcie obiektu: mały dziedziniec ze stolikiem do herbaty i wiklinowymi krzesłami"
+      ],
+      "de": [
+        "Illustratives Bild, kein Foto der Unterkunft: kleine Pension mit blauen Fensterläden und einem Fahrrad an der Tür",
+        "Illustratives Bild, kein Foto der Unterkunft: schlichtes Zweibettzimmer mit Deckenventilator und Fliesenboden",
+        "Illustratives Bild, kein Foto der Unterkunft: kleiner Innenhof mit Teetisch und Korbstühlen"
+      ]
+    },
     "created_at": "2026-01-01T00:00:00Z"
   }
 ];
@@ -1561,7 +1731,7 @@ export const seedVehicles: TransferVehicle[] = [
       "pl": "Przestronny van dla rodzin i małych grup do sześciu osób, z dodatkowym miejscem na bagaż i Wi-Fi na życzenie.",
       "de": "Ein geräumiger Van für Familien und Kleingruppen bis sechs Personen, mit extra Gepäckraum und WLAN auf Wunsch."
     },
-    "image_url": "/photos/vehicle-bus.svg"
+    "image_url": "/photos/vehicle-van.svg"
   },
   {
     "id": "ddaa2102-ca0a-55cc-a296-7cbe0817cc41",
@@ -1665,7 +1835,7 @@ export const seedPosts: BlogPost[] = [
       "pl": "Każdy faraon coś do Karnaku dodał. Dlatego wygląda jak miasto, nie świątynia: sala hipostylowa o 134 kolumnach, święte jezioro, sześć pylonów i obeliski pokryte niegdyś elektrum.\n\nIdź na otwarcie. Najpierw sala hipostylowa, póki jest pusta, potem wracaj ku pierwszemu pylonowi, gdy przyjeżdżają autokary. Usiądź na dziesięć minut w cieniu jeziora. Po południu przejedź na zachodni brzeg: Dolina Królów jest chłodniejsza i cichsza po 15:00.",
       "de": "Jeder Pharao hat Karnak erweitert. Deshalb wirkt es wie eine Stadt, nicht wie ein Tempel: eine Hypostylenhalle mit 134 Säulen, ein heiliger See, sechs Pylone und Obelisken, die einst mit Elektrum bedeckt waren.\n\nGeh zur Öffnung. Zuerst in die Hypostylenhalle, solange sie leer ist, dann zurück zum ersten Pylon, wenn die Busse kommen. Setz dich zehn Minuten in den Schatten am See. Nachmittags ans Westufer: Das Tal der Könige ist nach 15 Uhr kühler und ruhiger."
     },
-    "cover_image": "/photos/trip-dune-sunset.svg",
+    "cover_image": "/photos/trip-temple.svg",
     "published_at": "2026-02-21T09:00:00Z"
   },
   {
@@ -1691,7 +1861,7 @@ export const seedPosts: BlogPost[] = [
       "pl": "Północne wybrzeże to kraina all-inclusive: cztery baseny, prywatna plaża, kluby dzieci i dwadzieścia minut od lotniska. Nie będziesz często wychodzić z resortu i nie będziesz musiał.\n\nCentrum jest tańsze, głośniejsze i bliższe prawdziwego życia — marina, targ rybny, kawiarnie z transmisjami meczów. Sahl Hasheesh leży pośrodku: ciszej niż w centrum, mniej niż w resortach na północy, z długim deptakiem na wieczorne spacery. Jeśli nurkujesz codziennie, zamieszkaj przy marinie i odpuść plażę resortu.",
       "de": "Die Nordküste ist das Revier der großen All-inclusives: vier Pools, Privatstrand, Kinderclubs und zwanzig Minuten vom Flughafen. Du wirst das Resort selten verlassen — und es nicht müssen.\n\nDas Zentrum ist günstiger, lauter und näher am echten Leben: Marina, Fischmarkt, Cafés mit Fußball. Sahl Hasheesh liegt dazwischen: ruhiger als das Zentrum, kleiner als die Resorts im Norden, mit langer Promenade für Abendspaziergänge. Wenn du täglich tauchst, wohn am besten an der Marina und lass den Resortstrand aus."
     },
-    "cover_image": "/photos/vehicle-bus.svg",
+    "cover_image": "/photos/trip-marina.svg",
     "published_at": "2026-03-08T09:00:00Z"
   },
   {
@@ -1717,46 +1887,9 @@ export const seedPosts: BlogPost[] = [
       "pl": "Dla Morza Czerwonego najlepszy czas to październik–listopad oraz marzec–maj: 26–28°C powietrza, 24–26°C wody i mało wiatru. Lipiec i sierpień są gorące, ale znośne w wodzie; grudzień i styczeń są dość chłodne na kurtkę wieczorem.\n\nDo Luksoru i nad Nil jedź między październikiem a kwietniem. Od czerwca do września zachodni brzeg ma 42°C w południe, a stanowiska pustoszeją nie bez powodu. Jeśli musisz latem: start o 6:00, koniec o 11:00, drzemka po południu jak u miejscowych.",
       "de": "Für das Rote Meer ist Oktober–November und März–Mai ideal: 26–28 °C Luft, 24–26 °C Wasser, kaum Wind. Juli und August sind heiß, aber im Wasser gut auszuhalten; Dezember und Januar sind abends kühl genug für eine Jacke.\n\nFür Luxor und den Nil komm zwischen Oktober und April. Von Juni bis September hat das Westufer mittags 42 °C, und die Stätten leeren sich aus gutem Grund. Wenn es Sommer sein muss: Start um 6 Uhr, Schluss um 11, nachmittags schlafen wie die Einheimischen."
     },
-    "cover_image": "/photos/trip-dune-sunset.svg",
+    "cover_image": "/photos/trip-felucca.svg",
     "published_at": "2026-03-27T09:00:00Z"
   }
 ];
 
-export const seedReviews: Review[] = [
-  {
-    "id": "7fea52c5-9c55-52bc-a1d2-058789f98590",
-    "trip_id": "53dc22b1-1aec-53b5-ac45-0e687c8e4503",
-    "author_name": "Maria Rossi",
-    "rating": 5,
-    "comment": "Un’esperienza indimenticabile. La guida conosceva ogni angolo della barriera e i nostri bambini si sono sentiti al sicuro tutto il tempo.",
-    "locale": "it",
-    "created_at": "2026-01-10T10:00:00Z"
-  },
-  {
-    "id": "6c644e28-b4cb-54b0-a49b-6791c3e25d38",
-    "trip_id": "53dc22b1-1aec-53b5-ac45-0e687c8e4503",
-    "author_name": "Daniel Weber",
-    "rating": 5,
-    "comment": "Drei perfekt organisierte Tage. Abholung pünktlich, Boot sauber, und wir haben tatsächlich Delfine gesehen.",
-    "locale": "de",
-    "created_at": "2026-02-11T10:00:00Z"
-  },
-  {
-    "id": "6bfff2f9-3428-5949-a7a5-77c3ec580870",
-    "trip_id": "0b7c9819-5afb-536e-a071-2e96431b469a",
-    "author_name": "Anna Kowalska",
-    "rating": 5,
-    "comment": "Przewodnik egiptolog opowiadał tak, że dzieci słuchały z otwartymi ustami. Program idealnie dopasowany.",
-    "locale": "pl",
-    "created_at": "2026-03-12T10:00:00Z"
-  },
-  {
-    "id": "8c6850ec-ac9e-5d2a-aa0b-7cd18c39274b",
-    "trip_id": "0b7c9819-5afb-536e-a071-2e96431b469a",
-    "author_name": "James Carter",
-    "rating": 4,
-    "comment": "Excellent guide and a sensible pace. Only note: the felucca was shorter than we expected, but the sunset made up for it.",
-    "locale": "en",
-    "created_at": "2026-01-13T10:00:00Z"
-  }
-];
+export const seedReviews: Review[] = [];
