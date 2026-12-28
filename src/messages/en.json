@@ -254,7 +254,8 @@
       "openInMaps": "Open in Maps",
       "lateArrival": "If your flight is late",
       "guarantee": "Our written guarantee"
-    }
+    },
+    "sampleNote": "Sample itinerary for the demo: not real inventory and not bookable. Dates and price are confirmed by the team."
   },
   "hotels": {
     "metaTitle": "Hotels",
@@ -393,7 +394,8 @@
     "note": "This is a suggestion, not a booking. We confirm dates and availability with you before anything is reserved.",
     "cta": "Send this plan on WhatsApp",
     "homeTitle": "Plan by days",
-    "homeSubtitle": "Tell us how long you are staying and we will lay out a route across the Red Sea and the Nile."
+    "homeSubtitle": "Tell us how long you are staying and we will lay out a route across the Red Sea and the Nile.",
+    "talkCta": "Talk it through with Nour"
   },
   "faqPage": {
     "moreQuestions": "More questions we are asked",
@@ -678,5 +680,15 @@
       "received": "Received",
       "notConfigured": "Supabase is not configured, so this list is read-only demo data. Set the environment variables to manage real records."
     }
+  },
+  "planner": {
+    "eyebrow": "Trip planner",
+    "title": "Tell me your days. I will build the route.",
+    "lead": "A voice or video call with Nour, our trip planner. Say how long you are staying in Egypt and get a route across the Red Sea and the Nile, priced from the trips we actually run.",
+    "voiceNote": "Voice works in Chrome and Edge. What you say stays in your browser.",
+    "howTitle": "How it works",
+    "howVoice": "Tap the microphone and answer two questions.",
+    "howVideo": "Switch to video if you would rather see the call.",
+    "howPlan": "The route appears beside you, with the full plan one tap away."
   }
 }

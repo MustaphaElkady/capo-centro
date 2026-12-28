@@ -43,6 +43,8 @@ export interface Trip {
   price: number;
   duration_days: number;
   is_bestseller: boolean;
+  /** Demo row from src/lib/demo-sharm.ts. Never bookable, never written to the database. */
+  is_sample?: boolean;
   title_i18n: I18nText;
   overview_i18n: I18nText;
   included_i18n: I18nList;

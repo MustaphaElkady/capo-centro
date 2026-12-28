@@ -254,7 +254,8 @@
       "openInMaps": "In Maps öffnen",
       "lateArrival": "Wenn dein Flug Verspätung hat",
       "guarantee": "Unsere schriftliche Garantie"
-    }
+    },
+    "sampleNote": "Beispielroute für die Demo: kein echtes Angebot und nicht buchbar. Termine und Preis bestätigt das Team."
   },
   "hotels": {
     "metaTitle": "Hotels",
@@ -393,7 +394,8 @@
     "note": "Das ist ein Vorschlag, keine Buchung. Wir bestätigen Termine und Verfügbarkeit mit Ihnen, bevor etwas reserviert wird.",
     "cta": "Plan per WhatsApp senden",
     "homeTitle": "Nach Tagen planen",
-    "homeSubtitle": "Sagen Sie uns, wie lange Sie bleiben, und wir legen eine Route am Roten Meer und am Nil aus."
+    "homeSubtitle": "Sagen Sie uns, wie lange Sie bleiben, und wir legen eine Route am Roten Meer und am Nil aus.",
+    "talkCta": "Mit Nour besprechen"
   },
   "faqPage": {
     "moreQuestions": "Weitere Fragen, die uns gestellt werden",
@@ -678,5 +680,15 @@
       "received": "Eingegangen",
       "notConfigured": "Supabase ist nicht konfiguriert — diese Liste ist nur Demo. Setze die Umgebungsvariablen, um echte Daten zu verwalten."
     }
+  },
+  "planner": {
+    "eyebrow": "Reiseplaner",
+    "title": "Sagen Sie mir Ihre Tage. Ich baue die Route.",
+    "lead": "Ein Sprach- oder Videoanruf mit Nour, unserem Reiseplaner. Sagen Sie, wie lange Sie in Ägypten bleiben, und Sie bekommen eine Route über das Rote Meer und den Nil, bepreist aus den Reisen, die wir wirklich anbieten.",
+    "voiceNote": "Sprache funktioniert in Chrome und Edge. Was Sie sagen, bleibt in Ihrem Browser.",
+    "howTitle": "So funktioniert es",
+    "howVoice": "Tippen Sie auf das Mikrofon und beantworten Sie zwei Fragen.",
+    "howVideo": "Wechseln Sie auf Video, wenn Sie den Anruf lieber sehen.",
+    "howPlan": "Die Route erscheint daneben, der ganze Plan ist einen Tipp entfernt."
   }
 }

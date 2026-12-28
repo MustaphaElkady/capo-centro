@@ -115,6 +115,11 @@ export default async function TripPage({
             </span>
           </div>
           <h1 className="mt-3 max-w-[26ch] font-serif text-heading font-medium text-brand-900 text-balance md:text-display-l">{title}</h1>
+          {trip.is_sample ? (
+            <p className="mt-3 inline-flex rounded-control border border-sunset-700 bg-sunset-100 px-3 py-2 text-small text-brand-900">
+              {t('sampleNote')}
+            </p>
+          ) : null}
         </div>
       </div>
 
@@ -212,18 +217,24 @@ export default async function TripPage({
                 <span className="ms-1 text-small font-normal text-stone">{common('perPerson')}</span>
               </p>
               <p className="mt-1 text-small text-stone">{t('priceNote')}</p>
-              <div className="mt-5">
-                <h3 className="font-serif text-lg font-semibold text-brand-900">{t('bookingTitle')}</h3>
-                <p className="mb-4 mt-1 text-small text-stone">{t('bookingSubtitle')}</p>
-                <BookingForm
-                  bookingType="trip"
-                  itemId={trip.id}
-                  itemTitle={title}
-                  mode="trip"
-                  operatingWeekdays={trip.operating_weekdays ?? null}
-                  blockedDates={blockedDates}
-                />
-              </div>
+              {trip.is_sample ? (
+                <div className="mt-5 rounded-card border border-sunset-700 bg-sunset-100 p-4 text-small text-brand-900">
+                  {t('sampleNote')}
+                </div>
+              ) : (
+                <div className="mt-5">
+                  <h3 className="font-serif text-lg font-semibold text-brand-900">{t('bookingTitle')}</h3>
+                  <p className="mb-4 mt-1 text-small text-stone">{t('bookingSubtitle')}</p>
+                  <BookingForm
+                    bookingType="trip"
+                    itemId={trip.id}
+                    itemTitle={title}
+                    mode="trip"
+                    operatingWeekdays={trip.operating_weekdays ?? null}
+                    blockedDates={blockedDates}
+                  />
+                </div>
+              )}
               <a
                 href={whatsappLink(whatsappNumber, `${title} — ${trip.duration_days} ${common('days')} — ${money(trip.price, locale)}`)}
                 target="_blank"

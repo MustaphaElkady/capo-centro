@@ -254,7 +254,8 @@
       "openInMaps": "Apri in Maps",
       "lateArrival": "Se il volo è in ritardo",
       "guarantee": "La nostra garanzia scritta"
-    }
+    },
+    "sampleNote": "Itinerario di esempio per la demo: non è inventario reale e non è prenotabile. Date e prezzo li conferma il team."
   },
   "hotels": {
     "metaTitle": "Hotel",
@@ -393,7 +394,8 @@
     "note": "È un suggerimento, non una prenotazione. Confermiamo date e disponibilità con te prima di riservare qualsiasi cosa.",
     "cta": "Invia il programma su WhatsApp",
     "homeTitle": "Pianifica per giorni",
-    "homeSubtitle": "Dicci quanto resti e ti proponiamo un percorso tra Mar Rosso e Nilo."
+    "homeSubtitle": "Dicci quanto resti e ti proponiamo un percorso tra Mar Rosso e Nilo.",
+    "talkCta": "Parlane con Nour"
   },
   "faqPage": {
     "moreQuestions": "Altre domande che ci fanno",
@@ -678,5 +680,15 @@
       "received": "Ricevuto",
       "notConfigured": "Supabase non è configurato: questa lista è solo dimostrativa. Imposta le variabili d'ambiente per gestire i dati reali."
     }
+  },
+  "planner": {
+    "eyebrow": "Pianificatore di viaggio",
+    "title": "Dimmi quanti giorni hai. Costruisco io il percorso.",
+    "lead": "Una chiamata vocale o video con Nour, il nostro pianificatore. Dimmi quanto resti in Egitto e ricevi un percorso tra il Mar Rosso e il Nilo, con i prezzi dei viaggi che gestiamo davvero.",
+    "voiceNote": "La voce funziona in Chrome ed Edge. Quello che dici resta nel tuo browser.",
+    "howTitle": "Come funziona",
+    "howVoice": "Tocca il microfono e rispondi a due domande.",
+    "howVideo": "Passa al video se preferisci vedere la chiamata.",
+    "howPlan": "Il percorso compare accanto, il piano completo è a un tocco."
   }
 }

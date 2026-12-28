@@ -221,6 +221,12 @@ export default async function PlanPage({
 
         <div className="mt-8 flex flex-col gap-4 border-t border-line pt-6 sm:flex-row sm:items-center sm:justify-between">
           <p className="max-w-measure text-small text-stone">{t('note')}</p>
+          <Link
+            href={`/${locale}/planner`}
+            className="inline-flex h-12 shrink-0 items-center justify-center gap-2 rounded-control border border-brand-700 px-6 text-label font-semibold text-brand-700 transition-colors duration-micro hover:bg-brand-50"
+          >
+            {t('talkCta')}
+          </Link>
           <a
             href={whatsappHref}
             target="_blank"

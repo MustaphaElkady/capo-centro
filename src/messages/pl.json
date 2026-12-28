@@ -254,7 +254,8 @@
       "openInMaps": "Otwórz w Mapach",
       "lateArrival": "Jeśli lot jest opóźniony",
       "guarantee": "Nasza pisemna gwarancja"
-    }
+    },
+    "sampleNote": "Przykładowy plan do demo: to nie jest realna oferta i nie można jej rezerwować. Terminy i cenę potwierdza zespół."
   },
   "hotels": {
     "metaTitle": "Hotele",
@@ -393,7 +394,8 @@
     "note": "To propozycja, nie rezerwacja. Daty i dostępność potwierdzamy z Tobą, zanim cokolwiek zostanie zarezerwowane.",
     "cta": "Wyślij plan przez WhatsApp",
     "homeTitle": "Plan według dni",
-    "homeSubtitle": "Powiedz nam, jak długo zostajesz, a ułożymy trasę nad Morzem Czerwonym i nad Nilem."
+    "homeSubtitle": "Powiedz nam, jak długo zostajesz, a ułożymy trasę nad Morzem Czerwonym i nad Nilem.",
+    "talkCta": "Porozmawiaj z Nourem"
   },
   "faqPage": {
     "moreQuestions": "Inne pytania, które dostajemy",
@@ -678,5 +680,15 @@
       "received": "Otrzymano",
       "notConfigured": "Supabase nie jest skonfigurowany — ta lista jest demonstracyjna. Ustaw zmienne środowiskowe, aby zarządzać danymi."
     }
+  },
+  "planner": {
+    "eyebrow": "Planer podróży",
+    "title": "Podaj liczbę dni. Zbuduję trasę.",
+    "lead": "Rozmowa głosowa lub wideo z Nourem, naszym planerem podróży. Powiedz, ile dni zostajesz w Egipcie, a dostaniesz trasę przez Morze Czerwone i Nil, wycenioną z wycieczek, które naprawdę prowadzimy.",
+    "voiceNote": "Głos działa w Chrome i Edge. To, co mówisz, zostaje w twojej przeglądarce.",
+    "howTitle": "Jak to działa",
+    "howVoice": "Dotknij mikrofonu i odpowiedz na dwa pytania.",
+    "howVideo": "Przełącz na wideo, jeśli wolisz widzieć rozmowę.",
+    "howPlan": "Trasa pojawia się obok, pełny plan jest o jedno dotknięcie."
   }
 }
