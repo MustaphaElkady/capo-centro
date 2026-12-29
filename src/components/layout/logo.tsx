@@ -51,7 +51,7 @@ export function Logo({
     <Link
       href={`/${locale}`}
       className={cn(
-        'group inline-flex min-h-11 items-center',
+        'group inline-flex min-h-11 shrink-0 items-center',
         variant === 'stacked' ? 'flex-col gap-3' : 'gap-3',
         className
       )}

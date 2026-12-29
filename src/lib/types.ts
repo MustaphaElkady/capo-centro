@@ -1,8 +1,16 @@
 import type { Locale } from '@/i18n/routing';
 
-export type I18nText = Record<Locale, string>;
-export type I18nList = Record<Locale, string[]>;
-export type I18nFacts = Record<Locale, { best_time: string; getting_there: string; language: string; currency: string }>;
+/**
+ * Content is translated per locale, but English is the only one every record is
+ * guaranteed to have: a trip added before Russian existed has no Russian text.
+ * The `pick` helper in lib/utils falls back to English, so the missing locale is
+ * a blank in the data, never a blank on the page.
+ */
+export type I18nText = { en: string } & Partial<Record<Locale, string>>;
+export type I18nList = { en: string[] } & Partial<Record<Locale, string[]>>;
+export type I18nFacts = { en: { best_time: string; getting_there: string; language: string; currency: string } } & Partial<
+  Record<Locale, { best_time: string; getting_there: string; language: string; currency: string }>
+>;
 export interface ItineraryStop {
   day: number;
   title: string;
@@ -13,7 +21,7 @@ export interface ItineraryStop {
   duration_minutes?: number;
   kind?: 'pickup' | 'stop' | 'transfer' | 'return' | 'free-time';
 }
-export type I18nItinerary = Record<Locale, ItineraryStop[]>;
+export type I18nItinerary = { en: ItineraryStop[] } & Partial<Record<Locale, ItineraryStop[]>>;
 
 export type TripCategory = 'water-sports' | 'adventure' | 'culture' | 'history';
 export type BlogCategory = 'destinations' | 'travel-tips' | 'history' | 'accommodations';

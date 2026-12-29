@@ -8,7 +8,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { messages } from './i18n/index.mjs';
 
-const LOCALES = ['en', 'it', 'pl', 'de'];
+const LOCALES = ['en', 'it', 'pl', 'de', 'ru', 'cs', 'ro'];
 const here = dirname(fileURLToPath(import.meta.url));
 const outDir = join(here, '..', 'src', 'messages');
 
