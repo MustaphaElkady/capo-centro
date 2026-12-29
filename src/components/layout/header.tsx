@@ -35,13 +35,13 @@ export function Header({ locale, phone }: { locale: Locale; phone?: string }) {
       <div className="mx-auto flex h-16 max-w-container items-center justify-between gap-4 px-6 lg:h-header lg:px-8">
         <Logo locale={locale} />
 
-        <nav className="hidden items-center gap-1 lg:flex" aria-label="Main">
+        <nav className="hidden min-w-0 items-center gap-0.5 lg:flex" aria-label="Main">
           {links.map((link) => (
             <Link
               key={link.key}
               href={link.href}
               className={cn(
-                'whitespace-nowrap rounded-control px-3 py-2 text-small font-medium transition',
+                'whitespace-nowrap rounded-control px-2 py-2 text-small font-medium transition xl:px-2.5',
                 isActive(link.href) ? 'bg-brand-800 text-sunset-500' : 'text-cream hover:text-sunset-500'
               )}
             >
