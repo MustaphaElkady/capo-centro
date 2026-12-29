@@ -4,7 +4,7 @@
  */
 import { readFileSync } from 'node:fs';
 
-const LOCALES = ['en', 'it', 'pl', 'de'];
+const LOCALES = ['en', 'it', 'pl', 'de', 'ru', 'cs', 'ro'];
 const messages = Object.fromEntries(
   LOCALES.map((locale) => [locale, JSON.parse(readFileSync(`src/messages/${locale}.json`, 'utf8'))])
 );

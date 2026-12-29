@@ -20,7 +20,7 @@ const isBlank = (value: unknown) => {
  * translation is missing or blank. A form that saves an empty string for a locale
  * must not blank the page: an empty translation is a missing translation.
  */
-function pick<T>(value: Record<string, T> | null | undefined, locale: Locale): T | null {
+function pick<T>(value: Partial<Record<string, T>> | null | undefined, locale: Locale): T | null {
   if (!value) return null;
   const local = value[locale];
   if (!isBlank(local)) return local;
