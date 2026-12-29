@@ -35,7 +35,7 @@ export function Header({ locale, phone }: { locale: Locale; phone?: string }) {
       <div className="mx-auto flex h-16 max-w-container items-center justify-between gap-4 px-6 lg:h-header lg:px-8">
         <Logo locale={locale} />
 
-        <nav className="hidden min-w-0 items-center gap-0.5 lg:flex" aria-label="Main">
+        <nav className="hidden items-center gap-0.5 lg:flex xl:gap-1" aria-label="Main">
           {links.map((link) => (
             <Link
               key={link.key}
@@ -50,7 +50,7 @@ export function Header({ locale, phone }: { locale: Locale; phone?: string }) {
           ))}
         </nav>
 
-        <div className="flex items-center gap-2">
+        <div className="flex shrink-0 items-center gap-2">
           <a
             href={`tel:${callNumber.replace(/\s/g, '')}`}
             className="hidden shrink-0 items-center gap-2 whitespace-nowrap rounded-full px-3 py-2 text-sm font-medium text-cream hover:bg-brand-800 xl:flex"

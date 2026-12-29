@@ -11,7 +11,7 @@ export const common = {
     trips: t("Trips", "Tour", "Wycieczki", "Touren", "Туры", "Zájezdy", "Excursii"),
     hotels: t("Hotels", "Hotel", "Hotele", "Hotels", "Отели", "Hotely", "Hoteluri"),
     properties: t("Properties", "Soggiorni", "Noclegi", "Unterkünfte", "Жильё", "Ubytování", "Cazare"),
-    transfers: t("Transfers", "Transfer", "Transfery", "Transfers", "Трансферы", "Transfery", "Transferuri"),
+    transfers: t("Transfers", "Transfer", "Transfery", "Transfers", "Трансфер", "Transfery", "Transferuri"),
     destinations: t("Destinations", "Destinazioni", "Kierunki", "Reiseziele", "Направления", "Destinace", "Destinații"),
     plan: t("Plan trip", "Pianifica", "Plan", "Planen", "Маршрут", "Plán cesty", "Planifică"),
     blog: t("Blog", "Blog", "Blog", "Blog", "Блог", "Blog", "Blog"),
