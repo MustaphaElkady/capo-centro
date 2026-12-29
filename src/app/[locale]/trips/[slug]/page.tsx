@@ -71,7 +71,6 @@ export default async function TripPage({
     price: trip.price ?? null,
     currency: trip.currency ?? null,
     durationDays: trip.duration_days,
-    destinationName: destination ? destination.name_i18n[locale] ?? destination.name_i18n.en : null,
     itinerary: ((trip.itinerary_i18n[locale] ?? trip.itinerary_i18n.en) ?? []).map((day) => ({
       day: day.day,
       title: day.title,
