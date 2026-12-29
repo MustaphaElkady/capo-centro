@@ -1,28 +1,16 @@
 import type { MetadataRoute } from 'next';
 import { locales } from '@/i18n/routing';
 import { getSiteUrl } from '@/lib/site';
-import { getDestinations, getHotels, getPosts, getTrips } from '@/lib/data';
+import { publicPaths } from '@/lib/site-paths';
 
 export const dynamic = 'force-dynamic';
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const siteUrl = getSiteUrl();
-  const [destinations, trips, hotels, posts] = await Promise.all([
-    getDestinations(),
-    getTrips(),
-    getHotels(),
-    getPosts(),
-  ]);
+  const { static: staticPaths, destinations, trips, hotels, posts } = await publicPaths();
 
   const paths = [
-    '',
-    '/trips',
-    '/hotels',
-    '/transfers',
-    '/blog',
-    '/contact',
-    '/faq',
-    '/privacy',
+    ...staticPaths,
     ...destinations.map((item) => `/destinations/${item.slug}`),
     ...trips.map((item) => `/trips/${item.slug}`),
     ...hotels.map((item) => `/hotels/${item.slug}`),

@@ -15,6 +15,7 @@ import { isLocale, type Locale } from '@/i18n/routing';
 import { captionsFor, list, money, shortDate, text, whatsappLink } from '@/lib/utils';
 import { getSiteUrl, whatsappNumber } from '@/lib/site';
 import { localizedAlternates } from '@/lib/seo';
+import { touristTripSchema } from '@/lib/schema';
 
 export const dynamic = 'force-dynamic';
 
@@ -60,26 +61,23 @@ export default async function TripPage({
     getPublishedGuides(),
   ]);
   const tripGuide = trip.guide_id ? publishedGuides.find((item) => item.id === trip.guide_id) ?? null : null;
-  const tripJsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'TouristTrip',
-    name: text(trip.title_i18n, locale),
-    description: text(trip.overview_i18n, locale).slice(0, 300),
-    url: `${getSiteUrl()}/${locale}/trips/${trip.slug}`,
-    image: (trip.images ?? []).map((image) => `${getSiteUrl()}${image}`).slice(0, 3),
-    touristType: 'Small group',
-    // No aggregateRating and no availability claim: neither is held in the data.
-    ...(trip.price
-      ? {
-          offers: {
-            '@type': 'Offer',
-            price: trip.price,
-            priceCurrency: trip.currency || 'EUR',
-            url: `${getSiteUrl()}/${locale}/trips/${trip.slug}`,
-          },
-        }
-      : {}),
-  };
+  const tripJsonLd = touristTripSchema({
+    siteUrl: getSiteUrl(),
+    locale,
+    slug: trip.slug,
+    title: text(trip.title_i18n, locale),
+    description: text(trip.overview_i18n, locale),
+    images: trip.images ?? [],
+    price: trip.price ?? null,
+    currency: trip.currency ?? null,
+    durationDays: trip.duration_days,
+    destinationName: destination ? destination.name_i18n[locale] ?? destination.name_i18n.en : null,
+    itinerary: ((trip.itinerary_i18n[locale] ?? trip.itinerary_i18n.en) ?? []).map((day) => ({
+      day: day.day,
+      title: day.title,
+      description: day.description,
+    })),
+  });
 
   const title = text(trip.title_i18n, locale);
   const itinerary = (trip.itinerary_i18n[locale] ?? trip.itinerary_i18n.en) ?? [];
