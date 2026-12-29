@@ -18,7 +18,6 @@ export function touristTripSchema(input: {
   price: number | null;
   currency: string | null;
   durationDays: number;
-  destinationName: string | null;
   itinerary: ItineraryDay[];
 }) {
   const url = `${input.siteUrl}/${input.locale}/trips/${input.slug}`;
@@ -44,16 +43,6 @@ export function touristTripSchema(input: {
                 description: day.description,
               },
             })),
-          },
-        }
-      : {}),
-    ...(input.destinationName
-      ? {
-          subjectOf: undefined,
-          location: {
-            '@type': 'Place',
-            name: input.destinationName,
-            address: { '@type': 'PostalAddress', addressCountry: 'EG', addressRegion: input.destinationName },
           },
         }
       : {}),
