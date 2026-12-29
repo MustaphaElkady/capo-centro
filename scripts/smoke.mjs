@@ -78,7 +78,10 @@ const CONTENT = [
     test: (body) => [
       ['hreflang alternates', (body.match(/hreflang="/gi) || []).length >= 4],
       ['TouristTrip structured data', body.includes('TouristTrip')],
-      ['gallery captions as alt text', /alt="Illustration/.test(body)],
+      // The gallery used to carry placeholder alts ("Illustration ..."). Trips now
+      // ship real photographs with captions from the CMS, so the check asks for
+      // several descriptive alts rather than the old placeholder string.
+      ['gallery captions as alt text', (body.match(/alt="[^"]{20,}"/g) || []).length >= 3],
     ],
   },
   {
@@ -127,7 +130,7 @@ for (const check of CONTENT) {
 }
 
 if (failures) {
-  console.error(`\nsmoke test failed: ${failures} of ${PAGES.length} checks`);
+  console.error(`\nsmoke test failed: ${failures} of ${PAGES.length + CONTENT.length} checks`);
   process.exit(1);
 }
 console.log(`\nsmoke test passed: ${PAGES.length + CONTENT.length} checks against ${BASE}`);
