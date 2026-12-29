@@ -23,7 +23,7 @@ export const common = {
     admin: t("Admin", "Amministrazione", "Panel", "Verwaltung", "Админ", "Administrace", "Administrare"),
   },
   common: {
-    readMore: t("Read More", "Scopri di più", "Czytaj więcej", "Mehr erfahren", "Подробнее", "Číst dále", "Citește mai mult"),
+    readMore: t("Read More", "Scopri di più", "Czytaj więcej", "Mehr erfahren", "Подробнее", "Číst dále", "Detalii"),
     viewDetails: t("View Details", "Vedi dettagli", "Zobacz szczegóły", "Details ansehen", "Подробнее", "Zobrazit detail", "Vezi detalii"),
     viewAll: t("View all", "Vedi tutto", "Zobacz wszystko", "Alle ansehen", "Смотреть все", "Zobrazit vše", "Vezi tot"),
     learnMore: t("Learn more", "Scopri di più", "Dowiedz się więcej", "Mehr dazu", "Узнать больше", "Dozvědět se více", "Află mai mult"),
