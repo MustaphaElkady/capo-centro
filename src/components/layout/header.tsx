@@ -2,8 +2,7 @@
 
 import { useState } from 'react';
 import { useTranslations } from 'next-intl';
-import Link from 'next/link';
-import { usePathname } from '@/i18n/navigation';
+import { Link, usePathname } from '@/i18n/navigation';
 import { Menu, X, Phone } from 'lucide-react';
 import { Logo } from './logo';
 import { LanguageSwitcher } from './language-switcher';
