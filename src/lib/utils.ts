@@ -23,9 +23,9 @@ const isBlank = (value: unknown) => {
 function pick<T>(value: Partial<Record<string, T>> | null | undefined, locale: Locale): T | null {
   if (!value) return null;
   const local = value[locale];
-  if (!isBlank(local)) return local;
+  if (local !== undefined && local !== null && !isBlank(local)) return local;
   const fallback = value.en;
-  if (!isBlank(fallback)) return fallback;
+  if (fallback !== undefined && fallback !== null && !isBlank(fallback)) return fallback;
   return null;
 }
 
