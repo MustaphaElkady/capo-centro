@@ -45,6 +45,9 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       // A raster image: social platforms do not render SVG previews.
       images: [{ url: `${siteUrl}/photos/og-card.png`, width: 1200, height: 630, alt: t('siteName') }],
     },
+    // Read by the CI smoke job: it waits for this deployment to be the one that
+    // carries the pushed commit before it starts asserting.
+    other: { 'git-commit': process.env.VERCEL_GIT_COMMIT_SHA ?? 'dev' },
     twitter: {
       card: 'summary_large_image',
       title: t('title'),

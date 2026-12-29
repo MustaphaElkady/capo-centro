@@ -4,6 +4,14 @@ on:
   push:
     branches: ['**']
   pull_request:
+  # Manual run, for checking a branch preview before it merges:
+  #   gh workflow run CI --ref <branch> -f base_url=https://<preview-url>
+  workflow_dispatch:
+    inputs:
+      base_url:
+        description: Deployment to smoke test
+        required: false
+        default: https://capo-centro.vercel.app
 
 concurrency:
   group: ci-${{ github.ref }}
@@ -24,7 +32,7 @@ jobs:
       - run: npm ci --no-audit --no-fund
 
       # Messages are generated from scripts/i18n/*.mjs. This fails when the
-      # generated JSON is stale or a key is missing in one of the four locales.
+      # generated JSON is stale or a key is missing in one of the locales.
       - name: Messages are up to date
         run: |
           node scripts/build-messages.mjs
@@ -55,12 +63,19 @@ jobs:
           NEXT_TELEMETRY_DISABLED: '1'
 
   smoke:
-    # Runs against the URL Vercel already published. Skipped on pull requests from
-    # forks, where no preview exists yet.
+    # Asserts against a deployed build, so it runs where a deployment of this commit
+    # exists: a push to main, or a manual run pointed at a preview.
+    #
+    # It used to run on every branch push while always pointing at production, which
+    # meant a branch was judged by assertions about a build it had never produced.
+    # That is why branches went red for a trip page whose alt text had changed on
+    # main months of commits earlier, while the branch's own code was fine.
     needs: verify
-    if: github.event_name == 'push'
+    if: (github.event_name == 'push' && github.ref == 'refs/heads/main') || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
+    env:
+      BASE_URL: ${{ inputs.base_url || vars.SMOKE_BASE_URL || 'https://capo-centro.vercel.app' }}
     steps:
       - uses: actions/checkout@v4
 
@@ -71,15 +86,34 @@ jobs:
 
       - run: npm ci --no-audit --no-fund
 
+      # A push triggers this job at the same moment Vercel starts building, so the
+      # URL still serves the previous deployment for a minute or two. Every page
+      # carries the commit it was built from (meta name="git-commit"), so wait for
+      # this commit rather than asserting against whatever happens to be live.
+      - name: Wait for the deployment to serve this commit
+        if: github.event_name == 'push'
+        run: |
+          short="$(git rev-parse --short=12 HEAD)"
+          for attempt in $(seq 1 40); do
+            if curl -fsS "$BASE_URL/en" | grep -q "$short"; then
+              echo "$BASE_URL is serving $short"
+              exit 0
+            fi
+            echo "attempt $attempt: $BASE_URL is not serving $short yet"
+            sleep 15
+          done
+          echo "::error::$BASE_URL never served $short within 10 minutes"
+          exit 1
+
       - name: Install the browser
         run: npx playwright install --with-deps chromium
 
       - name: Browser tests against the deployment
         run: npx playwright test
         env:
-          PLAYWRIGHT_BASE_URL: ${{ vars.SMOKE_BASE_URL }}
+          PLAYWRIGHT_BASE_URL: ${{ env.BASE_URL }}
 
       - name: Smoke test the deployment
-        run: node scripts/smoke.mjs "${{ vars.SMOKE_BASE_URL }}"
+        run: node scripts/smoke.mjs "$BASE_URL"
         env:
           NEXT_TELEMETRY_DISABLED: '1'
