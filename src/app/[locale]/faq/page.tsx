@@ -6,6 +6,7 @@ import { isLocale, type Locale } from '@/i18n/routing';
 import { localizedAlternates } from '@/lib/seo';
 import { getApprovedFaqs } from '@/lib/data';
 import { text } from '@/lib/utils';
+import { faqSchema } from '@/lib/schema';
 
 export const dynamic = 'force-dynamic';
 
@@ -44,8 +45,17 @@ export default async function FaqPage({ params }: { params: Promise<{ locale: st
     }))
     .filter((entry) => entry.question && entry.answer);
 
+  /* One FAQPage node for everything the page actually shows, in the visitor's
+     language, so an answer engine reads the same answers a person does. */
+  const faqJsonLd = faqSchema(
+    [...items, ...ownerItems.map(({ question, answer }) => ({ question, answer }))].filter(
+      (entry) => entry.question && entry.answer
+    )
+  );
+
   return (
     <div className="bg-canvas pb-16">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
       <div className="border-b border-slate-200 bg-white">
         <div className="container py-8">
           <Breadcrumbs locale={locale} items={[{ label: common('breadcrumbHome'), href: `/${locale}` }, { label: t('title') }]} />

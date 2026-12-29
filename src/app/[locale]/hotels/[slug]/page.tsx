@@ -11,6 +11,7 @@ import { getDestinations, getHotel, getRelatedHotels } from '@/lib/data';
 import { isLocale, type Locale } from '@/i18n/routing';
 import { captionsFor, list, money, text } from '@/lib/utils';
 import { localizedAlternates } from '@/lib/seo';
+import { lodgingSchema } from '@/lib/schema';
 
 export const dynamic = 'force-dynamic';
 
@@ -50,8 +51,22 @@ export default async function HotelPage({ params }: { params: Promise<{ locale: 
   const destination = destinations.find((item) => item.id === hotel.destination_id);
   const amenities = list(hotel.amenities_i18n, locale);
 
+  const hotelJsonLd = lodgingSchema({
+    siteUrl: getSiteUrl(),
+    locale,
+    slug: hotel.slug,
+    name,
+    description: text(hotel.description_i18n, locale),
+    images: hotel.images ?? [],
+    pricePerNight: hotel.price_per_night ?? null,
+    currency: 'EUR',
+    stars: hotel.stars ?? null,
+    city: destination ? destination.name_i18n[locale] ?? destination.name_i18n.en : null,
+  });
+
   return (
     <div className="bg-canvas pb-16">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(hotelJsonLd) }} />
       <div className="border-b border-slate-200 bg-white">
         <div className="container py-8">
           <Breadcrumbs
