@@ -14,8 +14,12 @@ import type { Locale } from '@/i18n/routing';
 export function LocaleFlag({ locale, className }: { locale: Locale; className?: string }) {
   return (
     <span
+      // The hairline is inset and a touch stronger than a plain outline: flags
+      // with white at the top (Poland, Czechia, Italy) otherwise bleed into the
+      // cream drawer and the white panel, and Poland reads as a plain red bar.
       className={
-        'inline-block overflow-hidden rounded-[3px] ring-1 ring-black/15 ' + (className ?? 'h-4 w-6')
+        'inline-block overflow-hidden rounded-[3px] ring-1 ring-inset ring-black/25 ' +
+        (className ?? 'h-4 w-6')
       }
       aria-hidden
     >
