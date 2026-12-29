@@ -93,6 +93,15 @@ export function Header({ locale, phone }: { locale: Locale; phone?: string }) {
                 {t(link.key)}
               </Link>
             ))}
+            <div className="flex flex-wrap items-center gap-2 border-b border-line px-3 py-3">
+              <span className="text-small text-stone">{t('language')}</span>
+              <LanguageSwitcher
+                locale={locale}
+                label={t('language')}
+                expanded
+                onSelect={() => setOpen(false)}
+              />
+            </div>
             <a href={`tel:${callNumber.replace(/\s/g, '')}`} className="px-3 py-3 text-sm font-medium text-brand-700" dir="ltr">
               {callNumber}
             </a>

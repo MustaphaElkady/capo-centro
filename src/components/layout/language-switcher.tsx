@@ -5,7 +5,26 @@ import { usePathname, useRouter } from '@/i18n/navigation';
 import { locales, type Locale } from '@/i18n/routing';
 import { cn } from '@/lib/utils';
 
-export function LanguageSwitcher({ locale, label }: { locale: Locale; label: string }) {
+/**
+ * The trigger is a small chip on the dark header, so its text has to be cream:
+ * it used to be brand-700 on a brand-700 bar, which made the only language
+ * control invisible at every width. The options open in a panel under the chip
+ * rather than inline, because seven inline chips do not fit a 390px header.
+ *
+ * `expanded` renders the options straight, for the mobile drawer, where there is
+ * room and the visitor should not have to open two things to find a language.
+ */
+export function LanguageSwitcher({
+  locale,
+  label,
+  expanded = false,
+  onSelect,
+}: {
+  locale: Locale;
+  label: string;
+  expanded?: boolean;
+  onSelect?: () => void;
+}) {
   const router = useRouter();
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
@@ -22,8 +41,39 @@ export function LanguageSwitcher({ locale, label }: { locale: Locale; label: str
     return () => document.removeEventListener('keydown', onKeyDown);
   }, [open]);
 
+  const choose = (item: Locale) => {
+    setOpen(false);
+    onSelect?.();
+    router.replace(pathname, { locale: item });
+  };
+
+  const options = locales.map((item) => (
+    <button
+      key={item}
+      type="button"
+      onClick={() => choose(item)}
+      aria-current={item === locale ? 'true' : undefined}
+      className={cn(
+        'h-8 rounded-chip px-2.5 text-overline font-semibold uppercase transition',
+        item === locale
+          ? 'bg-brand-100 text-brand-700'
+          : 'text-stone hover:bg-brand-50 hover:text-brand-700'
+      )}
+    >
+      {item}
+    </button>
+  ));
+
+  if (expanded) {
+    return (
+      <div className="flex flex-wrap items-center gap-1" role="group" aria-label={label}>
+        {options}
+      </div>
+    );
+  }
+
   return (
-    <div className="relative flex items-center gap-1" aria-label={label}>
+    <div className="relative flex items-center">
       <button
         ref={triggerRef}
         type="button"
@@ -31,26 +81,21 @@ export function LanguageSwitcher({ locale, label }: { locale: Locale; label: str
         aria-expanded={open}
         aria-controls="locale-options"
         onClick={() => setOpen((value) => !value)}
-        className="h-8 rounded-chip px-2 text-overline font-semibold uppercase text-brand-700"
+        className={cn(
+          'h-8 rounded-chip border px-2 text-overline font-semibold uppercase transition',
+          open
+            ? 'border-brand-600 bg-brand-800 text-cream'
+            : 'border-brand-600 text-cream hover:bg-brand-800'
+        )}
       >
         {locale}
       </button>
       {open && (
-        <div id="locale-options" className="flex items-center gap-1">
-          {locales.map((item) => (
-            <button
-              key={item}
-              type="button"
-              onClick={() => router.replace(pathname, { locale: item })}
-              className={cn(
-                'h-8 rounded-chip px-2 text-overline font-semibold uppercase',
-                item === locale ? 'bg-brand-100 text-brand-700' : 'text-stone hover:bg-brand-50 hover:text-brand-700'
-              )}
-              aria-current={item === locale ? 'true' : undefined}
-            >
-              {item}
-            </button>
-          ))}
+        <div
+          id="locale-options"
+          className="absolute end-0 top-full z-50 mt-2 flex flex-wrap gap-1 rounded-card border border-line bg-paper p-2 shadow-lg"
+        >
+          {options}
         </div>
       )}
     </div>
