@@ -14,11 +14,13 @@ import type { Locale } from '@/i18n/routing';
 export function LocaleFlag({ locale, className }: { locale: Locale; className?: string }) {
   return (
     <span
-      // The hairline is inset and a touch stronger than a plain outline: flags
-      // with white at the top (Poland, Czechia, Italy) otherwise bleed into the
-      // cream drawer and the white panel, and Poland reads as a plain red bar.
+      // The hairline is an outer ring, not an inset one: an inset shadow paints
+      // under the SVG child, so it is invisible. It needs to be strong because
+      // the flags that carry white at the top (Poland, Czechia, Italy) sit on a
+      // cream drawer and a white panel, where plain white has no edge at all and
+      // Poland reads as a solid red bar.
       className={
-        'inline-block overflow-hidden rounded-[3px] ring-1 ring-inset ring-black/25 ' +
+        'inline-block overflow-hidden rounded-[3px] ring-1 ring-black/35 ' +
         (className ?? 'h-4 w-6')
       }
       aria-hidden
