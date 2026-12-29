@@ -93,7 +93,7 @@ export function LanguageSwitcher({
       {open && (
         <div
           id="locale-options"
-          className="absolute end-0 top-full z-50 mt-2 flex w-max max-w-[calc(100vw-3rem)] flex-wrap gap-1 rounded-card border border-line bg-paper p-2 shadow-lg"
+          className="fixed inset-x-4 top-16 z-50 mt-2 flex flex-wrap justify-center gap-1 rounded-card border border-line bg-paper p-2 shadow-lg sm:absolute sm:inset-x-auto sm:end-0 sm:top-full sm:w-max sm:justify-start"
         >
           {options}
         </div>
