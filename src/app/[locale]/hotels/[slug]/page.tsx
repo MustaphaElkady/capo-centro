@@ -11,6 +11,7 @@ import { getDestinations, getHotel, getRelatedHotels } from '@/lib/data';
 import { isLocale, type Locale } from '@/i18n/routing';
 import { captionsFor, list, money, text } from '@/lib/utils';
 import { localizedAlternates } from '@/lib/seo';
+import { getSiteUrl } from '@/lib/site';
 import { lodgingSchema } from '@/lib/schema';
 
 export const dynamic = 'force-dynamic';
