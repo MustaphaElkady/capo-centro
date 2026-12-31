@@ -58,6 +58,8 @@ export default async function DestinationPage({ params }: { params: Promise<{ lo
     getTrips({ destination: slug }),
     getHotels({ city: slug }),
   ]);
+  // Amenity keys are stored untranslated; the card prints these labels instead.
+  const amenityLabels = hotelsT.raw('amenitiesList') as Record<string, string>;
 
   if (!allResult.ok) {
     return (
@@ -164,6 +166,7 @@ export default async function DestinationPage({ params }: { params: Promise<{ lo
                 locale={locale}
                 cityLabel={name}
                 labels={{ perNight: hotelsT('perNightShort'), view: common('viewDetails'), starClass: hotelsT('starClass') }}
+                amenityLabels={amenityLabels}
               />
             ))}
           </div>

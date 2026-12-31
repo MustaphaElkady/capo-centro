@@ -21,6 +21,7 @@
     "admin": "Админ"
   },
   "common": {
+    "skipToContent": "Перейти к содержимому",
     "readMore": "Подробнее",
     "viewDetails": "Подробнее",
     "viewAll": "Смотреть все",
@@ -230,6 +231,11 @@
     "termsFullPayment": "Полная оплата при бронировании.",
     "termsDeposit": "Депозит {percent}% при бронировании.",
     "termsBalance": "Остаток — за {days} дней до выезда.",
+    "methods": {
+      "card": "Картой",
+      "bankTransfer": "Банковский перевод",
+      "cashOnArrival": "Наличными на месте"
+    },
     "termsWeekdays": "Дни выезда",
     "termsCancellation": "Отмена и возврат",
     "termsWeather": "Если погода испортится",
@@ -334,6 +340,8 @@
   },
   "destinations": {
     "metaTitle": "Направления",
+    "metaDescription": "Все направления Desert Soul с турами и жильём в каждом из них.",
+    "indexSubtitle": "Туры и жильё в каждом регионе, где мы работаем.",
     "overview": "Обзор",
     "highlights": "Главное",
     "quickFacts": "Кратко",

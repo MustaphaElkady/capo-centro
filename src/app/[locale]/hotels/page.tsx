@@ -34,6 +34,8 @@ export default async function HotelsPage({
     getDestinationsResult(),
     getHotelsResult(filters),
   ]);
+  // Amenity keys are stored untranslated; the card prints these labels instead.
+  const amenityLabels = t.raw('amenitiesList') as Record<string, string>;
 
   if (!destinations.ok || !hotels.ok) {
     return (
@@ -85,7 +87,8 @@ export default async function HotelsPage({
                     locale={locale}
                     cityLabel={cityName(hotel.destination_id)}
                     labels={{ perNight: t('perNightShort'), view: common('viewDetails'), starClass: t('starClass') }}
-                  />
+                    amenityLabels={amenityLabels}
+                    />
                 ))}
               </div>
             )}

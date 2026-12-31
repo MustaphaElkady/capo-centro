@@ -55,6 +55,8 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
     getHotels(),
     getTrips(),
   ]);
+  // Amenity keys are stored untranslated; the card prints these labels instead.
+  const amenityLabels = hotelsT.raw('amenitiesList') as Record<string, string>;
 
   /* Showcase: only trips with a photograph of their own, so a tile never opens
      someone else's trip. Properties join once the owner supplies their photos. */
@@ -146,7 +148,8 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
               locale={locale}
               cityLabel={cityName(hotel.destination_id)}
               labels={{ perNight: hotelsT('perNightShort'), view: common('viewDetails'), starClass: hotelsT('starClass') }}
-            />
+              amenityLabels={amenityLabels}
+              />
           ))}
         </div>
       </Section>

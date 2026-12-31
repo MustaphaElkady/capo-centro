@@ -70,10 +70,11 @@ export default async function LocaleLayout({
 
   const active: Locale = locale;
   const siteUrl = getSiteUrl();
-  const [messages, settings, meta] = await Promise.all([
+  const [messages, settings, meta, common] = await Promise.all([
     getMessages(),
     getSiteSettings(),
     getTranslations({ locale: active, namespace: 'meta' }),
+    getTranslations({ locale: active, namespace: 'common' }),
   ]);
 
   return (
@@ -102,7 +103,7 @@ export default async function LocaleLayout({
                 href="#main-content"
                 className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[100] focus:rounded-control focus:bg-paper focus:px-4 focus:py-3 focus:text-brand-700"
               >
-                Skip to content
+                {common('skipToContent')}
               </a>
               <Header locale={active} phone={settings?.phone} />
               <main id="main-content" className="flex-1" tabIndex={-1}>{children}</main>

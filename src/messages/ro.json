@@ -21,6 +21,7 @@
     "admin": "Administrare"
   },
   "common": {
+    "skipToContent": "Sari la conținut",
     "readMore": "Detalii",
     "viewDetails": "Vezi detalii",
     "viewAll": "Vezi tot",
@@ -230,6 +231,11 @@
     "termsFullPayment": "Plata integrală la rezervare.",
     "termsDeposit": "Avans de {percent}% la rezervare.",
     "termsBalance": "Restul se plătește cu {days} zile înainte de plecare.",
+    "methods": {
+      "card": "Card",
+      "bankTransfer": "Transfer bancar",
+      "cashOnArrival": "Numerar la sosire"
+    },
     "termsWeekdays": "Pleacă în",
     "termsCancellation": "Anulare și rambursare",
     "termsWeather": "Dacă vremea se înrăutățește",
@@ -334,6 +340,8 @@
   },
   "destinations": {
     "metaTitle": "Destinații",
+    "metaDescription": "Toate destinațiile Desert Soul, cu excursiile și cazarea din fiecare.",
+    "indexSubtitle": "Excursii și cazare în fiecare regiune pe care o acoperim.",
     "overview": "Prezentare",
     "highlights": "Puncte forte",
     "quickFacts": "Pe scurt",

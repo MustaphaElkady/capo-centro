@@ -48,6 +48,11 @@ export const pages = {
     termsFullPayment: t("Full payment at booking.", "Pagamento completo alla prenotazione.", "Pełna płatność przy rezerwacji.", "Vollzahlung bei der Buchung.", "Полная оплата при бронировании.", "Plná platba při rezervaci.", "Plata integrală la rezervare."),
     termsDeposit: t("{percent}% deposit at booking.", "Acconto del {percent}% alla prenotazione.", "Zaliczka {percent}% przy rezerwacji.", "{percent}% Anzahlung bei der Buchung.", "Депозит {percent}% при бронировании.", "Záloha {percent} % při rezervaci.", "Avans de {percent}% la rezervare."),
     termsBalance: t("Balance due {days} days before departure.", "Saldo dovuto {days} giorni prima della partenza.", "Saldo płatne {days} dni przed wyjazdem.", "Restzahlung {days} Tage vor Abreise.", "Остаток — за {days} дней до выезда.", "Doplatek {days} dní před odjezdem.", "Restul se plătește cu {days} zile înainte de plecare."),
+    methods: {
+      card: t("Card", "Carta", "Karta", "Karte", "Картой", "Kartou", "Card"),
+      bankTransfer: t("Bank transfer", "Bonifico bancario", "Przelew bankowy", "Banküberweisung", "Банковский перевод", "Bankovní převod", "Transfer bancar"),
+      cashOnArrival: t("Cash on arrival", "Contanti all'arrivo", "Gotówka na miejscu", "Bargeld bei Ankunft", "Наличными на месте", "Hotově na místě", "Numerar la sosire"),
+    },
     termsWeekdays: t("Runs on", "Si svolge il", "Odbywa się w", "Findet statt am", "Дни выезда", "Termíny", "Pleacă în"),
     termsCancellation: t("Cancellation and refunds", "Cancellazione e rimborsi", "Anulowanie i zwroty", "Stornierung und Erstattung", "Отмена и возврат", "Zrušení a vrácení peněz", "Anulare și rambursare"),
     termsWeather: t("If the weather turns", "In caso di maltempo", "Gdy pogoda się zmieni", "Wenn das Wetter umschlägt", "Если погода испортится", "Když se počasí zhorší", "Dacă vremea se înrăutățește"),
@@ -154,6 +159,8 @@ export const pages = {
   },
   destinations: {
     metaTitle: t("Destinations", "Destinazioni", "Kierunki", "Reiseziele", "Направления", "Destinace", "Destinații"),
+    metaDescription: t("Every destination Desert Soul covers, with the trips and properties in each one.", "Tutte le destinazioni di Desert Soul, con i tour e gli alloggi di ciascuna.", "Wszystkie kierunki Desert Soul wraz z wycieczkami i noclegami w każdym z nich.", "Alle Reiseziele von Desert Soul mit den Touren und Unterkünften vor Ort.", "Все направления Desert Soul с турами и жильём в каждом из них.", "Všechny destinace Desert Soul se zájezdy a ubytováním v každé z nich.", "Toate destinațiile Desert Soul, cu excursiile și cazarea din fiecare."),
+    indexSubtitle: t("Trips and properties in each region we cover.", "Tour e alloggi in ogni regione che copriamo.", "Wycieczki i noclegi w każdym regionie, który obsługujemy.", "Touren und Unterkünfte in jeder Region, die wir anbieten.", "Туры и жильё в каждом регионе, где мы работаем.", "Zájezdy a ubytování v každém regionu, který pokrýváme.", "Excursii și cazare în fiecare regiune pe care o acoperim."),
     overview: t("Overview", "Panoramica", "Przegląd", "Überblick", "Обзор", "Přehled", "Prezentare"),
     highlights: t("Highlights", "Punti forti", "Najważniejsze punkty", "Höhepunkte", "Главное", "To nejlepší", "Puncte forte"),
     quickFacts: t("Quick Facts", "Informazioni rapide", "Szybkie fakty", "Auf einen Blick", "Кратко", "Rychlá fakta", "Pe scurt"),

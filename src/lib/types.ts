@@ -78,6 +78,17 @@ export interface Trip {
   meeting_point_note?: string | null;
   late_arrival_note?: string | null;
   guarantee_text?: string | null;
+  /**
+   * The same six prose fields per locale. They are plain columns in the table
+   * today, which is why a Russian or Czech visitor reads English there; the page
+   * prints the locale text when it exists and falls back to the plain column.
+   */
+  guide_languages_i18n?: I18nText | null;
+  guide_note_i18n?: I18nText | null;
+  meeting_point_name_i18n?: I18nText | null;
+  meeting_point_note_i18n?: I18nText | null;
+  late_arrival_note_i18n?: I18nText | null;
+  guarantee_text_i18n?: I18nText | null;
 
   /*
    * Brief items 8 to 16: booking rules, capacity and payment terms.

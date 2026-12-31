@@ -105,13 +105,20 @@ export function HotelCard({
   locale,
   cityLabel,
   labels,
+  amenityLabels = {},
 }: {
   hotel: Hotel;
   locale: Locale;
   cityLabel: string;
   labels: { perNight: string; view: string; starClass: string };
+  /** Translated amenity labels keyed by the stored key ("beachfront", "pool", ...). */
+  amenityLabels?: Record<string, string>;
 }) {
   const name = hotel.name_i18n[locale] ?? hotel.name_i18n.en;
+  // The column holds keys ("beachfront", "pool"), not labels, and it only has the
+  // four original locales: the card was printing the raw English key everywhere.
+  // Translate each key and keep the key itself as the fallback for anything new.
+  const amenities = (hotel.amenities_i18n[locale] ?? hotel.amenities_i18n.en ?? Object.values(hotel.amenities_i18n)[0] ?? []) as string[];
   return (
     <article className="group surface card-lift flex h-full flex-col overflow-hidden">
       <Link href={`/${locale}/hotels/${hotel.slug}`} className="relative block aspect-[4/3] overflow-hidden">
@@ -134,8 +141,10 @@ export function HotelCard({
         </p>
         <p className="mt-3 line-clamp-2 text-small text-stone">{hotel.description_i18n[locale] ?? hotel.description_i18n.en}</p>
         <div className="mt-4 flex flex-wrap gap-1.5">
-          {(hotel.amenities_i18n[locale] ?? hotel.amenities_i18n.en).slice(0, 3).map((amenity) => (
-            <span key={amenity} className="rounded-chip bg-sand-100 px-2.5 py-1 text-[11px] font-medium text-brand-800">{amenity}</span>
+          {amenities.slice(0, 3).map((amenity) => (
+            <span key={amenity} className="rounded-chip bg-sand-100 px-2.5 py-1 text-[11px] font-medium text-brand-800">
+              {amenityLabels[amenity] ?? amenity}
+            </span>
           ))}
         </div>
         <Link

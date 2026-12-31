@@ -13,7 +13,7 @@ export async function publicPaths() {
   ]);
 
   return {
-    static: ['', '/trips', '/hotels', '/transfers', '/blog', '/contact', '/faq', '/privacy', '/plan'],
+    static: ['', '/trips', '/hotels', '/destinations', '/transfers', '/blog', '/contact', '/faq', '/privacy', '/plan'],
     destinations: destinations.map((item) => ({ slug: item.slug, name: item.name_i18n })),
     trips: trips.map((item) => ({
       slug: item.slug,

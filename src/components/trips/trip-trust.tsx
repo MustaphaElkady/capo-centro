@@ -31,20 +31,20 @@ export async function TripTrust({ trip, guide, locale }: { trip: Trip; guide?: G
   const guideVideo = clean(trip.guide_video_url);
   const guideLanguages = guideLinked
     ? (linkedGuide?.languages?.length ? linkedGuide.languages.join(', ') : '')
-    : clean(trip.guide_languages);
-  const guideNote = clean(trip.guide_note);
+    : text(trip.guide_languages_i18n ?? null, locale) || clean(trip.guide_languages);
+  const guideNote = text(trip.guide_note_i18n ?? null, locale) || clean(trip.guide_note);
   // Generated stand-in portraits say so in the alt text, in the reader's language.
   const guideAlt = guideLinked
     ? text(linkedGuide?.photo_alt_i18n ?? null, locale) || guideName || t('trust.guidePhotoAlt')
     : guideName || t('trust.guidePhotoAlt');
 
-  const meetingName = clean(trip.meeting_point_name);
+  const meetingName = text(trip.meeting_point_name_i18n ?? null, locale) || clean(trip.meeting_point_name);
   const meetingPhoto = clean(trip.meeting_point_photo_url);
   const meetingMap = clean(trip.meeting_map_url);
-  const meetingNote = clean(trip.meeting_point_note);
+  const meetingNote = text(trip.meeting_point_note_i18n ?? null, locale) || clean(trip.meeting_point_note);
 
-  const lateNote = clean(trip.late_arrival_note);
-  const guarantee = clean(trip.guarantee_text);
+  const lateNote = text(trip.late_arrival_note_i18n ?? null, locale) || clean(trip.late_arrival_note);
+  const guarantee = text(trip.guarantee_text_i18n ?? null, locale) || clean(trip.guarantee_text);
 
   const hasGuide = Boolean(guideName || guidePhoto || guideVideo || guideLanguages || guideNote);
   const hasMeeting = Boolean(meetingName || meetingPhoto || meetingMap || meetingNote);

@@ -21,6 +21,7 @@
     "admin": "Admin"
   },
   "common": {
+    "skipToContent": "Skip to content",
     "readMore": "Read More",
     "viewDetails": "View Details",
     "viewAll": "View all",
@@ -230,6 +231,11 @@
     "termsFullPayment": "Full payment at booking.",
     "termsDeposit": "{percent}% deposit at booking.",
     "termsBalance": "Balance due {days} days before departure.",
+    "methods": {
+      "card": "Card",
+      "bankTransfer": "Bank transfer",
+      "cashOnArrival": "Cash on arrival"
+    },
     "termsWeekdays": "Runs on",
     "termsCancellation": "Cancellation and refunds",
     "termsWeather": "If the weather turns",
@@ -334,6 +340,8 @@
   },
   "destinations": {
     "metaTitle": "Destinations",
+    "metaDescription": "Every destination Desert Soul covers, with the trips and properties in each one.",
+    "indexSubtitle": "Trips and properties in each region we cover.",
     "overview": "Overview",
     "highlights": "Highlights",
     "quickFacts": "Quick Facts",

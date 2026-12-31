@@ -21,6 +21,21 @@ export async function TripTerms({ trip, locale }: { trip: Trip; locale: Locale }
     .map((day) => new Intl.DateTimeFormat(locale, { weekday: 'short', timeZone: 'UTC' }).format(new Date(Date.UTC(2024, 0, 7 + day))));
 
   const methods = Array.isArray(trip.payment_methods) ? trip.payment_methods.filter(Boolean) : [];
+  // The owner types these as free text ("Card", "Bank transfer", "Cash on arrival").
+  // Translate the ones we know and leave anything else exactly as he typed it.
+  const methodLabel = (value: string) => {
+    const key = value.trim().toLowerCase().replace(/[^a-z]/g, '');
+    if (key === 'card' || key === 'creditcard' || key === 'debitcard' || key === 'visa' || key === 'mastercard') {
+      return t('methods.card');
+    }
+    if (key === 'banktransfer' || key === 'transfer' || key === 'bank' || key === 'wire') {
+      return t('methods.bankTransfer');
+    }
+    if (key === 'cash' || key === 'cashonarrival' || key === 'cashondelivery') {
+      return t('methods.cashOnArrival');
+    }
+    return value;
+  };
   const hasCapacity = typeof trip.min_guests === 'number' || typeof trip.max_guests === 'number';
   const hasChildPrice = typeof trip.child_price_percent === 'number';
   // The owner can type a total, but when he only fills the pickup and return times
@@ -110,7 +125,7 @@ export async function TripTerms({ trip, locale }: { trip: Trip; locale: Locale }
               <p className="text-sm font-semibold text-brand-900">{t('termsPayment')}</p>
               {methods.length > 0 && (
                 <p className="mt-1 text-sm leading-6 text-slate-600">
-                  {t('termsMethods')}: {methods.join(' · ')}
+                  {t('termsMethods')}: {methods.map(methodLabel).join(' · ')}
                 </p>
               )}
               {typeof trip.deposit_percent === 'number' && (

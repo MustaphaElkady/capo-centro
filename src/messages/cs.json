@@ -21,6 +21,7 @@
     "admin": "Administrace"
   },
   "common": {
+    "skipToContent": "Přejít k obsahu",
     "readMore": "Číst dále",
     "viewDetails": "Zobrazit detail",
     "viewAll": "Zobrazit vše",
@@ -230,6 +231,11 @@
     "termsFullPayment": "Plná platba při rezervaci.",
     "termsDeposit": "Záloha {percent} % při rezervaci.",
     "termsBalance": "Doplatek {days} dní před odjezdem.",
+    "methods": {
+      "card": "Kartou",
+      "bankTransfer": "Bankovní převod",
+      "cashOnArrival": "Hotově na místě"
+    },
     "termsWeekdays": "Termíny",
     "termsCancellation": "Zrušení a vrácení peněz",
     "termsWeather": "Když se počasí zhorší",
@@ -334,6 +340,8 @@
   },
   "destinations": {
     "metaTitle": "Destinace",
+    "metaDescription": "Všechny destinace Desert Soul se zájezdy a ubytováním v každé z nich.",
+    "indexSubtitle": "Zájezdy a ubytování v každém regionu, který pokrýváme.",
     "overview": "Přehled",
     "highlights": "To nejlepší",
     "quickFacts": "Rychlá fakta",

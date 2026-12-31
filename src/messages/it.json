@@ -21,6 +21,7 @@
     "admin": "Amministrazione"
   },
   "common": {
+    "skipToContent": "Vai al contenuto",
     "readMore": "Scopri di più",
     "viewDetails": "Vedi dettagli",
     "viewAll": "Vedi tutto",
@@ -230,6 +231,11 @@
     "termsFullPayment": "Pagamento completo alla prenotazione.",
     "termsDeposit": "Acconto del {percent}% alla prenotazione.",
     "termsBalance": "Saldo dovuto {days} giorni prima della partenza.",
+    "methods": {
+      "card": "Carta",
+      "bankTransfer": "Bonifico bancario",
+      "cashOnArrival": "Contanti all'arrivo"
+    },
     "termsWeekdays": "Si svolge il",
     "termsCancellation": "Cancellazione e rimborsi",
     "termsWeather": "In caso di maltempo",
@@ -334,6 +340,8 @@
   },
   "destinations": {
     "metaTitle": "Destinazioni",
+    "metaDescription": "Tutte le destinazioni di Desert Soul, con i tour e gli alloggi di ciascuna.",
+    "indexSubtitle": "Tour e alloggi in ogni regione che copriamo.",
     "overview": "Panoramica",
     "highlights": "Punti forti",
     "quickFacts": "Informazioni rapide",
